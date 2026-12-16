@@ -5,7 +5,7 @@ CP191 Capstone Seminar, Minerva University · Fall 2026 Nano Capstone · Altair 
 
 FounderSignal turns customer-interview transcripts into **source-linked evidence organised around explicit business assumptions**. The AI proposes findings, deterministic code verifies that every displayed quotation really appears in the transcript, and the founder reads the evidence for and against each hypothesis and makes the call.
 
-> This is a single-user research prototype built for a Nano Capstone demonstration. It uses one **fictional** interview and **hand-prepared annotations**. It does not validate startup ideas and does not replace the founder's judgment. See [Current limitations](#current-limitations).
+> This is a single-user research prototype built for a Nano Capstone demonstration. The demo uses one **fictional** interview with **hand-prepared annotations**; the evaluation pipeline uses eight fictional interviews with audited reference labels. It does not validate startup ideas and does not replace the founder's judgment. See [Current limitations](#current-limitations).
 
 ---
 
@@ -27,13 +27,14 @@ After several interviews a founder has long transcripts, compliments, real probl
 | **Quote verifier (core engine)** | Deterministic, model-free provenance check with statuses `VERIFIED` / `REVIEW` / `UNVERIFIED`. Handles exact and normalised matches, approximate matches (≥ 0.90 similarity → review, never auto-accepted), changed numbers and added/removed negations (meaning-risk warnings), wrong-turn attribution, interviewer speech, fabricated quotes, invalid turns and empty input. |
 | **Interactive verification panel** | Pick a turn, type a candidate quotation, press *Verify quote*; results recompute live as you edit. Three presets (exact → VERIFIED, changed number → REVIEW, fabricated → UNVERIFIED) are computed by the real verifier, not hard-coded. Any result can be added to the board as a manual finding. |
 | **Hypothesis Tracker** | Sample assumption *"Students struggle mainly because football pitches are hard to book."* with supporting, contradicting and not-relevant columns, a visible status rule (`SUPPORTED` / `CONTRADICTED` / `MIXED` / `INSUFFICIENT`), distinct-interview counts, a prepared interpretation and a prepared next-interview question. Add your own hypotheses and classify verified findings manually. Unverified quotations are shown as excluded and never counted. |
-| **Evaluation page** | Live run of 16 constructed verifier cases, the reference annotations through the verifier, the proposal's pre-stated targets with their honest status ("not measured"), limitations and next steps. |
-| **Optional AI extraction** | A modular server-side adapter (Anthropic Messages API, structured output validated with Zod, then local verification). Activates only when `ANTHROPIC_API_KEY` is set. **Not exercised against a live provider in this repository.** |
+| **Evaluation page** | Live run of 17 constructed verifier cases on the sample interview plus the 29-case constructed benchmark (`data/evaluation/verifier-benchmark.json`), the reference annotations through the verifier, the proposal's pre-stated targets, limitations and next steps. |
+| **Optional AI extraction and classification** | Modular server-side adapters (Anthropic Messages API, structured output validated with Zod, then local verification): `POST /api/ai/extract` proposes findings, `POST /api/ai/classify` labels **verified** findings against hypotheses with a reason and a non-leading next question. Both activate only when `ANTHROPIC_API_KEY` is set. |
+| **Evaluation pipeline** | `npm run eval` runs transcript → extraction → verification → classification → status rule → scores on the labelled set (`data/evaluation/`, 8 interviews, 60 findings, 4 hypotheses, 7 planted contradiction pairs, dev / held-out split) and writes `results/eval/<tag>/report.md`. A `--provider replay` mode exercises the mechanics without a model and is labelled as such. |
 | **Persistence / reset** | Workspace state lives in `localStorage`; *Reset demo* clears it. No database, no accounts. |
 
 ## Installation
 
-Requirements: Node.js 22 (tested with 22.16), npm 10.
+Requirements: Node.js 22 (tested with 22.16 and 22.24), npm 10.
 
 ```bash
 git clone <this repository> foundersignal
@@ -65,6 +66,18 @@ npm run test:e2e   # playwright, uses the installed Google Chrome, builds and st
 npm run check      # typecheck + lint + test + build
 ```
 
+## Running the evaluation (WP5)
+
+```bash
+cp .env.example .env.local            # set ANTHROPIC_API_KEY (and optionally FOUNDERSIGNAL_MODEL)
+npm run eval -- --provider replay --tag mechanics        # no model: gold replayed through the pipeline, mechanics only
+npm run eval -- --split dev --tag run1_dev               # real model, development half: tune prompts looking at this
+npm run eval -- --split held_out --tag run1_heldout      # real model, held-out half: the reported numbers (run once per configuration)
+npm run eval -- --split all --tag run1 --resume          # reuse saved extractions; add --only INT-01 to limit
+```
+
+Outputs per run: `results/eval/<tag>/extraction/*.json` (raw model output + token usage), `classification/*.json`, `scores.json`, `report.md`. Every model call is appended to `results/eval/usage_log.jsonl`. Metrics are defined in `docs/evaluation.md`; the scorer's own self-test (`eval-score.test.ts`) reads 1.0 on gold and drops on a deliberately damaged copy. Labels in `data/evaluation/gold/` were AI-drafted and are gold only after the author's audit (`audit` block in each file).
+
 ## Demo mode explanation
 
 With no API key configured the sidebar shows **Prepared demo mode** and the app states:
@@ -88,8 +101,12 @@ src/lib/types.ts            Zod schemas and TypeScript types (Interview, Turn, F
 src/lib/transcript.ts       Transcript → speaker turns with character offsets
 src/lib/verifier/           Deterministic quote verifier (normalize, similarity, meaning-risk, verify)
 src/lib/hypothesis.ts       Status rule and per-hypothesis analysis
-src/lib/ai/                 Optional provider adapter (Anthropic) and status
+src/lib/ai/                 Optional provider adapters (Anthropic): extraction, classification, status
+src/lib/eval/               Dataset loader, benchmark runner, scorer (precision/recall, labels, status, contradictions)
 src/data/                   Sample transcript, reference annotations, verifier presets, evaluation cases
+data/evaluation/            8 fictional transcripts, gold labels, hypotheses + planted pairs, verifier benchmark, annotation guidelines
+scripts/run-evaluation.ts   npm run eval: the reproducible evaluation pipeline
+results/eval/               Evaluation runs (raw outputs, scores, reports, token usage)
 src/store/                  localStorage-backed workspace store + hooks
 src/components/             UI (layout, interviews, evidence, hypotheses, evaluation)
 src/app/                    Next.js App Router pages and API routes
@@ -101,8 +118,9 @@ public/samples/             The fictional sample transcript as .txt
 
 ## Current limitations
 
-- **One fictional interview.** Everything shown is based on a single synthetic transcript written by the author. It cannot establish extraction accuracy, contradiction detection rates or classification accuracy.
-- **Findings are manual annotations.** No language model produced any finding, classification or question in the demo. The AI pipeline exists in code but has not been run.
+- **Fictional interviews.** The demo shows one synthetic transcript written by the author; the evaluation set adds seven drafted with an AI assistant. Synthetic dialogue is cleaner than real speech, contradictions are planted, and wording may resemble the extraction categories, so the numbers describe error types, not real-world reliability.
+- **Demo findings are manual annotations.** No language model produced any finding, classification or question shown in the demo. Model output exists only in `results/eval/` runs, which say which model produced them.
+- **Reference labels were AI-drafted** and count as gold only after the author's audit; the audit status is recorded in each gold file.
 - **Verification checks provenance only.** A correctly quoted passage can still be misinterpreted. The claim attached to a quote is a separate judgment and is not verified.
 - **Meaning-risk detection is narrow.** Numbers and negations are checked explicitly; tense changes, hedges, dropped qualifiers and pronoun swaps are not.
 - **The status rule needs two interviews** to reach `SUPPORTED` or `CONTRADICTED`. With one interview only `MIXED` and `INSUFFICIENT` are reachable, by design.

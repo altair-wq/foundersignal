@@ -1,6 +1,6 @@
 # FounderSignal — Progress Log
 
-Dates below are verified: the proposal is dated 23 October 2026; this implementation session took place on 16 November 2026. No other development history is claimed.
+Dates below are verified: the proposal is dated 23 October 2026; the first implementation session took place on 16 November 2026; the prototype was presented in class on 1 December 2026; the second implementation session took place on 16 December 2026. No other development history is claimed.
 
 ## 1. What existed before this work
 
@@ -90,3 +90,57 @@ New Next.js 16 / React 19 / TypeScript / Tailwind v4 application at the reposito
 ## 8. AI-assisted development disclosure
 
 The code and documentation in this repository were produced with AI-assisted coding (Claude Code) under the author's direction, from the proposal's design. The fictional transcript, annotations and all narrative claims were reviewed for accuracy against the actual behaviour of the code. No real interview data was used.
+
+---
+
+## 9. Second implementation session (16 December 2026)
+
+### 9.1 Starting state
+
+The repository as presented on 1 December: one git commit (the Create-Next-App scaffold) with every project file uncommitted. First action: commit that state unchanged as the baseline (`Prototype as built 16 Nov and presented 1 Dec 2026`), so every later change is attributable. On a clean install (Node 22.24, Linux) the baseline passed typecheck, lint and 49 unit tests; the browser tests were not re-run (no Chrome in that environment).
+
+Between 1 and 16 December the capstone work outside the repository produced the evaluation set and a Python verifier benchmark; the benchmark found false acceptances in the Python verifier, which prompted running it against this implementation.
+
+### 9.2 What was implemented
+
+| Work product | Where | Status |
+|---|---|---|
+| Evaluation set: 8 transcripts, 60 gold findings, 4 hypotheses, 7 planted pairs, dev / held-out split, annotation guidelines | `data/evaluation/` | done; labels AI-drafted, audit pending |
+| Verifier benchmark, 29 cases in 12 categories, implementation-neutral JSON | `data/evaluation/verifier-benchmark.json`, `src/lib/eval/benchmark.ts`, test, Evaluation page | done; 29/29 after fixes |
+| Verifier fixes: decimal/thousands separators kept, NFD→NFC composition with intact source spans, interviewer echo resolved to the participant's turn | `src/lib/verifier/normalize.ts`, `verify.ts` | done; all 17 earlier cases still pass |
+| Dataset loader and integrity test (every gold quote verifies exactly; statuses follow the rule; pairs consistent) | `src/lib/eval/dataset.ts`, `eval-dataset.test.ts` | done |
+| Scorer for the proposal's metrics + error buckets, with a self-test (gold → 1.0, damaged copy → drops) | `src/lib/eval/score.ts`, `eval-score.test.ts` | done |
+| Model-assisted classification with the verify-first rule: adapter + `POST /api/ai/classify` | `src/lib/ai/classify.ts`, `src/app/api/ai/classify/route.ts` | implemented; not exercised against a live provider in this session (no credentials) |
+| Reproducible pipeline `npm run eval` (extract → verify → classify → status → scores; replay mode; resume; usage log) | `scripts/run-evaluation.ts` | done; replay mode exercised end to end; live mode pending credentials |
+| Token usage exposed by both adapters, model override via `FOUNDERSIGNAL_MODEL` or `--model` | `src/lib/ai/provider.ts` | done |
+| Docs: evaluation (definitions, benchmark before/after, run table), README, `.env.example`, this log | `docs/`, `README.md` | done |
+
+### 9.3 What was actually tested (16 December, Linux VM, Node 22.24, clean `npm ci`)
+
+| Check | Command | Outcome |
+|---|---|---|
+| Typecheck | `npm run typecheck` | pass |
+| Lint | `npm run lint` | pass |
+| Unit/integration | `npm test` | **103 passed** (6 files): 49 earlier + 30 benchmark + 19 dataset + 3 scorer + 2 |
+| Benchmark against the 1 Dec verifier | same test on the baseline files | 25/29, 2 false acceptances (recorded in `docs/evaluation.md` 4.5) |
+| Pipeline mechanics | `npm run eval -- --provider replay --split held_out` | runs end to end; 1.0 on gold as expected |
+| Production build | `npm run build` | **not completed in the VM**: `next/font` cannot fetch Google Fonts behind the allow-listed proxy; to be re-run on the author's machine |
+| Browser e2e | `npm run test:e2e` | not re-run (no Chrome in the VM); the Evaluation page kept the `17 of 17` heading the test asserts |
+| Live model calls | `npm run eval -- --split dev` | **not run**: no credentials in this session |
+
+### 9.4 Difficulties and decisions
+
+1. **Platform-specific `node_modules`.** The repository's `node_modules` were installed on macOS arm64; the Linux VM could not load Rolldown's native binding. Decision: clean `npm ci` in a separate copy for testing, never touching the macOS install.
+2. **Benchmark semantics across implementations.** The Python verifier verifies a mis-attributed quote with a `turn-corrected` flag; the TypeScript one sends it to REVIEW by design (a human should see the attribution error). The benchmark gained a `located` expectation (verified-or-review plus the flag) so both behaviours pass and the flag is what is asserted. Ambiguity flags were made optional when the stated turn is one of the occurrences.
+3. **Turn numbering.** The evaluation set was authored with zero-based line indices; the app numbers turns from 1. The repository copy of the data uses the app's convention throughout (documented in `data/evaluation/README.md`), and the integrity test guards it.
+4. **Keeping the demo honest.** Replay mode replays the gold through the real verifier, classifier interface and scorer so the mechanics can be shown without a key; it prints a banner and its tag is never reported as a result.
+5. **Contradiction target.** The proposal said 3 of 4. With 7 planted pairs the target is expressed as ≥ 75% of the pairs scored (6 of 7 on the full set), recorded in `hypotheses.json` before any model run.
+6. **H3 changed from supported to mixed in the expected statuses** when INT-07 (pays upfront, always repaid the same night) was added on 16 December. The labels decide the status, not the other way round; this is recorded rather than adjusted.
+
+### 9.5 What remains
+
+- Run `npm run eval` with credentials: development half, one prompt revision, held-out half; fill `docs/evaluation.md` 4.6 and hand-audit the displayed findings for misinterpretation.
+- Audit the AI-drafted labels (change count, or blind pass with agreement rate) and set the `audit` block in each gold file.
+- Wire `POST /api/ai/classify` into the Hypothesis Tracker UI (currently manual classification only) if time allows; the evaluation does not depend on it.
+- Re-run `npm run build` and `npm run test:e2e` on the author's machine after `npm install` (adds `tsx`).
+- Feedback sessions: conditional on the IRB determination.

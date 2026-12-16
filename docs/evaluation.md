@@ -1,6 +1,8 @@
 # FounderSignal — Evaluation
 
-This document records what has actually been evaluated in the current prototype, how, and with what result. It separates **historical** results (from the proposal), **actual** results (from this repository, reproducible with `npm test` and `npm run test:e2e`), and **proposed** evaluation that has not happened.
+This document records what has actually been evaluated in the current prototype, how, and with what result. It separates **historical** results (from the proposal), **actual** results (from this repository, reproducible with `npm test`, `npm run test:e2e` and `npm run eval`), and **proposed** evaluation that has not happened.
+
+Sections 2.3–2.4 and 4.1–4.4 describe the state presented on 1 December 2026. Sections 2.5, 4.5, 4.6 and 8 were added on 16 December 2026 with the evaluation set, the verifier benchmark and the evaluation pipeline.
 
 ## 1. Research questions
 
@@ -28,6 +30,20 @@ One fictional interview, `int-001` (`public/samples/interview-001-football.txt`)
 
 ### 2.4 Reference labels
 `src/data/reference-annotations.json`: seven findings with type, exact quote, source turn, relationship to H1 (`SUPPORTS`/`CONTRADICTS`/`NOT_RELEVANT`), a strength qualifier (`direct`/`indirect`/`partial`), reasoning and an ambiguity note where relevant. Gold status for H1: **MIXED**. These are reference labels written by one annotator; they are not infallible ground truth and no second labelling pass has been done.
+
+### 2.5 Evaluation set and pipeline (added 16 December 2026)
+`data/evaluation/`: eight fictional interviews about the same product (INT-01 is the proposal's interview; INT-02–06 were drafted with an AI assistant on 30 November, INT-07–08, written with fillers, tangents and self-corrections, on 16 December), 60 reference findings, four hypotheses (H1 booking, H2 dropouts, H3 chasing payment after paying upfront, H4 willingness to pay), a label for every finding × hypothesis, seven planted cross-interview contradiction pairs, and a development / held-out split (INT-01–04 / INT-05–08). The annotation rules are in `data/evaluation/ANNOTATION_GUIDELINES.md`. Labels were AI-drafted and become gold only after the author's audit, recorded in each gold file's `audit` block; the number of labels changed (or the blind-pass agreement rate) is reported with the results.
+
+`npm run eval` (`scripts/run-evaluation.ts`) runs, for each selected interview: model extraction through the same adapter the app uses → deterministic verification of every proposed quote → model classification of the **VERIFIED** findings only (`src/lib/ai/classify.ts`) → the status rule → scoring (`src/lib/eval/score.ts`). Definitions:
+
+- **Displayed** = `VERIFIED`. `REVIEW` and `UNVERIFIED` findings are counted but never displayed, so *unverified quotes displayed* is 0 by construction; the **misquote rate** (share of model findings not VERIFIED) is the honest pre-verifier number the proposal promised.
+- **Finding match (proposal rule):** same turn, same type, and the model's verified span covers ≥ 50% of the gold quote; greedy one-to-one. Span-only precision/recall are reported next to it; the difference is the *mistyped* bucket.
+- **Classification accuracy:** agreement with the gold label over matched findings × hypotheses, plus the accuracy on the subset where gold is not `NOT_RELEVANT` (80% of pairs are not relevant, so the overall number flatters).
+- **Hypothesis status:** `computeStatus` on the model's labels of displayed findings vs the same rule on the gold labels of the scored interviews.
+- **Contradiction surfaced:** both findings of a planted pair matched and labelled as gold says.
+- **Error buckets:** quote altered → review; quote altered → unverified with a close passage (similarity ≥ 0.6); hallucinated (nothing similar); mistyped; displayed but not in gold; gold missed. The interpretation audit (claim misreads a verified quote) is done by hand on the displayed findings.
+
+The scorer is tested on itself (`src/lib/__tests__/eval-score.test.ts`): gold fed back as model output reads 1.0 on every metric; a deliberately damaged copy drops (precision, recall, accuracy, pairs) and shows every bucket. An independent Python implementation of the same scorer, written before the TypeScript one, gives the same ceiling and the same qualitative drop; it is not in this repository.
 
 ## 3. Historical preliminary result (proposal, October 2026)
 
@@ -80,33 +96,71 @@ Support from one interview → INSUFFICIENT; from two → SUPPORTED; contradicti
 ### 4.4 Browser run
 The e2e suite drives the exact demo sequence: load sample → transcript with 32 numbered turns → board with four finding types and an empty review queue → View source lands on turn 10 with the exact passage highlighted and in the viewport → verifier presets produce VERIFIED / REVIEW / UNVERIFIED → editing the quote recomputes live → a fabricated candidate added to the board appears only in the review queue → H1 shows MIXED with the right findings in each column, the prepared interpretation and next question → a classified-but-unverified finding is listed as excluded → a new hypothesis starts INSUFFICIENT → the Evaluation page reports 17 of 17 → state survives reload → Reset demo clears it. Zero console errors.
 
+### 4.5 Constructed verifier benchmark, before and after (16 December 2026)
+
+`data/evaluation/verifier-benchmark.json` holds 29 candidate quotations in 12 categories against three short transcripts (one in Spanish with accented speaker labels), each with an expected outcome written **before** either implementation was run on it. It is implementation-neutral and was also run against an independent Python verifier. `src/lib/__tests__/verifier-benchmark.test.ts` asserts it; the Evaluation page runs it live.
+
+| | Verifier as presented on 1 Dec | Verifier after 16 Dec fixes |
+|---|---|---|
+| cases passed | 25 / 29 | **29 / 29** |
+| false acceptances (must not be verified, but was) | **2** | **0** |
+| false rejections (authentic, not verified) | 1 | 0 |
+| right status, expected flag missing | 1 | 0 |
+
+What the benchmark found in the 1 December verifier, and the fixes (`src/lib/verifier/normalize.ts`, `verify.ts`):
+
+1. **Decimal and thousands separators collapsed (E03, E04).** Normalisation dropped every punctuation character, so "4.5" and "45" (and "4.500" and "4500") were a `NORMALIZED_MATCH` and were **VERIFIED**. Fix: a `.` or `,` between two digits is kept; the number check then compares "4.5" with "45" and sends the candidate to REVIEW with `MEANING_RISK_NUMBER`.
+2. **Decomposed accents (B04).** "más" typed as `a` + U+0301 did not match the precomposed "más" and fell to an approximate match (REVIEW). Fix: a letter followed by combining marks is composed (NFC) during normalisation; the offset map keeps the composed letter's full original span so the displayed passage is intact.
+3. **Interviewer echo (C03).** When the claimed turn was an interviewer turn containing the words, the verifier stopped there (REVIEW, `INTERVIEWER_SPEECH`) without noticing the participant had said the same words. Fix: participant turns are searched first; if found, the result points at the participant's turn with `WRONG_TURN` + `INTERVIEWER_SPEECH`.
+
+Documented limitation kept in the benchmark (K01): an exact substring that drops a negation by truncation ("chased them, honestly" from "I haven't chased them, honestly") is VERIFIED. Textual provenance holds and the meaning changed; only the interpretation audit catches it.
+
+### 4.6 Model evaluation runs (to be filled from results/eval/)
+
+Reported from `results/eval/<tag>/report.md`. Each run names its provider and model; replay runs (`--provider replay`) are mechanics checks and are never reported as results.
+
+| Run | Date | Model | Split | Misquote rate | Precision | Recall | Classification (all / relevant) | Pairs surfaced | Notes |
+|---|---|---|---|---|---|---|---|---|---|
+| _none yet_ | | | | | | | | | first run pending credentials |
+
 ## 5. Pre-stated success criteria and their status
 
 | Question | Metric | Pre-stated target | Status |
 |---|---|---|---|
-| RQ2 traceability | Unverified quotes displayed as verified | 0 | 0 on the sample, by construction and by tests. Not yet audited on model output. |
-| RQ2 extraction | Precision / recall of findings vs. gold (type + span overlap ≥ 0.5) | ≥ 0.80 / ≥ 0.70 | **Not measured.** No model extraction has been run. |
-| RQ2 contradictions | Planted pairs surfaced | ≥ 3 of 4 | **Not measured.** Only one pair exists in one interview; it is surfaced, but 1 of 1 is not a rate. |
-| RQ2 classification | Agreement with gold labels | ≥ 0.80 | **Not measured.** Displayed labels are the gold labels. |
-| RQ2 interpretation | Verified quotes whose claim misreads the source | Reported with examples | **Not started.** Requires model-generated claims. |
+| RQ2 traceability | Unverified quotes displayed as verified | 0 | 0 by construction; 0 false acceptances on 17 + 29 constructed cases. The misquote rate of model output is reported per run (4.6). |
+| RQ2 extraction | Precision / recall of findings vs. gold (type + span overlap ≥ 0.5) | ≥ 0.80 / ≥ 0.70 | Measured by `npm run eval`; see 4.6. |
+| RQ2 contradictions | Planted pairs surfaced | ≥ 3 of 4 in the proposal; now 7 pairs planted, so ≥ 75% of pairs scored (6 of 7 on the full set) | Measured by `npm run eval`; see 4.6. The ratio was fixed on 16 December before any model run. |
+| RQ2 classification | Agreement with gold labels | ≥ 0.80 | Measured by `npm run eval` on VERIFIED findings; see 4.6. |
+| RQ2 interpretation | Verified quotes whose claim misreads the source | Reported with examples | Hand audit of displayed findings after each run; see 4.6. |
 | RQ3 usefulness | Change in stated next question after the hypothesis view | Reported descriptively | **Not started.** No sessions; conditional on IRB determination. |
 
-None of the model-dependent targets can be claimed. A single synthetic interview cannot establish them.
+Until 4.6 holds a run with a named model, none of the model-dependent targets is claimed.
 
 ## 6. Limitations
 
-- **Synthetic, single, author-written interview.** Cleaner than real speech; planted contradictions; vocabulary close to the schema; performance on natural interviews is unknown.
-- **No model in the loop.** Everything labelled "finding" or "classification" in the demo is a manual annotation; the AI adapter is untested.
+- **Synthetic interviews.** One author-written, seven AI-drafted from the author's customer-discovery work. Cleaner than real speech even with fillers written in; planted contradictions; vocabulary close to the schema; performance on natural interviews is unknown.
+- **The demo has no model in the loop.** Everything labelled "finding" or "classification" in the demo is a manual annotation. Model output exists only in `results/eval/` runs.
+- **AI-drafted reference labels.** Audited by one person; anchoring on the drafts is possible, which is why a blind second pass is the preferred audit when time allows.
+- **Wrong-turn attributions go to REVIEW**, so a correct quote with a wrong turn index counts as not displayed in precision/recall; the app's behaviour is measured as it is.
 - **Provenance ≠ interpretation.** The verifier cannot tell that a correctly quoted sentence has been read wrongly.
 - **Narrow meaning-risk detection.** Numbers and negations only. Tense, hedging ("probably"), dropped qualifiers and pronoun changes pass through as ordinary approximate matches (REVIEW if similar enough, otherwise UNVERIFIED), without a specific warning.
 - **Similarity windows are token-based.** A candidate that stitches two distant sentences together is treated as fabricated even if both halves exist.
-- **One annotator, no agreement rate.**
+- **One annotator, no agreement rate yet** (the blind-pass procedure exists in the annotation guidelines).
 - **The status rule's two-interview requirement** means the demo cannot show SUPPORTED or CONTRADICTED; this is intended, but it limits what a single-interview demo can illustrate.
 
 ## 7. Proposed future evaluation
 
-1. Build the 6–8 transcript synthetic set with ≥ 4 planted contradiction pairs and discounted statements; second blind labelling pass ≥ 3 days later; report agreement.
-2. Run extraction with a configured provider; report the raw pre-verifier alteration rate, precision/recall by type, and the error taxonomy (quote altered, hallucinated, mistyped, contradiction missed, classification wrong because hypothesis ambiguous); one revision cycle with before/after numbers.
+1. ~~Build the 6–8 transcript synthetic set with ≥ 4 planted contradiction pairs and discounted statements~~ — done 16 December (8 transcripts, 7 pairs). Second labelling pass and agreement rate: pending.
+2. Run extraction with a configured provider on the development half; report the raw pre-verifier misquote rate, precision/recall by type, and the error taxonomy; one revision cycle; then one run on the held-out half with before/after numbers.
 3. Hand-audit every displayed finding for misinterpretation.
 4. Feedback sessions (3–5 peers, written consent, IRB exemption first): plain AI summary vs. hypothesis view, order alternated; record each participant's proposed next question.
 5. Hands-on trial of one existing tool with the same transcripts to test whether the hypothesis-first workflow can be reproduced there.
+
+## 8. How to reproduce
+
+```bash
+npm test                                   # 103 tests: parser, verifier (17 + 29 cases), status rule, dataset integrity, scorer self-test
+npm run eval -- --provider replay --tag mechanics            # pipeline mechanics, no model
+npm run eval -- --split dev --tag run1_dev                   # requires ANTHROPIC_API_KEY; tune here
+npm run eval -- --split held_out --tag run1_heldout          # report this; once per configuration
+```
