@@ -186,12 +186,36 @@ export function verifyQuoteInInterview(
         );
       }
       if (claimedTurn.role === "interviewer") {
+        // The same words may also have been said by the participant (interviewers
+        // often echo an answer). If so, point the reviewer at the participant's
+        // turn: the quotation has provenance, but the attribution was wrong.
+        const participantHit = interview.turns
+          .filter((t) => t.role === "participant")
+          .map((t) => locateInTurn(t, candidate, candN))
+          .find((h): h is Located => h !== null);
         warnings.push(
           w(
             "INTERVIEWER_SPEECH",
             `Turn ${claimedTurn.index} is spoken by the interviewer (${claimedTurn.speakerLabel}). Interviewer questions are not customer evidence.`,
           ),
         );
+        if (participantHit) {
+          warnings.push(
+            w(
+              "WRONG_TURN",
+              `The same wording was also said by the participant in turn ${participantHit.turn.index} (${participantHit.turn.speakerLabel}); the quotation was attributed to the interviewer's turn ${claimedTurn.index}.`,
+            ),
+          );
+          return base({
+            status: "REVIEW",
+            matchedTurnIndex: participantHit.turn.index,
+            sourceSpan: makeSpan(participantHit.turn, participantHit.start, participantHit.end),
+            similarityScore: 1,
+            matchKind: participantHit.kind,
+            explanation:
+              `The words exist in a participant turn (${participantHit.turn.index}) but were attributed to the interviewer's turn ${claimedTurn.index}. Confirm the attribution before using it.`,
+          });
+        }
         return base({
           status: "REVIEW",
           matchedTurnIndex: claimedTurn.index,

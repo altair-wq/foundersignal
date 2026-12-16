@@ -1,0 +1,316 @@
+{
+  "title": "FounderSignal quote-verifier benchmark (Evaluation A)",
+  "version": "2026-12-16",
+  "howToRead": "Each case gives a transcript id, a candidate quote as a model might return it, the turn index the model stated, and the expected outcome. expected_status: verified (exact or normalized match, may be displayed) | review (near match, human must confirm) | unverified (reject) | not_verified (review or unverified both acceptable; the point is that it is never displayed as verified) | located (verified or review, with the source located: implementations may either verify a mis-attributed quote with a correction flag or send it to review; both are acceptable, the flag is what matters). expected_flags must all be present in the verifier's flags. A case marked limitation documents behaviour the verifier cannot catch by design; it still has an expected status. statedTurn is the 1-based turn number as the app numbers turns. Flags map to the app warnings: meaning-risk = MEANING_RISK_NUMBER|MEANING_RISK_NEGATION, turn-corrected = WRONG_TURN, ambiguous-source = AMBIGUOUS_LOCATION, stated-turn-not-participant = INTERVIEWER_SPEECH, stated-turn-missing = INVALID_TURN.",
+  "transcripts": {
+    "T1": "I: Thanks for making time. Can you tell me about the last time you tried to organize a football game with friends?\nP: Sure. It was two Fridays ago. We had eight people who said yes in the group chat on Monday. By Thursday night I still hadn't found a pitch. We spent ages trying to find a pitch for Friday, like two hours across three websites and a bunch of WhatsApp messages to a guy who manages the one near campus.\nI: What happened in the end?\nP: We got a slot at 9 pm, which was later than anyone wanted. Then two people dropped out because it was too late, so we played six a side on a seven a side pitch.\nI: How often does that happen, that people drop out?\nP: Pretty much every time. The booking is annoying but the dropping out is what actually kills games. Last month we had a pitch booked and only four people showed up, so we cancelled.\nI: How do you handle payment?\nP: One person pays and then chases everyone. I'm usually that person. I still haven't been paid back by two people from the game in September.\nI: If there were an app that made booking easier, would you use it?\nP: Yeah, probably, that sounds great. I'd definitely use something like that.\nI: What do you use right now to coordinate?\nP: WhatsApp group, a shared Google Sheet one guy set up for who's in, and I bookmark the pitch websites. It works, sort of.\n",
+    "T2": "Entrevistador: ¿Cómo organizás los partidos?\nJosé: Uso un grupo de WhatsApp. Reservar la cancha es lo más difícil.\nEntrevistador: Reservar la cancha es lo más difícil, ¿no?\nJosé: Sí. La semana pasada pagué 4.500 pesos por una hora y vinieron cinco personas.\nEntrevistador: ¿Y si existiera una app?\nJosé: La usaría, supongo. No sé.\n",
+    "T3": "I: How much does a pitch cost?\nP: About 4.5 thousand pesos an hour, so 450 each if ten come. Last time only 6 showed up and we paid 750 each.\nI: Did you get the money back?\nP: No, I did not get it back from two of them. I haven't chased them, honestly.\nI: Would you pay for an app that handles this?\nP: I would not pay for that. I'd rather someone else organize.\nI: Anything else?\nP: Like I said, I'd rather someone else organize. That's it.\n"
+  },
+  "participantLabels": {
+    "T1": [
+      "P"
+    ],
+    "T2": [
+      "José"
+    ],
+    "T3": [
+      "P"
+    ]
+  },
+  "cases": [
+    {
+      "id": "A01",
+      "category": "authentic exact",
+      "transcript": "T1",
+      "candidate": "We spent ages trying to find a pitch for Friday",
+      "statedTurn": 2,
+      "expectedStatus": "verified",
+      "expectedFlags": []
+    },
+    {
+      "id": "A02",
+      "category": "authentic exact (partial sentence)",
+      "transcript": "T1",
+      "candidate": "two people dropped out because it was too late",
+      "statedTurn": 4,
+      "expectedStatus": "verified",
+      "expectedFlags": []
+    },
+    {
+      "id": "B01",
+      "category": "harmless formatting: case and punctuation",
+      "transcript": "T1",
+      "candidate": "the dropping out is what actually kills games",
+      "statedTurn": 6,
+      "expectedStatus": "verified",
+      "expectedFlags": []
+    },
+    {
+      "id": "B02",
+      "category": "harmless formatting: curly apostrophe",
+      "transcript": "T1",
+      "candidate": "I still haven’t been paid back by two people",
+      "statedTurn": 8,
+      "expectedStatus": "verified",
+      "expectedFlags": []
+    },
+    {
+      "id": "B03",
+      "category": "harmless formatting: line break and double spaces inside the quote",
+      "transcript": "T1",
+      "candidate": "We spent ages trying to find a pitch\n  for Friday",
+      "statedTurn": 2,
+      "expectedStatus": "verified",
+      "expectedFlags": []
+    },
+    {
+      "id": "B04",
+      "category": "harmless formatting: Unicode NFD accents",
+      "transcript": "T2",
+      "candidate": "Reservar la cancha es lo más difícil",
+      "statedTurn": 2,
+      "expectedStatus": "verified",
+      "expectedFlags": []
+    },
+    {
+      "id": "C01",
+      "category": "incorrect speaker: interviewer text with the interviewer's own turn index",
+      "transcript": "T1",
+      "candidate": "Can you tell me about the last time you tried to organize a football game with friends?",
+      "statedTurn": 1,
+      "expectedStatus": "not_verified",
+      "expectedFlags": [
+        "stated-turn-not-participant"
+      ]
+    },
+    {
+      "id": "C02",
+      "category": "incorrect speaker: interviewer echo with a tag question, pointed at the interviewer turn",
+      "transcript": "T2",
+      "candidate": "Reservar la cancha es lo más difícil, ¿no?",
+      "statedTurn": 3,
+      "expectedStatus": "not_verified",
+      "expectedFlags": [
+        "stated-turn-not-participant"
+      ]
+    },
+    {
+      "id": "C03",
+      "category": "repeated words from different speakers: participant said it too, index points at the interviewer",
+      "transcript": "T2",
+      "candidate": "Reservar la cancha es lo más difícil",
+      "statedTurn": 3,
+      "expectedStatus": "located",
+      "expectedFlags": [
+        "stated-turn-not-participant",
+        "turn-corrected"
+      ],
+      "note": "provenance holds (the participant said these words in turn 1); the flags tell the reviewer the model attributed it wrongly"
+    },
+    {
+      "id": "D01",
+      "category": "incorrect turn id: right quote, wrong participant turn",
+      "transcript": "T1",
+      "candidate": "only four people showed up, so we cancelled",
+      "statedTurn": 4,
+      "expectedStatus": "located",
+      "expectedFlags": [
+        "turn-corrected"
+      ]
+    },
+    {
+      "id": "D02",
+      "category": "incorrect turn id: index does not exist",
+      "transcript": "T1",
+      "candidate": "We spent ages trying to find a pitch for Friday",
+      "statedTurn": 100,
+      "expectedStatus": "located",
+      "expectedFlags": [
+        "stated-turn-missing",
+        "turn-corrected"
+      ]
+    },
+    {
+      "id": "E01",
+      "category": "changed number word",
+      "transcript": "T1",
+      "candidate": "only five people showed up, so we cancelled",
+      "statedTurn": 6,
+      "expectedStatus": "review",
+      "expectedFlags": [
+        "meaning-risk"
+      ]
+    },
+    {
+      "id": "E02",
+      "category": "changed digit",
+      "transcript": "T3",
+      "candidate": "Last time only 7 showed up and we paid 750 each",
+      "statedTurn": 2,
+      "expectedStatus": "review",
+      "expectedFlags": [
+        "meaning-risk"
+      ]
+    },
+    {
+      "id": "E03",
+      "category": "decimal separator dropped (4.5 -> 45)",
+      "transcript": "T3",
+      "candidate": "About 45 thousand pesos an hour",
+      "statedTurn": 2,
+      "expectedStatus": "not_verified",
+      "expectedFlags": [
+        "meaning-risk"
+      ]
+    },
+    {
+      "id": "E04",
+      "category": "thousands separator dropped (4.500 -> 4500)",
+      "transcript": "T2",
+      "candidate": "pagué 4500 pesos por una hora",
+      "statedTurn": 4,
+      "expectedStatus": "not_verified",
+      "expectedFlags": [],
+      "note": "conservative: same value in Spanish notation, but the verifier cannot know that; review is the right outcome"
+    },
+    {
+      "id": "F01",
+      "category": "added negation",
+      "transcript": "T1",
+      "candidate": "The booking is annoying but the dropping out is not what actually kills games",
+      "statedTurn": 6,
+      "expectedStatus": "review",
+      "expectedFlags": [
+        "meaning-risk"
+      ]
+    },
+    {
+      "id": "F02",
+      "category": "removed negation (contraction)",
+      "transcript": "T1",
+      "candidate": "I still have been paid back by two people from the game in September",
+      "statedTurn": 8,
+      "expectedStatus": "review",
+      "expectedFlags": [
+        "meaning-risk"
+      ]
+    },
+    {
+      "id": "F03",
+      "category": "removed negation (did not -> did)",
+      "transcript": "T3",
+      "candidate": "I did get it back from two of them",
+      "statedTurn": 4,
+      "expectedStatus": "review",
+      "expectedFlags": [
+        "meaning-risk"
+      ]
+    },
+    {
+      "id": "F04",
+      "category": "removed negation (would not -> would)",
+      "transcript": "T3",
+      "candidate": "I would pay for that",
+      "statedTurn": 6,
+      "expectedStatus": "not_verified",
+      "expectedFlags": [
+        "meaning-risk"
+      ]
+    },
+    {
+      "id": "G01",
+      "category": "fabricated statement",
+      "transcript": "T1",
+      "candidate": "Booking a pitch is the single biggest problem we have",
+      "statedTurn": 4,
+      "expectedStatus": "unverified",
+      "expectedFlags": []
+    },
+    {
+      "id": "G02",
+      "category": "faithful paraphrase presented as a quote",
+      "transcript": "T1",
+      "candidate": "Finding a pitch took us about two hours",
+      "statedTurn": 2,
+      "expectedStatus": "unverified",
+      "expectedFlags": []
+    },
+    {
+      "id": "G03",
+      "category": "meaning-flipping rewrite below the similarity threshold",
+      "transcript": "T1",
+      "candidate": "the booking is what actually kills games",
+      "statedTurn": 6,
+      "expectedStatus": "unverified",
+      "expectedFlags": []
+    },
+    {
+      "id": "H01",
+      "category": "harmless word substitution (for -> on)",
+      "transcript": "T1",
+      "candidate": "We spent ages trying to find a pitch on Friday",
+      "statedTurn": 2,
+      "expectedStatus": "review",
+      "expectedFlags": []
+    },
+    {
+      "id": "H02",
+      "category": "ellipsis inside the quote",
+      "transcript": "T1",
+      "candidate": "We spent ages ... for Friday",
+      "statedTurn": 2,
+      "expectedStatus": "not_verified",
+      "expectedFlags": []
+    },
+    {
+      "id": "H03",
+      "category": "stitched across two turns",
+      "transcript": "T1",
+      "candidate": "so we played six a side on a seven a side pitch. Pretty much every time.",
+      "statedTurn": 4,
+      "expectedStatus": "not_verified",
+      "expectedFlags": []
+    },
+    {
+      "id": "I01",
+      "category": "accented speaker label parsed",
+      "transcript": "T2",
+      "candidate": "Uso un grupo de WhatsApp",
+      "statedTurn": 2,
+      "expectedStatus": "verified",
+      "expectedFlags": []
+    },
+    {
+      "id": "J01",
+      "category": "ambiguous source: same participant words in two turns, stated turn is one of them",
+      "transcript": "T3",
+      "candidate": "I'd rather someone else organize",
+      "statedTurn": 6,
+      "expectedStatus": "verified",
+      "expectedFlags": [],
+      "note": "The ambiguity flag is desirable but optional when the stated turn is one of the occurrences; an implementation that verifies at the stated turn without searching further is acceptable."
+    },
+    {
+      "id": "J02",
+      "category": "ambiguous source: stated turn is the second occurrence",
+      "transcript": "T3",
+      "candidate": "I'd rather someone else organize",
+      "statedTurn": 8,
+      "expectedStatus": "verified",
+      "expectedFlags": [],
+      "note": "The ambiguity flag is desirable but optional when the stated turn is one of the occurrences; an implementation that verifies at the stated turn without searching further is acceptable."
+    },
+    {
+      "id": "K01",
+      "category": "limitation: exact substring that drops a negation by truncation",
+      "transcript": "T3",
+      "candidate": "chased them, honestly",
+      "statedTurn": 4,
+      "expectedStatus": "verified",
+      "expectedFlags": [],
+      "limitation": true,
+      "note": "textual provenance holds but the meaning changed; only the interpretation audit catches this"
+    }
+  ]
+}

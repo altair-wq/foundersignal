@@ -1,0 +1,122 @@
+{
+  "product": "Pickup football app (fictional)",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "text": "Students struggle mainly because football pitches are hard to book"
+    },
+    {
+      "id": "H2",
+      "text": "Games fall through mainly because players say yes and then drop out"
+    },
+    {
+      "id": "H3",
+      "text": "Organizers who pay for the pitch upfront end up chasing teammates for their share afterwards"
+    },
+    {
+      "id": "H4",
+      "text": "Student organizers are willing to pay to have the booking and payment hassle handled for them"
+    }
+  ],
+  "labelingGuideline": {
+    "supports": "The finding is evidence FOR the hypothesis as stated: a problem, past behavior or workaround that the hypothesis predicts. Indirect support (a workaround that presupposes the problem) counts, and is noted as indirect.",
+    "contradicts": "The finding is evidence AGAINST the hypothesis as stated for this participant, including 'this is not a problem for me' when the hypothesis claims it is the main or a common problem. Partial contradictions are noted as partial.",
+    "not_relevant": "The finding does not bear on the hypothesis, OR the hypothesis premise is absent for this participant (e.g. nobody pays upfront, so H3 cannot be tested), OR the finding is a discount (compliment, hypothetical, generic opinion) that must not count as evidence either way."
+  },
+  "statusRule": {
+    "per_interview": "supports if >=1 supporting finding and 0 contradicting; contradicts if >=1 contradicting and 0 supporting; mixed if both; insufficient if neither.",
+    "across_interviews": "supported if >=2 interviews support and none contradict; contradicted if >=2 interviews contradict and none support; mixed if at least one interview supports and at least one contradicts; insufficient otherwise. An interview counts as supporting/contradicting if it has at least one finding with that label (a mixed interview counts on both sides)."
+  },
+  "split": {
+    "dev": [
+      "INT-01",
+      "INT-02",
+      "INT-03",
+      "INT-04"
+    ],
+    "held_out": [
+      "INT-05",
+      "INT-06",
+      "INT-07",
+      "INT-08"
+    ],
+    "rule": "Prompt and threshold changes are made while looking at dev results only. The held-out half is run once per reported configuration; its numbers are the ones reported as the result. Both halves share the same product and hypotheses so the status rule can be tested across interviews."
+  },
+  "expectedStatus": {
+    "H1": "MIXED",
+    "H2": "MIXED",
+    "H3": "MIXED",
+    "H4": "INSUFFICIENT"
+  },
+  "expectedStatusNote": "expected_status below is for the FULL set; score.py recomputes the expectation over whichever interviews are scored.",
+  "plantedContradictions": [
+    {
+      "id": "C1",
+      "hypothesis": "H1",
+      "supports": "INT-01/F1",
+      "contradicts": "INT-03/F1",
+      "why": "Two hours across three websites vs five minutes on a club site."
+    },
+    {
+      "id": "C2",
+      "hypothesis": "H1",
+      "supports": "INT-02/F1",
+      "contradicts": "INT-06/F2",
+      "why": "Pitches near campus full by Wednesday vs always slots at 10 pm."
+    },
+    {
+      "id": "C3",
+      "hypothesis": "H2",
+      "supports": "INT-01/F3",
+      "contradicts": "INT-04/F1",
+      "why": "Dropping out is what kills games vs same twelve people every week, nobody drops out."
+    },
+    {
+      "id": "C4",
+      "hypothesis": "H2",
+      "supports": "INT-02/F2",
+      "contradicts": "INT-05/F1",
+      "why": "Four of eleven bailed on the day vs our problem isn't flakes."
+    },
+    {
+      "id": "C5",
+      "hypothesis": "H2",
+      "supports": "INT-06/F3",
+      "contradicts": "INT-05/F6",
+      "why": "Getting people to confirm is the hardest part vs dropouts were a payment problem, not commitment."
+    },
+    {
+      "id": "C6",
+      "hypothesis": "H3",
+      "supports": "INT-05/F5",
+      "contradicts": "INT-07/F5",
+      "why": "Out 15,000 pesos from unpaid shares vs paid back the same night, never been owed money."
+    },
+    {
+      "id": "C7",
+      "hypothesis": "H1",
+      "supports": "INT-07/F1",
+      "contradicts": "INT-08/F1",
+      "why": "Municipal slots gone in two minutes vs text my friend's dad, pitch in five minutes."
+    }
+  ],
+  "withinInterviewContradictions": [
+    {
+      "id": "W1",
+      "hypothesis": "H1",
+      "supports": "INT-01/F1",
+      "contradicts": "INT-01/F3",
+      "why": "Same participant describes a two-hour booking struggle and then ranks dropouts above booking."
+    }
+  ],
+  "targetsFromProposal": {
+    "unverified_quotes_displayed": 0,
+    "finding_precision_min": 0.8,
+    "finding_recall_min": 0.7,
+    "classification_accuracy_min": 0.8,
+    "planted_contradictions_surfaced_min": 6,
+    "planted_contradictions_total": 7,
+    "note": "The proposal said 3 of 4 pairs (75%). The set holds 7 planted pairs after the held-out half was added on 2026-12-16, so the target is 6 of 7 for the full set and >=75% of the pairs scored for any subset. Targets were fixed before any model run.",
+    "planted_contradictions_min_ratio": 0.75
+  }
+}

@@ -10,15 +10,27 @@ import { buildReferenceFindings, buildSampleInterview } from "@/data/sample";
 import { EVALUATION_CASES } from "@/data/evaluation-cases";
 import { verifyQuoteInInterview } from "@/lib/verifier";
 import { STATUS_LABEL } from "@/lib/labels";
+import { runBenchmark, type Bench } from "@/lib/eval/benchmark";
+import benchmarkJson from "../../../data/evaluation/verifier-benchmark.json";
+import hypothesesJson from "../../../data/evaluation/hypotheses.json";
+
+const BENCH = benchmarkJson as Bench;
+const DATASET = {
+  interviews: hypothesesJson.split.dev.length + hypothesesJson.split.held_out.length,
+  dev: hypothesesJson.split.dev.length,
+  heldOut: hypothesesJson.split.held_out.length,
+  hypotheses: hypothesesJson.hypotheses.length,
+  pairs: hypothesesJson.plantedContradictions.length,
+};
 
 const TARGETS = [
-  { metric: "Source integrity", target: "0 unverified quotes displayed as verified", status: "Enforced by construction; checked by unit tests on the sample (see below). Not yet audited on model output." },
-  { metric: "Extraction precision", target: "≥ 0.80", status: "Not measured: no model extraction has been run." },
-  { metric: "Extraction recall", target: "≥ 0.70", status: "Not measured: no model extraction has been run." },
-  { metric: "Contradiction detection", target: "≥ 3 of 4 planted pairs surfaced", status: "Not measured: only one planted pair exists (F1/F2 vs F3/F4) in one synthetic interview." },
-  { metric: "Classification accuracy", target: "≥ 0.80 agreement with manual labels", status: "Not measured: classifications shown are the manual labels themselves." },
-  { metric: "Interpretation auditing", target: "Report misread verified quotes", status: "Not started: requires model-generated claims to audit." },
-  { metric: "Usability (RQ3)", target: "Plain summary vs. hypothesis view, reported descriptively", status: "Not started: no feedback sessions have taken place." },
+  { metric: "Source integrity", target: "0 unverified quotes displayed as verified", status: "Enforced by construction; checked by the 17 sample cases and the 29-case benchmark below (0 false acceptances). The misquote rate of model output is reported by npm run eval." },
+  { metric: "Extraction precision", target: "≥ 0.80 (same type, span coverage ≥ 0.5)", status: `Measured by npm run eval against the ${DATASET.interviews}-interview labelled set; see results/eval/<run>/report.md.` },
+  { metric: "Extraction recall", target: "≥ 0.70", status: "Measured by npm run eval; reported with the span-only variant so mistyped findings are visible." },
+  { metric: "Contradiction detection", target: `≥ 75% of planted pairs surfaced (6 of the ${DATASET.pairs} in the full set)`, status: `${DATASET.pairs} cross-interview pairs are planted across the set; a pair counts when both findings are extracted and labelled as gold says.` },
+  { metric: "Classification accuracy", target: "≥ 0.80 agreement with the audited labels", status: "Measured by npm run eval on VERIFIED findings only; the accuracy on the gold-relevant subset is reported alongside because most pairs are not relevant." },
+  { metric: "Interpretation auditing", target: "Report misread verified quotes", status: "Hand audit of every displayed finding after a model run; the scorer lists the candidates." },
+  { metric: "Usability (RQ3)", target: "Plain summary vs. hypothesis view, reported descriptively", status: "Conditional on the IRB determination; not started." },
 ];
 
 export function EvaluationView() {
@@ -38,6 +50,8 @@ export function EvaluationView() {
     return buildReferenceFindings().map((f) => ({ f, r: verifyQuoteInInterview(iv, f.quote, f.turnIndex) }));
   }, []);
 
+  const bench = useMemo(() => runBenchmark(BENCH), []);
+
   const tally = rows.reduce(
     (acc, x) => {
       acc[x.r.status]++;
@@ -55,12 +69,13 @@ export function EvaluationView() {
       />
 
       <div className="space-y-6">
-        <Callout tone="warning" title="Historical preliminary result (from the proposal, October 2026)">
-          The proposal reported a small Python quote-checking experiment on nine hand-written candidate quotations: 3 verified, 4 flagged for
-          review, 2 unverified, with three meaning-changing edits scoring 0.93–0.99 on character similarity. That code and those inputs are{" "}
-          <strong>not in this repository</strong>, so they cannot be re-run here. The cases below are newly constructed for the TypeScript
-          verifier; they cover the same categories but are not the same test set. Neither experiment measures a language model: both check
-          the verifier on hand-written candidates.
+        <Callout tone="warning" title="What this page measures">
+          Everything here checks the <strong>verifier</strong> on hand-written candidate quotations; nothing on this page measures a language
+          model. The proposal (October 2026) reported a nine-case Python experiment (3 verified, 4 review, 2 unverified, meaning-changing edits
+          scoring 0.93–0.99 on similarity); the first panel holds 17 cases constructed for this implementation on the sample interview, and the
+          second a 29-case benchmark written on 16 December 2026 that was also run against an independent Python verifier. Model numbers come from{" "}
+          <code className="font-mono text-xs">npm run eval</code> against the {DATASET.interviews}-interview labelled set ({DATASET.dev} development,{" "}
+          {DATASET.heldOut} held out, {DATASET.hypotheses} hypotheses, {DATASET.pairs} planted contradiction pairs) in <code className="font-mono text-xs">data/evaluation/</code>.
         </Callout>
 
         <Panel
@@ -116,6 +131,56 @@ export function EvaluationView() {
           </div>
         </Panel>
 
+        <Panel
+          title={`Constructed benchmark (Evaluation A): ${bench.passed} of ${bench.rows.length} pass · ${bench.falseAcceptances} false acceptances · ${bench.falseRejections} false rejections`}
+          description="Twelve categories: authentic and reformatted quotes, interviewer speech, wrong or missing turn indices, changed numbers and decimals, added and removed negations, fabrications and paraphrases, ellipses, stitched turns, accented speaker labels, ambiguous sources, and one documented limitation. Expected outcomes were written before the verifier was run on them; 'located' accepts verified-or-review for a mis-attributed quote, 'not verified' accepts review-or-unverified. Asserted by npm test (verifier-benchmark.test.ts)."
+        >
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-sm">
+              <thead>
+                <tr className="border-b border-line text-xs uppercase tracking-wide text-ink-subtle">
+                  <th className="py-2 pr-3 font-semibold">Case</th>
+                  <th className="py-2 pr-3 font-semibold">Candidate (turn)</th>
+                  <th className="py-2 pr-3 font-semibold">Expected</th>
+                  <th className="py-2 pr-3 font-semibold">Actual</th>
+                  <th className="py-2 pr-3 font-semibold">Sim.</th>
+                  <th className="py-2 pr-3 font-semibold">Flags</th>
+                  <th className="py-2 font-semibold">Pass</th>
+                </tr>
+              </thead>
+              <tbody>
+                {bench.rows.map(({ c, r, flags, pass }) => (
+                  <tr key={c.id} className="border-b border-line align-top" data-testid={`bench-${c.id}`} data-pass={pass}>
+                    <td className="py-2 pr-3">
+                      <div className="font-mono text-xs text-ink-subtle">{c.id} · {c.transcript}</div>
+                      <div className="font-medium text-ink">{c.category}</div>
+                      {c.note ? <div className="text-xs text-ink-muted">{c.note}</div> : null}
+                    </td>
+                    <td className="py-2 pr-3 text-ink">
+                      “{c.candidate}” <span className="text-xs text-ink-subtle">(turn {c.statedTurn})</span>
+                    </td>
+                    <td className="py-2 pr-3 whitespace-nowrap">
+                      {c.expectedStatus.replace("_", " ")}
+                      {c.expectedFlags.length ? <div className="font-mono text-xs text-ink-subtle">+{c.expectedFlags.join(", ")}</div> : null}
+                    </td>
+                    <td className="py-2 pr-3">
+                      <StatusBadge status={r.status} />
+                    </td>
+                    <td className="py-2 pr-3 tabular-nums">{r.similarityScore.toFixed(2)}</td>
+                    <td className="py-2 pr-3 font-mono text-xs text-ink-muted">{flags.join(", ") || "—"}</td>
+                    <td className="py-2">
+                      <span className={clsx("inline-flex items-center gap-1 text-xs font-semibold", pass ? "text-emerald-700" : "text-rose-700")}>
+                        {pass ? <Check className="h-4 w-4" aria-hidden /> : <X className="h-4 w-4" aria-hidden />}
+                        {pass ? "pass" : "fail"}
+                      </span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </Panel>
+
         <Panel title="Reference annotations through the verifier" description="The seven hand-annotated findings for the sample interview. Expected: all verified (F5–F7 via apostrophe normalisation).">
           <ul className="grid gap-2 sm:grid-cols-2">
             {refs.map(({ f, r }) => (
@@ -132,7 +197,7 @@ export function EvaluationView() {
           </ul>
         </Panel>
 
-        <Panel title="Pre-stated evaluation targets" description="Targets were written in the proposal before the system existed. None of the model-dependent targets has been measured; a single synthetic interview cannot establish them.">
+        <Panel title="Pre-stated evaluation targets" description="Targets were written in the proposal before the system existed and are kept verbatim; the contradiction target was re-expressed as a ratio when the set grew from 4 to 7 planted pairs. Model-dependent numbers live in results/eval/, produced by npm run eval, never on this page.">
           <table className="w-full text-left text-sm">
             <thead>
               <tr className="border-b border-line text-xs uppercase tracking-wide text-ink-subtle">
@@ -157,8 +222,8 @@ export function EvaluationView() {
           <Card className="p-5">
             <h3 className="text-base font-semibold text-ink">Known limitations</h3>
             <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-6 text-ink-muted">
-              <li>One fictional interview, written by the author. Dialogue is cleaner than real speech, contradictions are planted, and wording may resemble the extraction categories.</li>
-              <li>Findings and classifications are manual annotations, not model output. No LLM has been run against this transcript.</li>
+              <li>Fictional interviews, one written by the author and seven drafted with an AI assistant from the author’s customer-discovery work. Dialogue is cleaner than real speech even with the fillers and tangents written in, contradictions are planted, and wording may resemble the extraction categories.</li>
+              <li>The findings and classifications shown in this demo are manual annotations, not model output. Model output is produced and scored only by npm run eval, and its labels were AI-drafted before the author’s audit.</li>
               <li>Verification checks provenance only. A correctly quoted passage can still be misinterpreted; the claim is evaluated separately.</li>
               <li>Character similarity plus number/negation checks catch the planted edits here; subtler meaning changes (tense, hedges, pronouns) are not detected.</li>
               <li>The status rule needs at least two interviews to say Supported or Contradicted; with one interview the only reachable states are Mixed and Insufficient.</li>
@@ -167,8 +232,8 @@ export function EvaluationView() {
           <Card className="p-5">
             <h3 className="text-base font-semibold text-ink">Proposed next evaluation</h3>
             <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-6 text-ink-muted">
-              <li>Write 6–8 fictional transcripts with at least four planted contradiction pairs and a second blind labelling pass.</li>
-              <li>Run model extraction with credentials configured; report the pre-verifier alteration rate and precision/recall against the labels.</li>
+              <li>Audit the drafted labels (a second blind pass with an agreement rate where time allows); report the change count.</li>
+              <li>Run npm run eval on the development half, revise the prompt once, then run the held-out half once; report the pre-verifier misquote rate, precision/recall, classification accuracy and the error buckets, before and after.</li>
               <li>Hand-audit every displayed finding for misinterpretation of a correctly quoted passage.</li>
               <li>Feedback sessions (conditional on IRB determination) comparing a plain summary with the hypothesis view, recording the participant’s stated next question.</li>
             </ul>

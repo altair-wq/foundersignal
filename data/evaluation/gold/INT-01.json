@@ -1,0 +1,136 @@
+{
+  "interviewId": "INT-01",
+  "split": "dev",
+  "product": "Pickup football app (fictional)",
+  "source": "Synthetic interview written for the CP191 proposal (2025-10-24); H1 labels from the proposal, H2-H4 labels added 2026-11-30 as a DRAFT until audited.",
+  "turnConvention": "1-based turn number as the app numbers turns (each line of the transcript is one turn)",
+  "audit": {
+    "audited_by": null,
+    "audited_on": null,
+    "labels_changed": null
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "type": "problem",
+      "claim": "Finding a pitch took about two hours across several sites and messages",
+      "quote": "We spent ages trying to find a pitch for Friday",
+      "turnIndex": 2
+    },
+    {
+      "id": "F2",
+      "type": "problem",
+      "claim": "The late slot caused two dropouts",
+      "quote": "two people dropped out because it was too late",
+      "turnIndex": 4
+    },
+    {
+      "id": "F3",
+      "type": "problem",
+      "claim": "Participant says dropouts, not booking, are what cancels games",
+      "quote": "The booking is annoying but the dropping out is what actually kills games",
+      "turnIndex": 6
+    },
+    {
+      "id": "F4",
+      "type": "past_behavior",
+      "claim": "A booked game was cancelled when only four people came",
+      "quote": "only four people showed up, so we cancelled",
+      "turnIndex": 6
+    },
+    {
+      "id": "F5",
+      "type": "problem",
+      "claim": "The organizer fronts payment and chases people for weeks",
+      "quote": "I still haven't been paid back by two people from the game in September",
+      "turnIndex": 8
+    },
+    {
+      "id": "F6",
+      "type": "discount",
+      "claim": "Hypothetical enthusiasm for an app; not evidence of demand",
+      "quote": "Yeah, probably, that sounds great. I'd definitely use something like that.",
+      "turnIndex": 10
+    },
+    {
+      "id": "F7",
+      "type": "workaround",
+      "claim": "Coordinates with a WhatsApp group, a shared sheet and bookmarked pitch sites",
+      "quote": "WhatsApp group, a shared Google Sheet one guy set up for who's in, and I bookmark the pitch websites",
+      "turnIndex": 12
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "text": "Students struggle mainly because football pitches are hard to book",
+      "goldLabels": {
+        "F1": "SUPPORTS",
+        "F2": "SUPPORTS",
+        "F3": "CONTRADICTS",
+        "F4": "CONTRADICTS",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "MIXED",
+      "note": "Within one interview the participant both describes a two-hour booking struggle and explicitly ranks dropouts above booking as the real problem.",
+      "labelNotes": {
+        "F2": "Indirect support: a poor booking slot was upstream of the dropouts.",
+        "F4": "Partial contradiction: a game failed despite a booked pitch, so booking is not the only cause; it does not prove booking is not the most common one."
+      }
+    },
+    {
+      "id": "H2",
+      "text": "Games fall through mainly because players say yes and then drop out",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "SUPPORTS",
+        "F3": "SUPPORTS",
+        "F4": "SUPPORTS",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "SUPPORTS",
+      "note": "Participant ranks dropouts above booking as what kills games; two dropout events described.",
+      "labelNotes": {
+        "F2": "Direct: two players dropped out after saying yes (cause was the late slot, but the dropout happened)."
+      }
+    },
+    {
+      "id": "H3",
+      "text": "Organizers who pay for the pitch upfront end up chasing teammates for their share afterwards",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "SUPPORTS",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "SUPPORTS",
+      "labelNotes": {
+        "F5": "Direct: same turn states 'One person pays and then chases everyone. I'm usually that person.'"
+      }
+    },
+    {
+      "id": "H4",
+      "text": "Student organizers are willing to pay to have the booking and payment hassle handled for them",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "INSUFFICIENT",
+      "labelNotes": {
+        "F6": "Hypothetical enthusiasm ('I'd definitely use something like that') is discounted; says nothing about paying."
+      }
+    }
+  ]
+}

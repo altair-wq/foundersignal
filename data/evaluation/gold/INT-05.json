@@ -1,0 +1,137 @@
+{
+  "interviewId": "INT-05",
+  "split": "held_out",
+  "product": "Pickup football app (fictional)",
+  "source": "Synthetic interview drafted with Claude on 2026-11-30 for the FounderSignal evaluation set. Labels are a DRAFT until audited; see audit field.",
+  "turnConvention": "1-based turn number as the app numbers turns (each line of the transcript is one turn)",
+  "audit": {
+    "audited_by": null,
+    "audited_on": null,
+    "labels_changed": null
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "type": "problem",
+      "claim": "Participant says the problem is that nobody wants to organize, not flaky players",
+      "quote": "Our problem isn't flakes, it's that nobody wants to organize",
+      "turnIndex": 2
+    },
+    {
+      "id": "F2",
+      "type": "past_behavior",
+      "claim": "For two years one person booked, collected money and chased people with no help",
+      "quote": "For two years I was the one who booked, collected money, and chased people, and nobody else would do any of it",
+      "turnIndex": 2
+    },
+    {
+      "id": "F3",
+      "type": "past_behavior",
+      "claim": "Now pays a league organizer 4,000 pesos a month to handle pitch, referee and logistics",
+      "quote": "We pay the organizer 4,000 pesos each per month and he handles the pitch, the referee, everything",
+      "turnIndex": 4
+    },
+    {
+      "id": "F4",
+      "type": "workaround",
+      "claim": "Introduced a pay-by-Wednesday-or-don't-play rule after being burned",
+      "quote": "you send me your share on Mercado Pago by Wednesday or you don't play",
+      "turnIndex": 6
+    },
+    {
+      "id": "F5",
+      "type": "past_behavior",
+      "claim": "Was out 15,000 pesos at one point from unpaid shares; one debt still open from last year",
+      "quote": "I was out 15,000 pesos at one point from people who swore they'd pay me back",
+      "turnIndex": 8
+    },
+    {
+      "id": "F6",
+      "type": "past_behavior",
+      "claim": "Once people prepaid, dropouts almost stopped; participant reframes dropouts as a payment problem",
+      "quote": "When there's money on the line people show up. The dropouts were a payment problem, not a commitment problem",
+      "turnIndex": 10
+    },
+    {
+      "id": "F7",
+      "type": "discount",
+      "claim": "Future-tense preference to pay someone rather than organize again; not behavior",
+      "quote": "No. I'm done. I'd rather pay someone",
+      "turnIndex": 12
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "text": "Students struggle mainly because football pitches are hard to book",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "INSUFFICIENT",
+      "labelNotes": {
+        "F1": "Not relevant: booking is not mentioned; the contrast drawn is flakes vs organizer burden."
+      }
+    },
+    {
+      "id": "H2",
+      "text": "Games fall through mainly because players say yes and then drop out",
+      "goldLabels": {
+        "F1": "CONTRADICTS",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "CONTRADICTS",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "CONTRADICTS",
+      "labelNotes": {
+        "F1": "Direct: participant denies that flakes are the problem.",
+        "F6": "Direct: dropouts attributed to payment, not commitment; prepayment stopped them."
+      }
+    },
+    {
+      "id": "H3",
+      "text": "Organizers who pay for the pitch upfront end up chasing teammates for their share afterwards",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "SUPPORTS",
+        "F3": "NOT_RELEVANT",
+        "F4": "SUPPORTS",
+        "F5": "SUPPORTS",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "SUPPORTS",
+      "labelNotes": {
+        "F2": "Indirect: chasing people for money as a recurring organizer task.",
+        "F4": "Indirect: the prepayment rule exists because chasing was a pain."
+      }
+    },
+    {
+      "id": "H4",
+      "text": "Student organizers are willing to pay to have the booking and payment hassle handled for them",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "SUPPORTS",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "SUPPORTS",
+      "note": "Only interview with behavioral evidence of paying for the hassle to be handled.",
+      "labelNotes": {
+        "F3": "Direct past behavior: pays monthly to have booking and logistics handled.",
+        "F7": "Not relevant: stated future preference; F3 is the behavioral evidence."
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "interviewId": "INT-06",
+  "split": "held_out",
+  "product": "Pickup football app (fictional)",
+  "source": "Synthetic interview drafted with Claude on 2026-11-30 for the FounderSignal evaluation set. Labels are a DRAFT until audited; see audit field.",
+  "turnConvention": "1-based turn number as the app numbers turns (each line of the transcript is one turn)",
+  "audit": {
+    "audited_by": null,
+    "audited_on": null,
+    "labels_changed": null
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "type": "past_behavior",
+      "claim": "Fourteen voted yes in a poll; booked a 10 pm slot because it is cheap and available",
+      "quote": "fourteen people voted yes, and I booked for Sunday at ten at night because that's when it's cheap and free",
+      "turnIndex": 2
+    },
+    {
+      "id": "F2",
+      "type": "past_behavior",
+      "claim": "Slots are always available late at night; early slots go fast",
+      "quote": "There are always slots if you're willing to play at 10 pm",
+      "turnIndex": 4
+    },
+    {
+      "id": "F3",
+      "type": "problem",
+      "claim": "Getting people to confirm is the hardest part despite three reminders",
+      "quote": "The hardest part is getting people to actually confirm, I send three reminders and people still say maybe an hour before",
+      "turnIndex": 6
+    },
+    {
+      "id": "F4",
+      "type": "past_behavior",
+      "claim": "Nine of fourteen showed up, described as normal",
+      "quote": "Nine. Which is normal",
+      "turnIndex": 6
+    },
+    {
+      "id": "F5",
+      "type": "workaround",
+      "claim": "Keeps a second chat of nearby players to ping at the last minute",
+      "quote": "I have a second chat of people who live close to the pitch, I ping them at the last minute",
+      "turnIndex": 8
+    },
+    {
+      "id": "F6",
+      "type": "past_behavior",
+      "claim": "Cost is split among those who show up on the night; nobody is owed money",
+      "quote": "Whoever shows up splits it, cash or transfer on the night",
+      "turnIndex": 10
+    },
+    {
+      "id": "F7",
+      "type": "discount",
+      "claim": "Hypothetical enthusiasm; no concrete need expressed",
+      "quote": "Honestly if it existed I'd tell everyone I know",
+      "turnIndex": 12
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "text": "Students struggle mainly because football pitches are hard to book",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "CONTRADICTS",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "CONTRADICTS",
+      "labelNotes": {
+        "F1": "Not relevant on its own: the late slot was chosen for price; F2 carries the availability claim.",
+        "F2": "Partial: slots exist but only late; the same turn says eight o'clock slots go fast."
+      }
+    },
+    {
+      "id": "H2",
+      "text": "Games fall through mainly because players say yes and then drop out",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "SUPPORTS",
+        "F4": "SUPPORTS",
+        "F5": "SUPPORTS",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "SUPPORTS",
+      "note": "Confirmation and no-shows are the described pain; booking is not.",
+      "labelNotes": {
+        "F4": "Direct: 9 of 14 who said yes came.",
+        "F5": "Indirect: a standing workaround for short numbers."
+      }
+    },
+    {
+      "id": "H3",
+      "text": "Organizers who pay for the pitch upfront end up chasing teammates for their share afterwards",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "INSUFFICIENT",
+      "labelNotes": {
+        "F6": "Not relevant: nobody pays upfront, so the hypothesis premise is absent."
+      }
+    },
+    {
+      "id": "H4",
+      "text": "Student organizers are willing to pay to have the booking and payment hassle handled for them",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "INSUFFICIENT"
+    }
+  ]
+}

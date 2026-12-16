@@ -1,0 +1,135 @@
+{
+  "interviewId": "INT-03",
+  "split": "dev",
+  "product": "Pickup football app (fictional)",
+  "source": "Synthetic interview drafted with Claude on 2026-11-30 for the FounderSignal evaluation set. Labels are a DRAFT until audited; see audit field.",
+  "turnConvention": "1-based turn number as the app numbers turns (each line of the transcript is one turn)",
+  "audit": {
+    "audited_by": null,
+    "audited_on": null,
+    "labels_changed": null
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "type": "past_behavior",
+      "claim": "Booking takes five minutes through a club membership; never the problem for this organizer",
+      "quote": "Booking took me five minutes on the club's website, I have a membership so I just pick a slot",
+      "turnIndex": 2
+    },
+    {
+      "id": "F2",
+      "type": "problem",
+      "claim": "The real problem is finding enough players who can actually play",
+      "quote": "Getting ten people who can actually play",
+      "turnIndex": 4
+    },
+    {
+      "id": "F3",
+      "type": "past_behavior",
+      "claim": "Last-minute recruiting via Instagram produced mismatched players and an unbalanced game",
+      "quote": "I posted on my Instagram story at noon and got two randoms, one of whom had never played before, so the game was lopsided and people were annoyed",
+      "turnIndex": 4
+    },
+    {
+      "id": "F4",
+      "type": "workaround",
+      "claim": "Fills gaps through group chats, stories and merging with other short-handed groups at the club",
+      "quote": "I message three or four group chats, post a story, and if that fails I ask the guy at the club if any other group is short",
+      "turnIndex": 6
+    },
+    {
+      "id": "F5",
+      "type": "past_behavior",
+      "claim": "Core group rarely drops out; only recruited extras are flaky",
+      "quote": "Rarely, honestly. My core group is reliable",
+      "turnIndex": 8
+    },
+    {
+      "id": "F6",
+      "type": "past_behavior",
+      "claim": "Organizing takes about ten minutes a week and is not felt as a burden",
+      "quote": "The organizing itself is ten minutes a week, it's not a burden",
+      "turnIndex": 10
+    },
+    {
+      "id": "F7",
+      "type": "discount",
+      "claim": "Hypothetical enthusiasm for an app; not evidence",
+      "quote": "Oh for sure, I would love an app for this, send it to me when it's ready",
+      "turnIndex": 12
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "text": "Students struggle mainly because football pitches are hard to book",
+      "goldLabels": {
+        "F1": "CONTRADICTS",
+        "F2": "CONTRADICTS",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "CONTRADICTS",
+      "note": "Counter-case: booking is easy via membership; the struggle is recruiting players.",
+      "labelNotes": {
+        "F1": "Direct: booking is trivial for this organizer (membership).",
+        "F2": "Partial: names a different main struggle (players, not booking); contradicts the 'mainly' claim."
+      }
+    },
+    {
+      "id": "H2",
+      "text": "Games fall through mainly because players say yes and then drop out",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "CONTRADICTS",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "CONTRADICTS",
+      "labelNotes": {
+        "F5": "Partial: core group reliable; recruited extras are flaky."
+      }
+    },
+    {
+      "id": "H3",
+      "text": "Organizers who pay for the pitch upfront end up chasing teammates for their share afterwards",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "INSUFFICIENT",
+      "labelNotes": {
+        "F6": "Not relevant: no upfront payment described, so the hypothesis premise is absent."
+      }
+    },
+    {
+      "id": "H4",
+      "text": "Student organizers are willing to pay to have the booking and payment hassle handled for them",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "INSUFFICIENT",
+      "labelNotes": {
+        "F6": "Not relevant: no hassle to pay away; gives no evidence about willingness to pay."
+      }
+    }
+  ]
+}

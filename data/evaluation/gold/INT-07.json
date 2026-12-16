@@ -1,0 +1,147 @@
+{
+  "interviewId": "INT-07",
+  "split": "held_out",
+  "product": "Pickup football app (fictional)",
+  "source": "Synthetic interview drafted with Claude on 2026-12-16 for the HELD-OUT half of the FounderSignal evaluation set (messier speech: fillers, tangents, self-corrections). Labels are a DRAFT until audited.",
+  "turnConvention": "1-based turn number as the app numbers turns (each line of the transcript is one turn)",
+  "audit": {
+    "audited_by": null,
+    "audited_on": null,
+    "labels_changed": null
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "type": "problem",
+      "claim": "Municipal pitch slots are gone within two minutes of release; booking is a lottery",
+      "quote": "the municipal pitches, which are a lottery, you refresh the page at 9 am and the slots are gone in two minutes",
+      "turnIndex": 2
+    },
+    {
+      "id": "F2",
+      "type": "past_behavior",
+      "claim": "Got a municipal slot only twice in four weeks last month",
+      "quote": "Last month I got a slot twice out of four weeks",
+      "turnIndex": 2
+    },
+    {
+      "id": "F3",
+      "type": "past_behavior",
+      "claim": "Two weeks ago the game did not happen",
+      "quote": "Two weeks ago we didn't play",
+      "turnIndex": 4
+    },
+    {
+      "id": "F4",
+      "type": "problem",
+      "claim": "The fallback private complex costs double and the organizer gets blamed for the price",
+      "quote": "it's double the price, so people complain, and then I'm the bad guy for the price",
+      "turnIndex": 4
+    },
+    {
+      "id": "F5",
+      "type": "past_behavior",
+      "claim": "Organizer pays upfront and is paid back the same night; has never been owed money",
+      "quote": "people pay me back the same night, it's a running joke that I'm the bank. I've never been owed money",
+      "turnIndex": 6
+    },
+    {
+      "id": "F6",
+      "type": "workaround",
+      "claim": "One habitual dropout is counted as half a person when planning numbers",
+      "quote": "it's usually the same guy, we know he's fifty-fifty so we count him as half a person",
+      "turnIndex": 8
+    },
+    {
+      "id": "F7",
+      "type": "discount",
+      "claim": "Hypothetical enthusiasm and a claim about everyone else; not evidence",
+      "quote": "I mean yeah, that'd be amazing, everyone would use that",
+      "turnIndex": 10
+    },
+    {
+      "id": "F8",
+      "type": "workaround",
+      "claim": "Uses WhatsApp, the municipal site and a Monday alarm two minutes before slots open",
+      "quote": "WhatsApp and the municipal website, and I set an alarm for 8:58 on Mondays",
+      "turnIndex": 12
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "text": "Students struggle mainly because football pitches are hard to book",
+      "goldLabels": {
+        "F1": "SUPPORTS",
+        "F2": "SUPPORTS",
+        "F3": "SUPPORTS",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT",
+        "F8": "SUPPORTS"
+      },
+      "goldStatus": "SUPPORTS",
+      "labelNotes": {
+        "F3": "Indirect: the turn describes not playing when no municipal slot is found and the fallback is too expensive.",
+        "F4": "Not relevant: a price complaint about the fallback venue, not about availability.",
+        "F8": "Indirect: the alarm is a workaround for slots that disappear in minutes."
+      }
+    },
+    {
+      "id": "H2",
+      "text": "Games fall through mainly because players say yes and then drop out",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "SUPPORTS",
+        "F7": "NOT_RELEVANT",
+        "F8": "NOT_RELEVANT"
+      },
+      "goldStatus": "SUPPORTS",
+      "labelNotes": {
+        "F6": "Indirect and partial: one known dropout, planned around; participant says it is only sometimes a problem."
+      }
+    },
+    {
+      "id": "H3",
+      "text": "Organizers who pay for the pitch upfront end up chasing teammates for their share afterwards",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "CONTRADICTS",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT",
+        "F8": "NOT_RELEVANT"
+      },
+      "goldStatus": "CONTRADICTS",
+      "note": "Counter-case for H3: pays upfront but is always repaid the same night.",
+      "labelNotes": {
+        "F5": "Direct: pays upfront and is never chased or owed; the hypothesis predicts the opposite."
+      }
+    },
+    {
+      "id": "H4",
+      "text": "Student organizers are willing to pay to have the booking and payment hassle handled for them",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT",
+        "F8": "NOT_RELEVANT"
+      },
+      "goldStatus": "INSUFFICIENT",
+      "labelNotes": {
+        "F7": "Hypothetical enthusiasm, discounted."
+      }
+    }
+  ]
+}

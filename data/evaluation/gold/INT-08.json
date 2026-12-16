@@ -1,0 +1,158 @@
+{
+  "interviewId": "INT-08",
+  "split": "held_out",
+  "product": "Pickup football app (fictional)",
+  "source": "Synthetic interview drafted with Claude on 2026-12-16 for the HELD-OUT half of the FounderSignal evaluation set (messier speech: fillers, tangents, self-corrections). Labels are a DRAFT until audited.",
+  "turnConvention": "1-based turn number as the app numbers turns (each line of the transcript is one turn)",
+  "audit": {
+    "audited_by": null,
+    "audited_on": null,
+    "labels_changed": null
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "type": "past_behavior",
+      "claim": "Booking takes five minutes through a friend's father who runs a club",
+      "quote": "my friend's dad runs a club in Saavedra, so I text him and we have a pitch, done, five minutes",
+      "turnIndex": 2
+    },
+    {
+      "id": "F2",
+      "type": "problem",
+      "claim": "Twelve yeses on Tuesday become seven on Saturday morning",
+      "quote": "I'll have twelve yeses on Tuesday and on Saturday morning it's like, sorry bro, hungover, sorry, my girlfriend, whatever, and we're at seven",
+      "turnIndex": 4
+    },
+    {
+      "id": "F3",
+      "type": "past_behavior",
+      "claim": "Three consecutive Saturdays played with uneven teams; organizer is about to quit",
+      "quote": "Three Saturdays in a row now we've played with uneven teams",
+      "turnIndex": 4
+    },
+    {
+      "id": "F4",
+      "type": "past_behavior",
+      "claim": "A cancel-after-Friday-still-pay rule was tried; nobody paid",
+      "quote": "if you cancel after Friday you still pay. Nobody paid",
+      "turnIndex": 6
+    },
+    {
+      "id": "F5",
+      "type": "workaround",
+      "claim": "Keeps a backup list of four or five players to ping on Saturday morning",
+      "quote": "I have four or five guys who come if I ping them Saturday morning",
+      "turnIndex": 6
+    },
+    {
+      "id": "F6",
+      "type": "problem",
+      "claim": "Fronts the money and chases three people for a week after every game",
+      "quote": "in practice I front it and then I'm chasing three people for a week every single time",
+      "turnIndex": 8
+    },
+    {
+      "id": "F7",
+      "type": "past_behavior",
+      "claim": "One player still owes money from two games ago",
+      "quote": "One guy owes me from two games ago",
+      "turnIndex": 8
+    },
+    {
+      "id": "F8",
+      "type": "discount",
+      "claim": "Says he would not pay; hypothetical, and booking is free for this group",
+      "quote": "Pay? No. I mean, for what, the booking's free for us basically",
+      "turnIndex": 10
+    },
+    {
+      "id": "F9",
+      "type": "workaround",
+      "claim": "Moved games to Sundays to reduce hangover dropouts; helped a bit",
+      "quote": "we tried playing Sundays instead of Saturdays, fewer hangovers, that actually helped a bit",
+      "turnIndex": 12
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "text": "Students struggle mainly because football pitches are hard to book",
+      "goldLabels": {
+        "F1": "CONTRADICTS",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT",
+        "F8": "NOT_RELEVANT",
+        "F9": "NOT_RELEVANT"
+      },
+      "goldStatus": "CONTRADICTS",
+      "labelNotes": {
+        "F1": "Direct: booking is trivial for this organizer; same turn says it is not the problem at all."
+      }
+    },
+    {
+      "id": "H2",
+      "text": "Games fall through mainly because players say yes and then drop out",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "SUPPORTS",
+        "F3": "SUPPORTS",
+        "F4": "SUPPORTS",
+        "F5": "SUPPORTS",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT",
+        "F8": "NOT_RELEVANT",
+        "F9": "SUPPORTS"
+      },
+      "goldStatus": "SUPPORTS",
+      "note": "Strongest dropout case in the set; booking is explicitly not the problem.",
+      "labelNotes": {
+        "F4": "Indirect: a countermeasure against dropouts was tried, which presupposes the problem.",
+        "F5": "Indirect: a standing workaround for short numbers.",
+        "F9": "Indirect: schedule changed to reduce dropouts."
+      }
+    },
+    {
+      "id": "H3",
+      "text": "Organizers who pay for the pitch upfront end up chasing teammates for their share afterwards",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "SUPPORTS",
+        "F7": "SUPPORTS",
+        "F8": "NOT_RELEVANT",
+        "F9": "NOT_RELEVANT"
+      },
+      "goldStatus": "SUPPORTS",
+      "labelNotes": {
+        "F6": "Direct: fronts the money (same turn) and chases three people every game."
+      }
+    },
+    {
+      "id": "H4",
+      "text": "Student organizers are willing to pay to have the booking and payment hassle handled for them",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT",
+        "F8": "NOT_RELEVANT",
+        "F9": "NOT_RELEVANT"
+      },
+      "goldStatus": "INSUFFICIENT",
+      "labelNotes": {
+        "F8": "Hypothetical refusal is discounted like hypothetical enthusiasm; the factual part (booking is free) does not bear on willingness to pay."
+      }
+    }
+  ]
+}

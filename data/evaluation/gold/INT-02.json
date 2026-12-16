@@ -1,0 +1,133 @@
+{
+  "interviewId": "INT-02",
+  "split": "dev",
+  "product": "Pickup football app (fictional)",
+  "source": "Synthetic interview drafted with Claude on 2026-11-30 for the FounderSignal evaluation set. Labels are a DRAFT until audited; see audit field.",
+  "turnConvention": "1-based turn number as the app numbers turns (each line of the transcript is one turn)",
+  "audit": {
+    "audited_by": null,
+    "audited_on": null,
+    "labels_changed": null
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "type": "problem",
+      "claim": "Pitches near campus are fully booked by Wednesday every week; fallback is a pitch forty minutes away",
+      "quote": "The pitches near campus are fully booked by Wednesday, every single week",
+      "turnIndex": 2
+    },
+    {
+      "id": "F2",
+      "type": "past_behavior",
+      "claim": "Four of eleven confirmed players dropped out on the day after the pitch was already paid",
+      "quote": "Thursday morning three people bailed in the chat, one just didn't show, so we had seven and I had already paid for the pitch",
+      "turnIndex": 4
+    },
+    {
+      "id": "F3",
+      "type": "problem",
+      "claim": "Organizer pays upfront and chases two or three people for a week; one debt from October is still open",
+      "quote": "There's always two or three I have to chase for a week, and honestly one guy from October still owes me",
+      "turnIndex": 6
+    },
+    {
+      "id": "F4",
+      "type": "past_behavior",
+      "claim": "Tried requiring money upfront to stop dropouts; nobody complied, abandoned after two weeks",
+      "quote": "I tried making people put money in first. Nobody did it, so I dropped it after two weeks",
+      "turnIndex": 8
+    },
+    {
+      "id": "F5",
+      "type": "workaround",
+      "claim": "Overbooks by asking for twelve players expecting nine to come",
+      "quote": "Now I just overbook, I ask for twelve knowing nine will come",
+      "turnIndex": 8
+    },
+    {
+      "id": "F6",
+      "type": "discount",
+      "claim": "Compliment and generic claim about other people's demand; not evidence",
+      "quote": "Honestly this is a cool idea, I think a lot of people would want something like that",
+      "turnIndex": 10
+    },
+    {
+      "id": "F7",
+      "type": "workaround",
+      "claim": "Coordinates with a WhatsApp poll and tracks debts in a phone note",
+      "quote": "A WhatsApp group with a pinned poll, and I keep a note on my phone of who owes what",
+      "turnIndex": 12
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "text": "Students struggle mainly because football pitches are hard to book",
+      "goldLabels": {
+        "F1": "SUPPORTS",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "SUPPORTS"
+    },
+    {
+      "id": "H2",
+      "text": "Games fall through mainly because players say yes and then drop out",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "SUPPORTS",
+        "F3": "NOT_RELEVANT",
+        "F4": "SUPPORTS",
+        "F5": "SUPPORTS",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "SUPPORTS",
+      "note": "Dropouts after confirmation are the described failure; the organizer plans for them.",
+      "labelNotes": {
+        "F4": "Indirect: a countermeasure against dropouts was tried, which presupposes the problem.",
+        "F5": "Indirect: overbooking is a standing adaptation to expected dropouts."
+      }
+    },
+    {
+      "id": "H3",
+      "text": "Organizers who pay for the pitch upfront end up chasing teammates for their share afterwards",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "SUPPORTS",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "SUPPORTS"
+      },
+      "goldStatus": "SUPPORTS",
+      "labelNotes": {
+        "F2": "Not relevant: 'already paid for the pitch' establishes fronting but the pain described is the dropout.",
+        "F7": "Indirect: keeping a debt ledger is a workaround for chasing shares."
+      }
+    },
+    {
+      "id": "H4",
+      "text": "Student organizers are willing to pay to have the booking and payment hassle handled for them",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT"
+      },
+      "goldStatus": "INSUFFICIENT",
+      "labelNotes": {
+        "F4": "Not relevant: refusing to prepay a pitch share says nothing about paying for the hassle to be handled."
+      }
+    }
+  ]
+}

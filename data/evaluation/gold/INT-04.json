@@ -1,0 +1,145 @@
+{
+  "interviewId": "INT-04",
+  "split": "dev",
+  "product": "Pickup football app (fictional)",
+  "source": "Synthetic interview drafted with Claude on 2026-11-30 for the FounderSignal evaluation set. Labels are a DRAFT until audited; see audit field.",
+  "turnConvention": "1-based turn number as the app numbers turns (each line of the transcript is one turn)",
+  "audit": {
+    "audited_by": null,
+    "audited_on": null,
+    "labels_changed": null
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "type": "past_behavior",
+      "claim": "Fixed group of twelve since first year; nobody drops out",
+      "quote": "We're the same twelve people every week, have been since first year. Nobody drops out",
+      "turnIndex": 2
+    },
+    {
+      "id": "F2",
+      "type": "problem",
+      "claim": "Participant names the pitch as the problem",
+      "quote": "The problem is the pitch",
+      "turnIndex": 2
+    },
+    {
+      "id": "F3",
+      "type": "problem",
+      "claim": "Closer pitches must be booked two weeks ahead and still cancel",
+      "quote": "The closer ones you have to book two weeks ahead and they still cancel on you",
+      "turnIndex": 4
+    },
+    {
+      "id": "F4",
+      "type": "past_behavior",
+      "claim": "Venue gave their August slot to a birthday party with one day's notice",
+      "quote": "In August they gave our slot to a kids' birthday party and told us the day before",
+      "turnIndex": 4
+    },
+    {
+      "id": "F5",
+      "type": "workaround",
+      "claim": "Played in a park with improvised goals when the booking fell through",
+      "quote": "We played in the park with jumpers for posts",
+      "turnIndex": 6
+    },
+    {
+      "id": "F6",
+      "type": "problem",
+      "claim": "Organizer pays, the same two people forget, and he resends transfer proof repeatedly",
+      "quote": "it's always the same two who forget, and I end up sending the screenshot of the bank transfer three times",
+      "turnIndex": 8
+    },
+    {
+      "id": "F7",
+      "type": "past_behavior",
+      "claim": "Delegating booking once failed (wrong pitch size); nobody wants the job",
+      "quote": "The one time someone else booked, he booked a five a side pitch for twelve people",
+      "turnIndex": 10
+    },
+    {
+      "id": "F8",
+      "type": "discount",
+      "claim": "Noncommittal hypothetical about paying; not evidence",
+      "quote": "Maybe, I don't know, it depends what it does",
+      "turnIndex": 12
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "text": "Students struggle mainly because football pitches are hard to book",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "SUPPORTS",
+        "F3": "SUPPORTS",
+        "F4": "SUPPORTS",
+        "F5": "SUPPORTS",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT",
+        "F8": "NOT_RELEVANT"
+      },
+      "goldStatus": "SUPPORTS",
+      "note": "Strong support: availability, lead time and venue cancellations are the described problem.",
+      "labelNotes": {
+        "F5": "Indirect: an improvised venue was the response to losing the booked pitch."
+      }
+    },
+    {
+      "id": "H2",
+      "text": "Games fall through mainly because players say yes and then drop out",
+      "goldLabels": {
+        "F1": "CONTRADICTS",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT",
+        "F8": "NOT_RELEVANT"
+      },
+      "goldStatus": "CONTRADICTS",
+      "labelNotes": {
+        "F1": "Direct: stable group, no dropouts."
+      }
+    },
+    {
+      "id": "H3",
+      "text": "Organizers who pay for the pitch upfront end up chasing teammates for their share afterwards",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "SUPPORTS",
+        "F7": "NOT_RELEVANT",
+        "F8": "NOT_RELEVANT"
+      },
+      "goldStatus": "SUPPORTS",
+      "labelNotes": {
+        "F6": "Direct: same turn states 'I pay it, then everyone sends me their share.'"
+      }
+    },
+    {
+      "id": "H4",
+      "text": "Student organizers are willing to pay to have the booking and payment hassle handled for them",
+      "goldLabels": {
+        "F1": "NOT_RELEVANT",
+        "F2": "NOT_RELEVANT",
+        "F3": "NOT_RELEVANT",
+        "F4": "NOT_RELEVANT",
+        "F5": "NOT_RELEVANT",
+        "F6": "NOT_RELEVANT",
+        "F7": "NOT_RELEVANT",
+        "F8": "NOT_RELEVANT"
+      },
+      "goldStatus": "INSUFFICIENT",
+      "labelNotes": {
+        "F8": "Not relevant: noncommittal hypothetical."
+      }
+    }
+  ]
+}
