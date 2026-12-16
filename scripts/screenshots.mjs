@@ -1,0 +1,33 @@
+// Captures screenshots of every screen from a running production server (port 3100).
+// Usage: npx next start -p 3100 &  then  node scripts/screenshots.mjs <output-dir>
+import { chromium } from "@playwright/test";
+const out = process.argv[2];
+const browser = await chromium.launch({ channel: "chrome", headless: true });
+const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
+const base = "http://localhost:3100";
+await page.goto(base + "/");
+await page.getByTestId("load-sample").first().click();
+await page.waitForTimeout(300);
+await page.screenshot({ path: `${out}/01-overview.png` });
+await page.goto(base + "/interviews");
+await page.screenshot({ path: `${out}/02-interviews.png` });
+await page.goto(base + "/interviews/int-001?finding=F3");
+await page.waitForTimeout(600);
+await page.screenshot({ path: `${out}/03-transcript-highlight.png` });
+await page.goto(base + "/evidence");
+await page.screenshot({ path: `${out}/04-evidence.png` });
+await page.getByTestId("toggle-verifier").click();
+await page.getByTestId("preset-number").click();
+await page.waitForTimeout(200);
+await page.screenshot({ path: `${out}/05-verifier.png` });
+await page.goto(base + "/hypotheses");
+await page.waitForTimeout(200);
+await page.screenshot({ path: `${out}/06-hypotheses.png`, fullPage: true });
+await page.goto(base + "/evaluation");
+await page.screenshot({ path: `${out}/07-evaluation.png` });
+const mobile = await browser.newPage({ viewport: { width: 390, height: 844 } });
+await mobile.goto(base + "/evidence");
+await mobile.waitForTimeout(300);
+await mobile.screenshot({ path: `${out}/08-mobile-evidence.png` });
+await browser.close();
+console.log("done");

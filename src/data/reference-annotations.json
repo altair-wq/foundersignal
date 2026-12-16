@@ -1,0 +1,93 @@
+{
+  "$comment": "Reference annotations for the fictional sample interview int-001. Prepared by hand (Altair Adilkhan) from the proposal's worked example and re-indexed to the final transcript's 1-based speaker turns. These are reference labels for evaluation, not infallible ground truth. Quotes are typed with straight apostrophes; the transcript uses curly ones, so F5-F7 are expected to verify via normalization.",
+  "interviewId": "int-001",
+  "hypothesis": {
+    "id": "H1",
+    "statement": "Students struggle mainly because football pitches are hard to book.",
+    "goldStatus": "MIXED",
+    "goldStatusNote": "Mixed inside a single interview: the participant describes a two-hour booking search and, a few turns later, says dropouts are what actually kill games."
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "type": "problem",
+      "claim": "Finding an available pitch for the usual Friday slot took a long time and multiple messages.",
+      "quote": "We spent ages trying to find a pitch for Friday",
+      "turnIndex": 6,
+      "relation": "SUPPORTS",
+      "strength": "direct",
+      "reasoning": "A concrete account of a recent booking search that was slow and effortful; this is the problem the hypothesis names.",
+      "ambiguity": null
+    },
+    {
+      "id": "F2",
+      "type": "problem",
+      "claim": "A late booking slot caused two players to drop out of the game.",
+      "quote": "two people dropped out because it was too late",
+      "turnIndex": 6,
+      "relation": "SUPPORTS",
+      "strength": "indirect",
+      "reasoning": "Supports only indirectly: a poor booking slot was upstream of the dropouts. The immediate problem was attendance, the cause was the booking.",
+      "ambiguity": "Could be read as attendance evidence rather than booking evidence; the label records the causal chain the participant gives."
+    },
+    {
+      "id": "F3",
+      "type": "problem",
+      "claim": "The participant ranks player dropouts, not booking, as the thing that actually cancels games.",
+      "quote": "The booking is annoying but the dropping out is what actually kills games",
+      "turnIndex": 10,
+      "relation": "CONTRADICTS",
+      "strength": "direct",
+      "reasoning": "The participant explicitly says booking is not the main problem, which contradicts the word 'mainly' in the hypothesis.",
+      "ambiguity": null
+    },
+    {
+      "id": "F4",
+      "type": "past_behavior",
+      "claim": "A game with a pitch booked well in advance was cancelled because only four players came.",
+      "quote": "only four people showed up, so we cancelled",
+      "turnIndex": 10,
+      "relation": "CONTRADICTS",
+      "strength": "partial",
+      "reasoning": "Partial contradiction: a game failed despite a booked pitch, showing booking is not the only cause of failed games, without proving it is not the most common one.",
+      "ambiguity": "Partial: one cancelled game does not establish frequency."
+    },
+    {
+      "id": "F5",
+      "type": "problem",
+      "claim": "Collecting money after games is a recurring chore; two players still owe from September.",
+      "quote": "I still haven't been paid back by two people from the game in September",
+      "turnIndex": 20,
+      "relation": "NOT_RELEVANT",
+      "strength": null,
+      "reasoning": "A real problem, but about payments rather than pitch booking; it does not evaluate this hypothesis.",
+      "ambiguity": null
+    },
+    {
+      "id": "F6",
+      "type": "discount",
+      "claim": "Polite enthusiasm for a hypothetical app; a compliment and a future promise, not evidence of behaviour.",
+      "quote": "Yeah, probably, that sounds great. I'd definitely use something like that.",
+      "turnIndex": 24,
+      "relation": "NOT_RELEVANT",
+      "strength": null,
+      "reasoning": "Hypothetical commitment in response to a leading question (The Mom Test). Discounted; it says nothing about the booking problem.",
+      "ambiguity": null
+    },
+    {
+      "id": "F7",
+      "type": "workaround",
+      "claim": "Current coordination stack: a WhatsApp group, a shared Google Sheet for attendance, and bookmarked pitch-booking sites.",
+      "quote": "WhatsApp group, a shared Google Sheet one guy set up for who's in, and I bookmark the pitch websites",
+      "turnIndex": 16,
+      "relation": "NOT_RELEVANT",
+      "strength": null,
+      "reasoning": "Describes the existing workaround for coordination in general; it does not say whether booking is the main struggle.",
+      "ambiguity": "Bookmarking pitch sites hints at booking friction, but the statement does not rank it; labelled not relevant to H1 specifically."
+    }
+  ],
+  "nextQuestion": {
+    "question": "Can you walk me through the last time a game was cancelled, from arranging the pitch to finding enough players?",
+    "rationale": "It asks for a concrete past example covering both candidate causes (booking and attendance) rather than speculative interest, so the next interview can show which one actually ended the game."
+  }
+}
