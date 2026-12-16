@@ -13,10 +13,17 @@ import { PREPARED_DEMO_MESSAGE, type AiStatus } from "./status";
  * prepared demo mode and never pretends a model call took place.
  */
 
+export interface TokenUsage {
+  inputTokens: number;
+  outputTokens: number;
+}
+
 export interface ExtractionProvider {
   name: string;
   model: string;
   extract(interview: Interview): Promise<ExtractionResponse>;
+  /** Token usage of the most recent call, when the provider reports it. */
+  lastUsage?: TokenUsage;
 }
 
 const DEFAULT_MODEL = "claude-opus-5-5";
@@ -52,13 +59,18 @@ Rules:
   past_behavior: a specific thing that actually happened (a dated or concrete event), not an opinion.
   discount: compliments, hypothetical commitments, generic enthusiasm. These are weak evidence and must be labelled as such.
 - "quote" must be an EXACT, verbatim, contiguous copy of text from a single participant turn. Do not paraphrase, do not fix grammar, do not change numbers or negations, do not merge sentences from different places.
-- "turnIndex" is the turn number of the turn the quote comes from.
+- "turnIndex" is the turn number of the turn the quote comes from (the number after "Turn").
 - "claim" is a one-sentence interpretation in your own words.
 - Prefer specific past behaviour and current workarounds over opinions. Report at most 12 findings.
 - Return JSON only, matching the schema.`;
 
+export function resolveModel(): string {
+  return process.env.FOUNDERSIGNAL_MODEL ?? DEFAULT_MODEL;
+}
+
 class AnthropicProvider implements ExtractionProvider {
   name = "anthropic";
+  lastUsage?: TokenUsage;
   constructor(public model: string) {}
 
   async extract(interview: Interview): Promise<ExtractionResponse> {
@@ -80,6 +92,7 @@ class AnthropicProvider implements ExtractionProvider {
       output_config: { format: zodOutputFormat(ExtractionResponseSchema) },
     });
 
+    this.lastUsage = { inputTokens: response.usage.input_tokens, outputTokens: response.usage.output_tokens };
     if (response.stop_reason === "refusal") {
       throw new Error("The model declined to process this transcript.");
     }
