@@ -1,0 +1,982 @@
+{
+  "runs": [
+    "run3_dev",
+    "run3_heldout"
+  ],
+  "quoteMatchKinds": {
+    "exact": 70,
+    "normalized": 1
+  },
+  "recallByRole": {
+    "contradicts": {
+      "gold": 11,
+      "strict": 5,
+      "span": 1,
+      "partial": 2,
+      "none": 3
+    },
+    "supports": {
+      "gold": 33,
+      "strict": 26,
+      "span": 3,
+      "partial": 1,
+      "none": 3
+    },
+    "not_relevant": {
+      "gold": 16,
+      "strict": 14,
+      "span": 2,
+      "partial": 0,
+      "none": 0
+    }
+  },
+  "recallByType": {
+    "problem": {
+      "gold": 16,
+      "strict": 12,
+      "span": 15
+    },
+    "past_behavior": {
+      "gold": 25,
+      "strict": 16,
+      "span": 19
+    },
+    "discount": {
+      "gold": 8,
+      "strict": 8,
+      "span": 8
+    },
+    "workaround": {
+      "gold": 11,
+      "strict": 9,
+      "span": 9
+    }
+  },
+  "extras": {
+    "partialOverlap": 5,
+    "noOverlap": 15
+  },
+  "pairs": {
+    "strict": 3,
+    "lenient": 5,
+    "total": 7,
+    "detail": [
+      {
+        "id": "C1",
+        "hypothesis": "H1",
+        "strict": true,
+        "strictDetail": [
+          "ok",
+          "ok"
+        ],
+        "lenient": true
+      },
+      {
+        "id": "C2",
+        "hypothesis": "H1",
+        "strict": false,
+        "strictDetail": [
+          "ok",
+          "finding missing"
+        ],
+        "lenient": false
+      },
+      {
+        "id": "C3",
+        "hypothesis": "H2",
+        "strict": false,
+        "strictDetail": [
+          "ok",
+          "finding missing"
+        ],
+        "lenient": false
+      },
+      {
+        "id": "C4",
+        "hypothesis": "H2",
+        "strict": true,
+        "strictDetail": [
+          "ok",
+          "ok"
+        ],
+        "lenient": true
+      },
+      {
+        "id": "C5",
+        "hypothesis": "H2",
+        "strict": true,
+        "strictDetail": [
+          "ok",
+          "ok"
+        ],
+        "lenient": true
+      },
+      {
+        "id": "C6",
+        "hypothesis": "H3",
+        "strict": false,
+        "strictDetail": [
+          "ok",
+          "finding missing"
+        ],
+        "lenient": true
+      },
+      {
+        "id": "C7",
+        "hypothesis": "H1",
+        "strict": false,
+        "strictDetail": [
+          "ok",
+          "finding missing"
+        ],
+        "lenient": true
+      }
+    ]
+  },
+  "labelErrors": [
+    {
+      "interviewId": "INT-01",
+      "goldId": "F2",
+      "hypothesisId": "H1",
+      "gold": "SUPPORTS",
+      "model": "NOT_RELEVANT",
+      "modelFindingType": "past_behavior",
+      "quote": "Then two people dropped out because it was too late, so we played six a side on a seven a side pitch.",
+      "reasoning": "Although a late slot was taken, the finding is about the consequence of that slot for attendance, not about difficulty booking."
+    },
+    {
+      "interviewId": "INT-01",
+      "goldId": "F7",
+      "hypothesisId": "H1",
+      "gold": "NOT_RELEVANT",
+      "model": "SUPPORTS",
+      "modelFindingType": "workaround",
+      "quote": "WhatsApp group, a shared Google Sheet one guy set up for who's in, and I bookmark the pitch websites.",
+      "reasoning": "Bookmarking pitch websites is a workaround that presupposes finding pitches is a hassle, though it only partly works."
+    },
+    {
+      "interviewId": "INT-01",
+      "goldId": "F7",
+      "hypothesisId": "H2",
+      "gold": "NOT_RELEVANT",
+      "model": "SUPPORTS",
+      "modelFindingType": "workaround",
+      "quote": "WhatsApp group, a shared Google Sheet one guy set up for who's in, and I bookmark the pitch websites.",
+      "reasoning": "Keeping a shared Google Sheet for who's in is a workaround that presupposes uncertainty about who will actually play."
+    },
+    {
+      "interviewId": "INT-02",
+      "goldId": "F2",
+      "hypothesisId": "H1",
+      "gold": "NOT_RELEVANT",
+      "model": "CONTRADICTS",
+      "modelFindingType": "past_behavior",
+      "quote": "Thursday morning three people bailed in the chat, one just didn't show, so we had seven and I had already paid for the pitch.",
+      "reasoning": "The most recent failed game was hurt by three bailing and one no-show after the pitch was already booked and paid, not by difficulty booking."
+    },
+    {
+      "interviewId": "INT-02",
+      "goldId": "F4",
+      "hypothesisId": "H2",
+      "gold": "SUPPORTS",
+      "model": "NOT_RELEVANT",
+      "modelFindingType": "past_behavior",
+      "quote": "I tried making people put money in first. Nobody did it, so I dropped it after two weeks.",
+      "reasoning": "The failed prepayment attempt concerns players not paying, not players dropping out after saying yes."
+    },
+    {
+      "interviewId": "INT-02",
+      "goldId": "F4",
+      "hypothesisId": "H3",
+      "gold": "NOT_RELEVANT",
+      "model": "SUPPORTS",
+      "modelFindingType": "past_behavior",
+      "quote": "I tried making people put money in first. Nobody did it, so I dropped it after two weeks.",
+      "reasoning": "The organiser tried to make people pay first, which failed after two weeks, leaving them to cover the cost and collect afterwards."
+    },
+    {
+      "interviewId": "INT-03",
+      "goldId": "F2",
+      "hypothesisId": "H2",
+      "gold": "NOT_RELEVANT",
+      "model": "CONTRADICTS",
+      "modelFindingType": "problem",
+      "quote": "Getting ten people who can actually play.",
+      "reasoning": "The stated main difficulty is finding enough capable players to reach ten, not players who say yes and then drop out."
+    },
+    {
+      "interviewId": "INT-04",
+      "goldId": "F2",
+      "hypothesisId": "H2",
+      "gold": "NOT_RELEVANT",
+      "model": "CONTRADICTS",
+      "modelFindingType": "problem",
+      "quote": "The problem is the pitch.",
+      "reasoning": "The participant names the pitch rather than players dropping out as the main problem."
+    },
+    {
+      "interviewId": "INT-04",
+      "goldId": "F3",
+      "hypothesisId": "H2",
+      "gold": "NOT_RELEVANT",
+      "model": "CONTRADICTS",
+      "modelFindingType": "problem",
+      "quote": "The closer ones you have to book two weeks ahead and they still cancel on you.",
+      "reasoning": "Games falling through because venues cancel on the group points to a cause other than players dropping out."
+    },
+    {
+      "interviewId": "INT-04",
+      "goldId": "F4",
+      "hypothesisId": "H2",
+      "gold": "NOT_RELEVANT",
+      "model": "CONTRADICTS",
+      "modelFindingType": "past_behavior",
+      "quote": "In August they gave our slot to a kids' birthday party and told us the day before.",
+      "reasoning": "The August game was lost because the venue gave the slot away, not because players dropped out."
+    },
+    {
+      "interviewId": "INT-05",
+      "goldId": "F6",
+      "hypothesisId": "H3",
+      "gold": "NOT_RELEVANT",
+      "model": "SUPPORTS",
+      "modelFindingType": "problem",
+      "quote": "The dropouts were a payment problem, not a commitment problem.",
+      "reasoning": "Attributing dropouts to a payment problem is consistent with payment collection causing friction for the organizer."
+    },
+    {
+      "interviewId": "INT-06",
+      "goldId": "F3",
+      "hypothesisId": "H1",
+      "gold": "NOT_RELEVANT",
+      "model": "CONTRADICTS",
+      "modelFindingType": "problem",
+      "quote": "The hardest part is getting people to actually confirm, I send three reminders and people still say maybe an hour before.",
+      "reasoning": "The participant names getting people to confirm, not booking the pitch, as the hardest part of organising."
+    },
+    {
+      "interviewId": "INT-07",
+      "goldId": "F3",
+      "hypothesisId": "H2",
+      "gold": "NOT_RELEVANT",
+      "model": "CONTRADICTS",
+      "modelFindingType": "past_behavior",
+      "quote": "Two weeks ago we didn't play.",
+      "reasoning": "The game fell through because no pitch was available, not because players dropped out."
+    },
+    {
+      "interviewId": "INT-08",
+      "goldId": "F2",
+      "hypothesisId": "H1",
+      "gold": "NOT_RELEVANT",
+      "model": "CONTRADICTS",
+      "modelFindingType": "problem",
+      "quote": "I'll have twelve yeses on Tuesday and on Saturday morning it's like, sorry bro, hungover, sorry, my girlfriend, whatever, and we're at seven.",
+      "reasoning": "The participant describes games failing because twelve yeses shrink to seven on Saturday, pointing to dropouts rather than pitch booking as the struggle."
+    },
+    {
+      "interviewId": "INT-08",
+      "goldId": "F3",
+      "hypothesisId": "H1",
+      "gold": "NOT_RELEVANT",
+      "model": "CONTRADICTS",
+      "modelFindingType": "past_behavior",
+      "quote": "Three Saturdays in a row now we've played with uneven teams.",
+      "reasoning": "Games were played three Saturdays in a row with uneven teams because of dropouts, meaning the pitch was available and the problem lay elsewhere."
+    },
+    {
+      "interviewId": "INT-08",
+      "goldId": "F4",
+      "hypothesisId": "H3",
+      "gold": "NOT_RELEVANT",
+      "model": "SUPPORTS",
+      "modelFindingType": "past_behavior",
+      "quote": "I tried a rule, like, if you cancel after Friday you still pay. Nobody paid.",
+      "reasoning": "The organiser says nobody paid when the late-cancellation rule was applied, which shows teammates not paying their share."
+    }
+  ],
+  "extraItems": [
+    {
+      "interviewId": "INT-01",
+      "modelIndex": 1,
+      "type": "past_behavior",
+      "quote": "By Thursday night I still hadn't found a pitch.",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-01",
+      "modelIndex": 5,
+      "type": "problem",
+      "quote": "One person pays and then chases everyone. I'm usually that person.",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-02",
+      "modelIndex": 2,
+      "type": "workaround",
+      "quote": "I post in the group on Sunday asking who's in",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-02",
+      "modelIndex": 8,
+      "type": "workaround",
+      "quote": "I pay the full amount upfront because the complex wants it before the game, then I send everyone the transfer details.",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-03",
+      "modelIndex": 4,
+      "type": "workaround",
+      "quote": "Sometimes we merge two groups, which is fine but then nobody knows anyone.",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-03",
+      "modelIndex": 5,
+      "type": "problem",
+      "quote": "It's the extra people I find that are flaky, because they don't know us.",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-04",
+      "modelIndex": 1,
+      "type": "problem",
+      "quote": "The only decent seven a side pitch we can afford is in Devoto, which is an hour for half of us.",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-04",
+      "modelIndex": 4,
+      "type": "past_behavior",
+      "quote": "two of the guys won't do that again because somebody rolled an ankle on the gravel.",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-04",
+      "modelIndex": 5,
+      "type": "workaround",
+      "quote": "I pay it, then everyone sends me their share.",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-04",
+      "modelIndex": 6,
+      "type": "problem",
+      "quote": "I've basically become the group's accountant, which I hate.",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-05",
+      "modelIndex": 1,
+      "type": "past_behavior",
+      "quote": "When I stopped, the game just died for three months.",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-06",
+      "modelIndex": 3,
+      "type": "workaround",
+      "quote": "I send three reminders",
+      "overlapsGold": "F3"
+    },
+    {
+      "interviewId": "INT-06",
+      "modelIndex": 6,
+      "type": "problem",
+      "quote": "If we're nine instead of fourteen it's more expensive each, which people complain about",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-07",
+      "modelIndex": 0,
+      "type": "problem",
+      "quote": "people react with a thumbs up, which means nothing, by the way",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-07",
+      "modelIndex": 3,
+      "type": "workaround",
+      "quote": "We go to the private complex in Núñez, which is fine but it's double the price",
+      "overlapsGold": "F4"
+    },
+    {
+      "interviewId": "INT-07",
+      "modelIndex": 6,
+      "type": "past_behavior",
+      "quote": "people pay me back the same night",
+      "overlapsGold": "F5"
+    },
+    {
+      "interviewId": "INT-07",
+      "modelIndex": 8,
+      "type": "past_behavior",
+      "quote": "we had a referee once, a friend of a friend, which was weird, he gave a red card in a friendly, we never did that again",
+      "overlapsGold": null
+    },
+    {
+      "interviewId": "INT-07",
+      "modelIndex": 10,
+      "type": "workaround",
+      "quote": "I set an alarm for 8:58 on Mondays.",
+      "overlapsGold": "F8"
+    },
+    {
+      "interviewId": "INT-08",
+      "modelIndex": 0,
+      "type": "problem",
+      "quote": "the booking part is easy for us because my friend's dad runs a club in Saavedra",
+      "overlapsGold": "F1"
+    },
+    {
+      "interviewId": "INT-08",
+      "modelIndex": 3,
+      "type": "problem",
+      "quote": "it's, honestly, it's demoralizing, I'm about to stop.",
+      "overlapsGold": null
+    }
+  ],
+  "perGold": [
+    {
+      "interviewId": "INT-01",
+      "goldId": "F1",
+      "type": "problem",
+      "role": "supports",
+      "outcome": "span",
+      "quote": "We spent ages trying to find a pitch for Friday",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-01",
+      "goldId": "F2",
+      "type": "problem",
+      "role": "supports",
+      "outcome": "span",
+      "quote": "two people dropped out because it was too late",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-01",
+      "goldId": "F3",
+      "type": "problem",
+      "role": "contradicts",
+      "outcome": "strict",
+      "quote": "The booking is annoying but the dropping out is what actually kills games",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-01",
+      "goldId": "F4",
+      "type": "past_behavior",
+      "role": "contradicts",
+      "outcome": "strict",
+      "quote": "only four people showed up, so we cancelled",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-01",
+      "goldId": "F5",
+      "type": "problem",
+      "role": "supports",
+      "outcome": "span",
+      "quote": "I still haven't been paid back by two people from the game in September",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-01",
+      "goldId": "F6",
+      "type": "discount",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "Yeah, probably, that sounds great. I'd definitely use something like that.",
+      "modelType": "discount"
+    },
+    {
+      "interviewId": "INT-01",
+      "goldId": "F7",
+      "type": "workaround",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "WhatsApp group, a shared Google Sheet one guy set up for who's in, and I bookmark the pitch websites",
+      "modelType": "workaround"
+    },
+    {
+      "interviewId": "INT-02",
+      "goldId": "F1",
+      "type": "problem",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "The pitches near campus are fully booked by Wednesday, every single week",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-02",
+      "goldId": "F2",
+      "type": "past_behavior",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "Thursday morning three people bailed in the chat, one just didn't show, so we had seven and I had already paid for the pitch",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-02",
+      "goldId": "F3",
+      "type": "problem",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "There's always two or three I have to chase for a week, and honestly one guy from October still owes me",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-02",
+      "goldId": "F4",
+      "type": "past_behavior",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "I tried making people put money in first. Nobody did it, so I dropped it after two weeks",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-02",
+      "goldId": "F5",
+      "type": "workaround",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "Now I just overbook, I ask for twelve knowing nine will come",
+      "modelType": "workaround"
+    },
+    {
+      "interviewId": "INT-02",
+      "goldId": "F6",
+      "type": "discount",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "Honestly this is a cool idea, I think a lot of people would want something like that",
+      "modelType": "discount"
+    },
+    {
+      "interviewId": "INT-02",
+      "goldId": "F7",
+      "type": "workaround",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "A WhatsApp group with a pinned poll, and I keep a note on my phone of who owes what",
+      "modelType": "workaround"
+    },
+    {
+      "interviewId": "INT-03",
+      "goldId": "F1",
+      "type": "past_behavior",
+      "role": "contradicts",
+      "outcome": "strict",
+      "quote": "Booking took me five minutes on the club's website, I have a membership so I just pick a slot",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-03",
+      "goldId": "F2",
+      "type": "problem",
+      "role": "contradicts",
+      "outcome": "strict",
+      "quote": "Getting ten people who can actually play",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-03",
+      "goldId": "F3",
+      "type": "past_behavior",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "I posted on my Instagram story at noon and got two randoms, one of whom had never played before, so the game was lopsided and people were annoyed",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-03",
+      "goldId": "F4",
+      "type": "workaround",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "I message three or four group chats, post a story, and if that fails I ask the guy at the club if any other group is short",
+      "modelType": "workaround"
+    },
+    {
+      "interviewId": "INT-03",
+      "goldId": "F5",
+      "type": "past_behavior",
+      "role": "contradicts",
+      "outcome": "none",
+      "quote": "Rarely, honestly. My core group is reliable",
+      "modelType": null
+    },
+    {
+      "interviewId": "INT-03",
+      "goldId": "F6",
+      "type": "past_behavior",
+      "role": "not_relevant",
+      "outcome": "span",
+      "quote": "The organizing itself is ten minutes a week, it's not a burden",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-03",
+      "goldId": "F7",
+      "type": "discount",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "Oh for sure, I would love an app for this, send it to me when it's ready",
+      "modelType": "discount"
+    },
+    {
+      "interviewId": "INT-04",
+      "goldId": "F1",
+      "type": "past_behavior",
+      "role": "contradicts",
+      "outcome": "none",
+      "quote": "We're the same twelve people every week, have been since first year. Nobody drops out",
+      "modelType": null
+    },
+    {
+      "interviewId": "INT-04",
+      "goldId": "F2",
+      "type": "problem",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "The problem is the pitch",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-04",
+      "goldId": "F3",
+      "type": "problem",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "The closer ones you have to book two weeks ahead and they still cancel on you",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-04",
+      "goldId": "F4",
+      "type": "past_behavior",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "In August they gave our slot to a kids' birthday party and told us the day before",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-04",
+      "goldId": "F5",
+      "type": "workaround",
+      "role": "supports",
+      "outcome": "none",
+      "quote": "We played in the park with jumpers for posts",
+      "modelType": null
+    },
+    {
+      "interviewId": "INT-04",
+      "goldId": "F6",
+      "type": "problem",
+      "role": "supports",
+      "outcome": "none",
+      "quote": "it's always the same two who forget, and I end up sending the screenshot of the bank transfer three times",
+      "modelType": null
+    },
+    {
+      "interviewId": "INT-04",
+      "goldId": "F7",
+      "type": "past_behavior",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "The one time someone else booked, he booked a five a side pitch for twelve people",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-04",
+      "goldId": "F8",
+      "type": "discount",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "Maybe, I don't know, it depends what it does",
+      "modelType": "discount"
+    },
+    {
+      "interviewId": "INT-05",
+      "goldId": "F1",
+      "type": "problem",
+      "role": "contradicts",
+      "outcome": "strict",
+      "quote": "Our problem isn't flakes, it's that nobody wants to organize",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-05",
+      "goldId": "F2",
+      "type": "past_behavior",
+      "role": "supports",
+      "outcome": "none",
+      "quote": "For two years I was the one who booked, collected money, and chased people, and nobody else would do any of it",
+      "modelType": null
+    },
+    {
+      "interviewId": "INT-05",
+      "goldId": "F3",
+      "type": "past_behavior",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "We pay the organizer 4,000 pesos each per month and he handles the pitch, the referee, everything",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-05",
+      "goldId": "F4",
+      "type": "workaround",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "you send me your share on Mercado Pago by Wednesday or you don't play",
+      "modelType": "workaround"
+    },
+    {
+      "interviewId": "INT-05",
+      "goldId": "F5",
+      "type": "past_behavior",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "I was out 15,000 pesos at one point from people who swore they'd pay me back",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-05",
+      "goldId": "F6",
+      "type": "past_behavior",
+      "role": "contradicts",
+      "outcome": "span",
+      "quote": "When there's money on the line people show up. The dropouts were a payment problem, not a commitment problem",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-05",
+      "goldId": "F7",
+      "type": "discount",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "No. I'm done. I'd rather pay someone",
+      "modelType": "discount"
+    },
+    {
+      "interviewId": "INT-06",
+      "goldId": "F1",
+      "type": "past_behavior",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "fourteen people voted yes, and I booked for Sunday at ten at night because that's when it's cheap and free",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-06",
+      "goldId": "F2",
+      "type": "past_behavior",
+      "role": "contradicts",
+      "outcome": "none",
+      "quote": "There are always slots if you're willing to play at 10 pm",
+      "modelType": null
+    },
+    {
+      "interviewId": "INT-06",
+      "goldId": "F3",
+      "type": "problem",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "The hardest part is getting people to actually confirm, I send three reminders and people still say maybe an hour before",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-06",
+      "goldId": "F4",
+      "type": "past_behavior",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "Nine. Which is normal",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-06",
+      "goldId": "F5",
+      "type": "workaround",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "I have a second chat of people who live close to the pitch, I ping them at the last minute",
+      "modelType": "workaround"
+    },
+    {
+      "interviewId": "INT-06",
+      "goldId": "F6",
+      "type": "past_behavior",
+      "role": "not_relevant",
+      "outcome": "span",
+      "quote": "Whoever shows up splits it, cash or transfer on the night",
+      "modelType": "workaround"
+    },
+    {
+      "interviewId": "INT-06",
+      "goldId": "F7",
+      "type": "discount",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "Honestly if it existed I'd tell everyone I know",
+      "modelType": "discount"
+    },
+    {
+      "interviewId": "INT-07",
+      "goldId": "F1",
+      "type": "problem",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "the municipal pitches, which are a lottery, you refresh the page at 9 am and the slots are gone in two minutes",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-07",
+      "goldId": "F2",
+      "type": "past_behavior",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "Last month I got a slot twice out of four weeks",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-07",
+      "goldId": "F3",
+      "type": "past_behavior",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "Two weeks ago we didn't play",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-07",
+      "goldId": "F4",
+      "type": "problem",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "it's double the price, so people complain, and then I'm the bad guy for the price",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-07",
+      "goldId": "F5",
+      "type": "past_behavior",
+      "role": "contradicts",
+      "outcome": "partial",
+      "quote": "people pay me back the same night, it's a running joke that I'm the bank. I've never been owed money",
+      "modelType": null
+    },
+    {
+      "interviewId": "INT-07",
+      "goldId": "F6",
+      "type": "workaround",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "it's usually the same guy, we know he's fifty-fifty so we count him as half a person",
+      "modelType": "workaround"
+    },
+    {
+      "interviewId": "INT-07",
+      "goldId": "F7",
+      "type": "discount",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "I mean yeah, that'd be amazing, everyone would use that",
+      "modelType": "discount"
+    },
+    {
+      "interviewId": "INT-07",
+      "goldId": "F8",
+      "type": "workaround",
+      "role": "supports",
+      "outcome": "partial",
+      "quote": "WhatsApp and the municipal website, and I set an alarm for 8:58 on Mondays",
+      "modelType": null
+    },
+    {
+      "interviewId": "INT-08",
+      "goldId": "F1",
+      "type": "past_behavior",
+      "role": "contradicts",
+      "outcome": "partial",
+      "quote": "my friend's dad runs a club in Saavedra, so I text him and we have a pitch, done, five minutes",
+      "modelType": null
+    },
+    {
+      "interviewId": "INT-08",
+      "goldId": "F2",
+      "type": "problem",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "I'll have twelve yeses on Tuesday and on Saturday morning it's like, sorry bro, hungover, sorry, my girlfriend, whatever, and we're at seven",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-08",
+      "goldId": "F3",
+      "type": "past_behavior",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "Three Saturdays in a row now we've played with uneven teams",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-08",
+      "goldId": "F4",
+      "type": "past_behavior",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "if you cancel after Friday you still pay. Nobody paid",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-08",
+      "goldId": "F5",
+      "type": "workaround",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "I have four or five guys who come if I ping them Saturday morning",
+      "modelType": "workaround"
+    },
+    {
+      "interviewId": "INT-08",
+      "goldId": "F6",
+      "type": "problem",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "in practice I front it and then I'm chasing three people for a week every single time",
+      "modelType": "problem"
+    },
+    {
+      "interviewId": "INT-08",
+      "goldId": "F7",
+      "type": "past_behavior",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "One guy owes me from two games ago",
+      "modelType": "past_behavior"
+    },
+    {
+      "interviewId": "INT-08",
+      "goldId": "F8",
+      "type": "discount",
+      "role": "not_relevant",
+      "outcome": "strict",
+      "quote": "Pay? No. I mean, for what, the booking's free for us basically",
+      "modelType": "discount"
+    },
+    {
+      "interviewId": "INT-08",
+      "goldId": "F9",
+      "type": "workaround",
+      "role": "supports",
+      "outcome": "strict",
+      "quote": "we tried playing Sundays instead of Saturdays, fewer hangovers, that actually helped a bit",
+      "modelType": "workaround"
+    }
+  ]
+}

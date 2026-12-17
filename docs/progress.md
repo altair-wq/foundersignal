@@ -121,7 +121,7 @@ Between 1 and 16 December the capstone work outside the repository produced the 
 |---|---|---|
 | Typecheck | `npm run typecheck` | pass |
 | Lint | `npm run lint` | pass |
-| Unit/integration | `npm test` | **103 passed** (6 files): 49 earlier + 30 benchmark + 19 dataset + 3 scorer + 2 |
+| Unit/integration | `npm test` | **103 passed** (6 files): 49 earlier + 32 benchmark + 19 dataset + 3 scorer |
 | Benchmark against the 1 Dec verifier | same test on the baseline files | 25/29, 2 false acceptances (recorded in `docs/evaluation.md` 4.5) |
 | Pipeline mechanics | `npm run eval -- --provider replay --split held_out` | runs end to end; 1.0 on gold as expected |
 | Production build | `npm run build` | **not completed in the VM**: `next/font` cannot fetch Google Fonts behind the allow-listed proxy; to be re-run on the author's machine |

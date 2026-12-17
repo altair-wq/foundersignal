@@ -12,7 +12,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "check": "npm run typecheck && npm run lint && npm run test && npm run build",
-    "eval": "tsx scripts/run-evaluation.ts"
+    "eval": "tsx scripts/run-evaluation.ts",
+    "rescore": "tsx scripts/score-saved.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.9.0",

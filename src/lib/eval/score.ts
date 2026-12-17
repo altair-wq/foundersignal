@@ -110,6 +110,8 @@ export interface RunScores {
   hypothesisStatus: Record<string, { model: HypothesisStatus; expected: HypothesisStatus; perInterview: Record<string, string> }>;
   contradictions: { surfaced: number; scored: number; total: number; detail: PairResult[] };
   perInterview: Record<string, InterviewScore>;
+  /** Per interview: model index -> gold id, under the span-only and the strict (type + span) rule. */
+  matches: Record<string, { span: [number, string][]; strict: [number, string][] }>;
 }
 
 interface Span {
@@ -199,6 +201,7 @@ export function scoreRun(
   };
   /** (interviewId, goldId) -> model index, span-only matches */
   const matchedPairs = new Map<string, number>();
+  const matchesOut: RunScores["matches"] = {};
   /** (interviewId, modelIndex, hypothesisId) -> relation */
   const modelLabels = new Map<string, Relation>();
   const clsPresent = Array.from(extraction.keys()).some((id) => classification.get(id));
@@ -266,6 +269,7 @@ export function scoreRun(
     tally.alteredUnv += unvClose.length;
     tally.halluc += halluc.length;
     for (const [i, gid] of span) matchedPairs.set(`${iid}|${gid}`, i);
+    matchesOut[iid] = { span: Array.from(span.entries()), strict: Array.from(strict.entries()) };
     const cl = classification.get(iid);
     if (cl) for (const row of cl.labels) modelLabels.set(`${iid}|${row.findingIndex}|${row.hypothesisId}`, row.relation);
   }
@@ -382,6 +386,7 @@ export function scoreRun(
     hypothesisStatus,
     contradictions: { surfaced: scoredPairs.filter((d) => d.surfaced).length, scored: scoredPairs.length, total: detail.length, detail },
     perInterview: per,
+    matches: matchesOut,
   };
 }
 
