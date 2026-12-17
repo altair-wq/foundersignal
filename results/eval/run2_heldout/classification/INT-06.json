@@ -1,0 +1,298 @@
+{
+  "output": {
+    "interviewId": "INT-06",
+    "labels": [
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H1",
+        "relation": "CONTRADICTS",
+        "reasoning": "The participant booked a Sunday 10pm slot after a Friday poll without any reported difficulty securing the pitch.",
+        "nextQuestion": "Walk me through the last time you tried to book a pitch at a popular time, what happened?"
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Fourteen people voted yes in the poll, which sets up the later dropout from commitments that were made.",
+        "nextQuestion": "Walk me through the last time someone said yes in your chat and then didn't show, what happened before and after?"
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes a poll and booking but does not say the participant paid upfront or chased anyone for money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The poll and booking done manually say nothing about willingness to pay for someone else to handle it.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Nine of fourteen showing up concerns attendance, not booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Only nine of fourteen who voted yes showed up, described as normal, which is direct evidence of yes-then-dropout.",
+        "nextQuestion": "Walk me through the last game where fewer people came than said yes, what did you do in the hours before kickoff?"
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The attendance count says nothing about paying upfront or chasing shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The attendance count does not show any willingness to pay for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H1",
+        "relation": "CONTRADICTS",
+        "reasoning": "The participant names getting people to confirm, not booking the pitch, as the hardest part.",
+        "nextQuestion": "Walk me through the last time you organized a game, which step took the most time or effort?"
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Players staying noncommittal with 'maybe' an hour before despite three reminders points to unreliable commitment that leads to dropouts.",
+        "nextQuestion": "Walk me through the last game where someone said maybe an hour before, did they end up coming?"
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The confirmation difficulty does not involve paying upfront or collecting shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes a problem but does not indicate willingness to pay for it to be handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Sending reminders addresses confirmations, not pitch booking.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Sending three manual reminders is a workaround that presupposes players commit loosely and may drop out.",
+        "nextQuestion": "Walk me through the last time you sent reminders, who replied, and who still didn't show?"
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The reminders are about attendance confirmation, not money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Manual reminders show effort but no evidence of paying to offload it.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The backup chat of nearby residents fills player gaps and does not concern booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Keeping a second chat to ping at the last minute and getting one or two players presupposes confirmed players dropping out.",
+        "nextQuestion": "Walk me through the last time you pinged the nearby chat, how many spots needed filling and how many came?"
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The backup chat concerns filling spots, not collecting money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The workaround shows effort but not willingness to pay for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H1",
+        "relation": "CONTRADICTS",
+        "reasoning": "The statement that there are always slots at 10 pm indicates booking is not hard for this participant.",
+        "nextQuestion": "Walk me through the last time you wanted an earlier slot, what did you try and what happened?"
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Slot availability at 10 pm says nothing about players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Slot availability has no bearing on paying upfront or chasing shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Choosing late slots does not indicate willingness to pay for booking help.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Rising per-person cost when turnout drops is unrelated to booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Having nine instead of fourteen raises per-person cost, showing turnout shortfalls occur and have consequences.",
+        "nextQuestion": "Walk me through the last time turnout was lower than expected, how did players react when the cost went up?"
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H3",
+        "relation": "CONTRADICTS",
+        "reasoning": "The participant says nobody owes anyone, so there is no chasing teammates for shares afterwards.",
+        "nextQuestion": "Walk me through the last time you paid for a pitch yourself, how did you get your money back?"
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Complaints about cost per person do not show willingness to pay for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Splitting costs on the night is about payment, not booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Splitting among whoever shows up does not bear on whether players say yes then drop out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H3",
+        "relation": "CONTRADICTS",
+        "reasoning": "Costs are split on the night by whoever attends via cash or transfer, so no debts remain to chase.",
+        "nextQuestion": "Walk me through a time when someone didn't pay their share on the night, what happened?"
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "An informal on-the-night payment method works and does not show willingness to pay for handling.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount finding, a hypothetical promise to recommend, and counts as no evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount finding, a hypothetical promise to recommend, and counts as no evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount finding, a hypothetical promise to recommend, and counts as no evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount finding, a hypothetical promise to recommend, and counts as no evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount finding, a tentative uncommitted guess, and counts as no evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount finding, a tentative uncommitted guess, and counts as no evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount finding, a tentative uncommitted guess, and counts as no evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount finding, a tentative uncommitted guess, and counts as no evidence.",
+        "nextQuestion": ""
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1994,
+      "outputTokens": 3507
+    },
+    "seconds": 20,
+    "at": "2026-12-17T02:39:37.513Z",
+    "sentFindings": 10
+  }
+}

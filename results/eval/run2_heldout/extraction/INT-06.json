@@ -1,0 +1,87 @@
+{
+  "output": {
+    "interviewId": "INT-06",
+    "findings": [
+      {
+        "id": "F1",
+        "type": "past_behavior",
+        "claim": "Participant ran a poll on Friday, got 14 yes votes, and booked a late Sunday slot.",
+        "quote": "I put a poll in the chat on Friday, fourteen people voted yes, and I booked for Sunday at ten at night because that's when it's cheap and free.",
+        "turnIndex": 2
+      },
+      {
+        "id": "F2",
+        "type": "past_behavior",
+        "claim": "Only nine of the fourteen who voted yes actually showed up to the most recent game.",
+        "quote": "Nine. Which is normal.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F3",
+        "type": "problem",
+        "claim": "Getting players to confirm attendance is the hardest part, and many stay noncommittal until the last hour despite repeated reminders.",
+        "quote": "The hardest part is getting people to actually confirm, I send three reminders and people still say maybe an hour before.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F4",
+        "type": "workaround",
+        "claim": "Participant sends multiple manual reminders to try to get confirmations.",
+        "quote": "I send three reminders and people still say maybe an hour before.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F5",
+        "type": "workaround",
+        "claim": "Participant keeps a second chat of nearby residents and pings them last minute to fill gaps, which yields one or two players.",
+        "quote": "I have a second chat of people who live close to the pitch, I ping them at the last minute. Usually one or two come.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F6",
+        "type": "workaround",
+        "claim": "Participant books cheap late slots at 10 pm because slots are always available then, avoiding competition for earlier ones.",
+        "quote": "There are always slots if you're willing to play at 10 pm.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F7",
+        "type": "problem",
+        "claim": "When turnout drops, the per-person cost rises and players complain, though payment itself is settled informally.",
+        "quote": "If we're nine instead of fourteen it's more expensive each, which people complain about, but nobody owes anyone.",
+        "turnIndex": 10
+      },
+      {
+        "id": "F8",
+        "type": "workaround",
+        "claim": "Costs are split among whoever attends and paid by cash or transfer on the night, so no debts remain.",
+        "quote": "Whoever shows up splits it, cash or transfer on the night.",
+        "turnIndex": 10
+      },
+      {
+        "id": "F9",
+        "type": "discount",
+        "claim": "Generic enthusiasm and a hypothetical promise to recommend it; weak evidence of demand.",
+        "quote": "Honestly if it existed I'd tell everyone I know.",
+        "turnIndex": 12
+      },
+      {
+        "id": "F10",
+        "type": "discount",
+        "claim": "Tentative, uncommitted guess at a useful feature, with admitted lack of thought; weak evidence.",
+        "quote": "Reminders, maybe? I don't know, I haven't thought about it.",
+        "turnIndex": 12
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1236,
+      "outputTokens": 946
+    },
+    "seconds": 6.4,
+    "at": "2026-12-17T02:39:17.533Z"
+  }
+}

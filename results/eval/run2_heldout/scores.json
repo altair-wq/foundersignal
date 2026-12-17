@@ -1,0 +1,536 @@
+{
+  "config": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "split": "held_out",
+    "tag": "run2_heldout",
+    "classify": true,
+    "at": "2026-12-17T02:40:39.902Z"
+  },
+  "scores": {
+    "label": "[anthropic / held_out / run2_heldout]",
+    "interviewsScored": [
+      "INT-05",
+      "INT-06",
+      "INT-07",
+      "INT-08"
+    ],
+    "unverifiedQuotesDisplayed": 0,
+    "quoteVerification": {
+      "modelFindings": 39,
+      "displayed": 39,
+      "review": 0,
+      "reviewFlaggedMeaningRisk": 0,
+      "unverified": 0,
+      "misquoteRate": 0
+    },
+    "findingPrecision": 0.564,
+    "findingRecall": 0.71,
+    "findingPrecisionSpanOnly": 0.744,
+    "findingRecallSpanOnly": 0.935,
+    "errorBuckets": {
+      "quoteAlteredReview": 0,
+      "quoteAlteredUnverifiedClose": 0,
+      "hallucinatedNothingSimilar": 0,
+      "findingMistyped": 7,
+      "displayedButNotGold": 10,
+      "goldMissed": 2
+    },
+    "classification": {
+      "present": true,
+      "accuracyAll": 0.914,
+      "nAll": 116,
+      "accuracyRelevant": 0.955,
+      "nRelevant": 22,
+      "labelsMissing": 0,
+      "confusion": {
+        "NOT_RELEVANT->NOT_RELEVANT": 85,
+        "SUPPORTS->SUPPORTS": 18,
+        "NOT_RELEVANT->CONTRADICTS": 6,
+        "CONTRADICTS->CONTRADICTS": 3,
+        "CONTRADICTS->SUPPORTS": 1,
+        "NOT_RELEVANT->SUPPORTS": 3
+      }
+    },
+    "hypothesisStatus": {
+      "H1": {
+        "model": "MIXED",
+        "expected": "MIXED",
+        "perInterview": {
+          "INT-05": "CONTRADICTS",
+          "INT-06": "CONTRADICTS",
+          "INT-07": "SUPPORTS",
+          "INT-08": "CONTRADICTS"
+        }
+      },
+      "H2": {
+        "model": "MIXED",
+        "expected": "MIXED",
+        "perInterview": {
+          "INT-05": "MIXED",
+          "INT-06": "SUPPORTS",
+          "INT-07": "MIXED",
+          "INT-08": "SUPPORTS"
+        }
+      },
+      "H3": {
+        "model": "MIXED",
+        "expected": "MIXED",
+        "perInterview": {
+          "INT-05": "SUPPORTS",
+          "INT-06": "CONTRADICTS",
+          "INT-07": "CONTRADICTS",
+          "INT-08": "SUPPORTS"
+        }
+      },
+      "H4": {
+        "model": "MIXED",
+        "expected": "INSUFFICIENT",
+        "perInterview": {
+          "INT-05": "SUPPORTS",
+          "INT-06": "INSUFFICIENT",
+          "INT-07": "INSUFFICIENT",
+          "INT-08": "CONTRADICTS"
+        }
+      }
+    },
+    "contradictions": {
+      "surfaced": 1,
+      "scored": 3,
+      "total": 7,
+      "detail": [
+        {
+          "id": "C1",
+          "hypothesis": "H1",
+          "scored": false,
+          "surfaced": false,
+          "supports": "not scored",
+          "contradicts": "not scored"
+        },
+        {
+          "id": "C2",
+          "hypothesis": "H1",
+          "scored": false,
+          "surfaced": false,
+          "supports": "not scored",
+          "contradicts": "ok"
+        },
+        {
+          "id": "C3",
+          "hypothesis": "H2",
+          "scored": false,
+          "surfaced": false,
+          "supports": "not scored",
+          "contradicts": "not scored"
+        },
+        {
+          "id": "C4",
+          "hypothesis": "H2",
+          "scored": false,
+          "surfaced": false,
+          "supports": "not scored",
+          "contradicts": "ok"
+        },
+        {
+          "id": "C5",
+          "hypothesis": "H2",
+          "scored": true,
+          "surfaced": false,
+          "supports": "ok",
+          "contradicts": "labelled SUPPORTS"
+        },
+        {
+          "id": "C6",
+          "hypothesis": "H3",
+          "scored": true,
+          "surfaced": false,
+          "supports": "ok",
+          "contradicts": "finding missing"
+        },
+        {
+          "id": "C7",
+          "hypothesis": "H1",
+          "scored": true,
+          "surfaced": true,
+          "supports": "ok",
+          "contradicts": "ok"
+        }
+      ]
+    },
+    "perInterview": {
+      "INT-05": {
+        "modelFindings": 9,
+        "displayed": 9,
+        "review": 0,
+        "reviewFlaggedMeaningRisk": 0,
+        "unverified": 0,
+        "matchedStrict": 5,
+        "matchedSpan": 7,
+        "gold": 7,
+        "mistyped": [
+          "problem!=past_behavior @F2",
+          "problem!=past_behavior @F6"
+        ],
+        "extraDisplayed": [
+          "When I stopped, the game just died for three months.",
+          "One guy still owes me from last year."
+        ],
+        "missedGold": [],
+        "quoteAlteredReview": [],
+        "quoteAlteredUnverified": [],
+        "hallucinated": [],
+        "verifications": [
+          {
+            "index": 0,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 2,
+            "warnings": []
+          },
+          {
+            "index": 1,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 2,
+            "warnings": []
+          },
+          {
+            "index": 2,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 2,
+            "warnings": []
+          },
+          {
+            "index": 3,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 4,
+            "warnings": []
+          },
+          {
+            "index": 4,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 6,
+            "warnings": []
+          },
+          {
+            "index": 5,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 8,
+            "warnings": []
+          },
+          {
+            "index": 6,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 8,
+            "warnings": []
+          },
+          {
+            "index": 7,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 10,
+            "warnings": []
+          },
+          {
+            "index": 8,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 12,
+            "warnings": []
+          }
+        ]
+      },
+      "INT-06": {
+        "modelFindings": 10,
+        "displayed": 10,
+        "review": 0,
+        "reviewFlaggedMeaningRisk": 0,
+        "unverified": 0,
+        "matchedStrict": 5,
+        "matchedSpan": 7,
+        "gold": 7,
+        "mistyped": [
+          "workaround!=past_behavior @F2",
+          "workaround!=past_behavior @F6"
+        ],
+        "extraDisplayed": [
+          "I send three reminders and people still say maybe an hour be",
+          "If we're nine instead of fourteen it's more expensive each, ",
+          "Reminders, maybe? I don't know, I haven't thought about it."
+        ],
+        "missedGold": [],
+        "quoteAlteredReview": [],
+        "quoteAlteredUnverified": [],
+        "hallucinated": [],
+        "verifications": [
+          {
+            "index": 0,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 2,
+            "warnings": []
+          },
+          {
+            "index": 1,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 6,
+            "warnings": []
+          },
+          {
+            "index": 2,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 6,
+            "warnings": []
+          },
+          {
+            "index": 3,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 6,
+            "warnings": []
+          },
+          {
+            "index": 4,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 8,
+            "warnings": []
+          },
+          {
+            "index": 5,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 4,
+            "warnings": []
+          },
+          {
+            "index": 6,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 10,
+            "warnings": []
+          },
+          {
+            "index": 7,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 10,
+            "warnings": []
+          },
+          {
+            "index": 8,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 12,
+            "warnings": []
+          },
+          {
+            "index": 9,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 12,
+            "warnings": []
+          }
+        ]
+      },
+      "INT-07": {
+        "modelFindings": 10,
+        "displayed": 10,
+        "review": 0,
+        "reviewFlaggedMeaningRisk": 0,
+        "unverified": 0,
+        "matchedStrict": 5,
+        "matchedSpan": 6,
+        "gold": 8,
+        "mistyped": [
+          "workaround!=problem @F4"
+        ],
+        "extraDisplayed": [
+          "people react with a thumbs up, which means nothing, by the w",
+          "people pay me back the same night",
+          "The chasing thing people talk about, that's not my experienc",
+          "I set an alarm for 8:58 on Mondays. That's the system."
+        ],
+        "missedGold": [
+          "F5",
+          "F8"
+        ],
+        "quoteAlteredReview": [],
+        "quoteAlteredUnverified": [],
+        "hallucinated": [],
+        "verifications": [
+          {
+            "index": 0,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 2,
+            "warnings": []
+          },
+          {
+            "index": 1,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 2,
+            "warnings": []
+          },
+          {
+            "index": 2,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 2,
+            "warnings": []
+          },
+          {
+            "index": 3,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 4,
+            "warnings": []
+          },
+          {
+            "index": 4,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 4,
+            "warnings": []
+          },
+          {
+            "index": 5,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 6,
+            "warnings": []
+          },
+          {
+            "index": 6,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 6,
+            "warnings": []
+          },
+          {
+            "index": 7,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 8,
+            "warnings": []
+          },
+          {
+            "index": 8,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 12,
+            "warnings": []
+          },
+          {
+            "index": 9,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 10,
+            "warnings": []
+          }
+        ]
+      },
+      "INT-08": {
+        "modelFindings": 10,
+        "displayed": 10,
+        "review": 0,
+        "reviewFlaggedMeaningRisk": 0,
+        "unverified": 0,
+        "matchedStrict": 7,
+        "matchedSpan": 9,
+        "gold": 9,
+        "mistyped": [
+          "workaround!=past_behavior @F4",
+          "problem!=past_behavior @F1"
+        ],
+        "extraDisplayed": [
+          "It's, honestly, it's demoralizing, I'm about to stop."
+        ],
+        "missedGold": [],
+        "quoteAlteredReview": [],
+        "quoteAlteredUnverified": [],
+        "hallucinated": [],
+        "verifications": [
+          {
+            "index": 0,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 4,
+            "warnings": []
+          },
+          {
+            "index": 1,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 4,
+            "warnings": []
+          },
+          {
+            "index": 2,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 4,
+            "warnings": []
+          },
+          {
+            "index": 3,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 6,
+            "warnings": []
+          },
+          {
+            "index": 4,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 6,
+            "warnings": []
+          },
+          {
+            "index": 5,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 8,
+            "warnings": []
+          },
+          {
+            "index": 6,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 8,
+            "warnings": []
+          },
+          {
+            "index": 7,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 12,
+            "warnings": []
+          },
+          {
+            "index": 8,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 2,
+            "warnings": []
+          },
+          {
+            "index": 9,
+            "status": "VERIFIED",
+            "similarity": 1,
+            "matchedTurn": 10,
+            "warnings": []
+          }
+        ]
+      }
+    }
+  }
+}

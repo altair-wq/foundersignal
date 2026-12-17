@@ -1,0 +1,270 @@
+{
+  "output": {
+    "interviewId": "INT-01",
+    "labels": [
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Spending about two hours across three websites and WhatsApp messages to find a pitch shows booking is hard for this participant.",
+        "nextQuestion": "Walk me through the last time you booked a pitch: what steps did you take and where did it get stuck?"
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about difficulty finding a pitch, not about players saying yes and dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding concerns searching for a pitch and says nothing about paying upfront or chasing teammates.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H4",
+        "relation": "SUPPORTS",
+        "reasoning": "Spending two hours on searching and messaging a pitch manager shows a booking hassle costly enough that someone might pay to offload it, though payment itself is not stated.",
+        "nextQuestion": "Walk me through the last time you spent money or paid a fee to make organizing a game easier."
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Still not having found a pitch by Thursday night after players confirmed on Monday shows booking was difficult.",
+        "nextQuestion": "Walk me through what you did between Monday and Thursday while trying to find a pitch."
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about not finding a pitch by Thursday, not about players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding does not mention paying for a pitch or collecting money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding shows a booking delay but contains nothing about willingness to pay for a solution.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Only a late slot being available, leading to a mismatched pitch size, shows booking difficulty affected the game.",
+        "nextQuestion": "Walk me through the last time the slot you could get wasn't the one you wanted. What did you do?"
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "Two people dropped out because the pitch slot was too late, meaning the dropouts were caused by booking trouble rather than players flaking after saying yes.",
+        "nextQuestion": "Walk me through the last time someone dropped out after confirming: what reason did they give and when did they tell you?"
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding concerns a late slot and dropouts, not paying upfront or chasing shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes a booking outcome but not any willingness to pay.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H1",
+        "relation": "CONTRADICTS",
+        "reasoning": "The participant says booking is annoying but dropping out is what actually kills games, so booking is not the main struggle.",
+        "nextQuestion": "Walk me through the last game that fell through: what was the first thing that went wrong?"
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant states dropping out is what actually kills games, matching the hypothesis that dropouts are the main cause.",
+        "nextQuestion": "Walk me through the last three games that fell through and what caused each one."
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding compares booking and dropouts and does not address payment or chasing teammates.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding ranks problems but says nothing about paying for a solution.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H1",
+        "relation": "CONTRADICTS",
+        "reasoning": "A game with a pitch already booked was cancelled because only four people showed up, so booking was not the obstacle.",
+        "nextQuestion": "Walk me through the last time you had a pitch booked and the game still didn't happen."
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Only four people showing up to a booked game that was then cancelled is a concrete case of players failing to attend.",
+        "nextQuestion": "Walk me through what happened that week between people confirming and the day of the game."
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding does not say whether the pitch was paid upfront or whether anyone was chased for money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes a cancellation and does not touch on willingness to pay.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about chasing money after booking, not about difficulty booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about collecting payment, not about players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant says one person pays then chases everyone and that they are usually that person, matching the hypothesis directly.",
+        "nextQuestion": "Walk me through the last time you paid for a pitch and then had to collect money from the others."
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H4",
+        "relation": "SUPPORTS",
+        "reasoning": "Being the usual payer who has to chase everyone indicates a payment hassle, though willingness to pay is not stated.",
+        "nextQuestion": "Walk me through the last time you tried to make collecting money easier. What did you try and what did it cost?"
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The unpaid debt from a September game is unrelated to difficulty booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding concerns unpaid money, not players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "Still not being paid back by two players from a September game shows a real consequence of fronting the pitch cost.",
+        "nextQuestion": "Walk me through what you did after the September game to get that money back, and how many times you asked."
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H4",
+        "relation": "SUPPORTS",
+        "reasoning": "Real unrecovered money from payment collection shows a concrete cost of the payment hassle, though no willingness to pay is stated.",
+        "nextQuestion": "Walk me through how you decided whether to keep organizing after not being paid back."
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Bookmarking pitch websites as part of a workaround that only sort of works suggests booking remains a friction point.",
+        "nextQuestion": "Walk me through how you used those bookmarked sites the last time you needed a pitch."
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Keeping a shared Google Sheet for who's in suggests a workaround for tracking attendance commitments, which partly works.",
+        "nextQuestion": "Walk me through the last time you checked the sheet before a game: who was listed and who actually came?"
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The workaround covers messaging, attendance and pitch sites and does not mention payments.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H4",
+        "relation": "SUPPORTS",
+        "reasoning": "Using three patched-together tools that only sort of work shows an active workaround, though no willingness to pay is stated.",
+        "nextQuestion": "Walk me through the last time you looked for a better tool than WhatsApp and a spreadsheet, and what stopped you."
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount: generic enthusiasm and a hypothetical commitment, not evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount: generic enthusiasm and a hypothetical commitment, not evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount: generic enthusiasm and a hypothetical commitment, not evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount: a hypothetical 'I'd definitely use it' is not evidence of willingness to pay.",
+        "nextQuestion": ""
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1961,
+      "outputTokens": 3425
+    },
+    "seconds": 20.8,
+    "at": "2026-12-17T02:37:08.172Z",
+    "sentFindings": 9
+  }
+}

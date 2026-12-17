@@ -1,0 +1,80 @@
+{
+  "output": {
+    "interviewId": "INT-02",
+    "findings": [
+      {
+        "id": "F1",
+        "type": "problem",
+        "claim": "Pitches near campus are fully booked by Wednesday, so the organiser often has to use a distant venue.",
+        "quote": "The pitches near campus are fully booked by Wednesday, every single week, so if I haven't got a slot by Monday night we end up at the place by the highway, which is forty minutes on the bus.",
+        "turnIndex": 2
+      },
+      {
+        "id": "F2",
+        "type": "past_behavior",
+        "claim": "Three weeks ago, last-minute dropouts left only seven players after the organiser had already paid for the pitch.",
+        "quote": "Thursday morning three people bailed in the chat, one just didn't show, so we had seven and I had already paid for the pitch.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F3",
+        "type": "problem",
+        "claim": "Dropouts degrade the game quality, forcing a reduced format.",
+        "quote": "We played four a side with a rotating keeper, which is not football.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F4",
+        "type": "problem",
+        "claim": "The organiser fronts the full pitch cost and must chase several players for payment each week.",
+        "quote": "I pay the full amount upfront because the complex wants it before the game, then I send everyone the transfer details.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F5",
+        "type": "problem",
+        "claim": "Collecting money is a recurring hassle, with some players still owing from months ago.",
+        "quote": "There's always two or three I have to chase for a week, and honestly one guy from October still owes me.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F6",
+        "type": "past_behavior",
+        "claim": "The organiser tried requiring prepayment, but players did not comply, so it was abandoned after two weeks.",
+        "quote": "I tried making people put money in first. Nobody did it, so I dropped it after two weeks.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F7",
+        "type": "workaround",
+        "claim": "The organiser overbooks the sign-up list to compensate for expected no-shows.",
+        "quote": "Now I just overbook, I ask for twelve knowing nine will come.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F8",
+        "type": "workaround",
+        "claim": "The organiser uses a WhatsApp group with a pinned poll and a personal phone note to track debts.",
+        "quote": "A WhatsApp group with a pinned poll, and I keep a note on my phone of who owes what.",
+        "turnIndex": 12
+      },
+      {
+        "id": "F9",
+        "type": "discount",
+        "claim": "Generic enthusiasm and speculation about others' interest; weak evidence of real demand.",
+        "quote": "Honestly this is a cool idea, I think a lot of people would want something like that.",
+        "turnIndex": 10
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1341,
+      "outputTokens": 873
+    },
+    "seconds": 7.1,
+    "at": "2026-12-17T02:37:15.318Z"
+  }
+}

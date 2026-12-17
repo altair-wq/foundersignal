@@ -1,0 +1,80 @@
+{
+  "output": {
+    "interviewId": "INT-01",
+    "findings": [
+      {
+        "id": "F1",
+        "type": "past_behavior",
+        "claim": "Two Fridays ago the participant spent about two hours searching multiple websites and messaging a pitch manager to find a pitch for eight confirmed players.",
+        "quote": "We spent ages trying to find a pitch for Friday, like two hours across three websites and a bunch of WhatsApp messages to a guy who manages the one near campus.",
+        "turnIndex": 2
+      },
+      {
+        "id": "F2",
+        "type": "past_behavior",
+        "claim": "Players had confirmed on Monday but the pitch still wasn't found until Thursday night, showing last-minute booking pressure.",
+        "quote": "By Thursday night I still hadn't found a pitch.",
+        "turnIndex": 2
+      },
+      {
+        "id": "F3",
+        "type": "past_behavior",
+        "claim": "The only available slot was late, causing two dropouts and a mismatched six-a-side game on a seven-a-side pitch.",
+        "quote": "Then two people dropped out because it was too late, so we played six a side on a seven a side pitch.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F4",
+        "type": "problem",
+        "claim": "Player dropouts are a bigger problem than booking and are what most often kills games.",
+        "quote": "The booking is annoying but the dropping out is what actually kills games.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F5",
+        "type": "past_behavior",
+        "claim": "Last month a game was cancelled because only four people turned up despite a booked pitch.",
+        "quote": "Last month we had a pitch booked and only four people showed up, so we cancelled.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F6",
+        "type": "problem",
+        "claim": "The participant, as the usual payer, has to chase others for money after booking.",
+        "quote": "One person pays and then chases everyone. I'm usually that person.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F7",
+        "type": "past_behavior",
+        "claim": "The participant remains unpaid by two players from a September game, showing real cost from payment collection.",
+        "quote": "I still haven't been paid back by two people from the game in September.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F8",
+        "type": "workaround",
+        "claim": "The participant currently coordinates with a WhatsApp group, a shared Google Sheet for attendance, and bookmarked pitch sites, which only partly works.",
+        "quote": "WhatsApp group, a shared Google Sheet one guy set up for who's in, and I bookmark the pitch websites. It works, sort of.",
+        "turnIndex": 12
+      },
+      {
+        "id": "F9",
+        "type": "discount",
+        "claim": "Generic enthusiasm and a hypothetical commitment to use a solution; weak evidence of real demand.",
+        "quote": "Yeah, probably, that sounds great. I'd definitely use something like that.",
+        "turnIndex": 10
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1276,
+      "outputTokens": 899
+    },
+    "seconds": 6.4,
+    "at": "2026-12-17T02:36:47.331Z"
+  }
+}

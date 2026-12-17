@@ -1,0 +1,80 @@
+{
+  "output": {
+    "interviewId": "INT-04",
+    "findings": [
+      {
+        "id": "F1",
+        "type": "problem",
+        "claim": "Finding an affordable, good-quality seven-a-side pitch that is reachable is the group's core problem.",
+        "quote": "The only decent seven a side pitch we can afford is in Devoto, which is an hour for half of us.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F2",
+        "type": "problem",
+        "claim": "Closer pitches require booking far ahead and still cancel on the group, making scheduling unreliable.",
+        "quote": "The closer ones you have to book two weeks ahead and they still cancel on you.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F3",
+        "type": "past_behavior",
+        "claim": "In August a pitch gave away the group's slot to a birthday party with only one day's notice.",
+        "quote": "In August they gave our slot to a kids' birthday party and told us the day before.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F4",
+        "type": "workaround",
+        "claim": "The group has played in a park using jumpers as goalposts as a fallback when no pitch is available.",
+        "quote": "We played in the park with jumpers for posts.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F5",
+        "type": "past_behavior",
+        "claim": "The park workaround led to an injury, and now some players refuse to repeat it.",
+        "quote": "two of the guys won't do that again because somebody rolled an ankle on the gravel.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F6",
+        "type": "workaround",
+        "claim": "The participant personally pays for the booking up front and then collects reimbursements from each player.",
+        "quote": "I pay it, then everyone sends me their share.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F7",
+        "type": "problem",
+        "claim": "Chasing payments from the same late payers is repetitive and has made the participant the unwanted group accountant.",
+        "quote": "I've basically become the group's accountant, which I hate.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F8",
+        "type": "past_behavior",
+        "claim": "The participant tried to delegate booking, but nobody took it up, and the one time someone did he booked the wrong pitch size.",
+        "quote": "The one time someone else booked, he booked a five a side pitch for twelve people.",
+        "turnIndex": 10
+      },
+      {
+        "id": "F9",
+        "type": "discount",
+        "claim": "A noncommittal, hypothetical response that shows no real commitment or interest in a solution.",
+        "quote": "Maybe, I don't know, it depends what it does.",
+        "turnIndex": 12
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1255,
+      "outputTokens": 791
+    },
+    "seconds": 5.7,
+    "at": "2026-12-17T02:38:11.546Z"
+  }
+}

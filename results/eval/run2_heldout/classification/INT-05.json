@@ -1,0 +1,270 @@
+{
+  "output": {
+    "interviewId": "INT-05",
+    "labels": [
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The participant describes burnout from doing booking, collecting and chasing, but says nothing about pitches being hard to book.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The burnout quote is about one person carrying all organizing work, not about players saying yes and then dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant says they booked, collected money and chased people for two years, which fits chasing teammates for their share.",
+        "nextQuestion": "Walk me through the last time you collected money for a pitch: when did you pay the venue and how long did it take for everyone to pay you back?"
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The burnout quote describes a problem but gives no evidence about paying for the hassle to be handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The game dying for three months after the participant stopped says nothing about difficulty booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "The game collapsed because the participant stopped organizing, not because players said yes and dropped out.",
+        "nextQuestion": "Walk me through what happened the week the game died: who did you ask to take over and what did they say?"
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The game collapsing after the participant stopped does not bear on chasing teammates for payment.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The game dying for three months does not show any willingness to pay for help.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H1",
+        "relation": "CONTRADICTS",
+        "reasoning": "The participant names the lack of willing organizers, not booking difficulty, as the core problem.",
+        "nextQuestion": "Walk me through the last time you tried to book a pitch, from first search to confirmation: what got in the way?"
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "The participant explicitly says the problem isn't flakes but that nobody wants to organize.",
+        "nextQuestion": "Walk me through the last game that got cancelled: what was the reason it didn't happen?"
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The statement that nobody wants to organize does not address chasing teammates for payment.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The statement about nobody wanting to organize does not itself show any payment behavior.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Joining a paid league where an organizer handles the pitch does not say that booking pitches was hard.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Switching to a paid league says nothing about players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Paying a monthly fee to a league organizer does not describe an organizer chasing teammates for their share.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H4",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant actually pays 4,000 pesos per month to an organizer who handles the pitch, referee and everything else.",
+        "nextQuestion": "Walk me through how you found the Thursday league and what made you decide to start paying the 4,000 pesos."
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The Mercado Pago by Wednesday rule is about collecting payment, not about pitch availability.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The prepayment rule is described as a way to stop chasing people, not as a response to players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "Requiring payment by Wednesday or no play is a workaround that presupposes the problem of chasing teammates for their share.",
+        "nextQuestion": "Walk me through the last time someone missed the Wednesday deadline: what did you do?"
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The participant solved payment collection themselves with a rule, which does not show willingness to pay someone else.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Being out 15,000 pesos from unpaid repayments has nothing to do with booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The loss of 15,000 pesos concerns unpaid money, not players saying yes and dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant was out 15,000 pesos from people who swore they'd pay back, which is direct evidence of fronting money and not being repaid.",
+        "nextQuestion": "Walk me through how that 15,000 pesos built up: which games, and had you already paid the venue each time?"
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The unpaid 15,000 pesos shows a problem but not willingness to pay for it to be handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A person still owing money since last year is unrelated to booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "An outstanding debt does not speak to players saying yes and dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "One person still owing the participant money from last year shows repayment after the fact going unresolved.",
+        "nextQuestion": "Walk me through the last time you asked that person to repay: what did they say and what did you do next?"
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The lingering debt does not show any willingness to pay for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Attributing dropouts to payment problems has no bearing on how hard pitches are to book.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant confirms that dropouts occurred, though they attribute them to payment rather than commitment.",
+        "nextQuestion": "Walk me through the last time someone dropped out: when did they tell you and what reason did they give?"
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote links dropouts to payment but does not describe chasing teammates for their share after paying for the pitch.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote about dropouts being a payment problem does not show willingness to pay for handling.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount finding, a stated preference that counts as no evidence either way.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount finding, a stated preference that counts as no evidence either way.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount finding, a stated preference that counts as no evidence either way.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount finding, a stated preference rather than demonstrated behavior, so it counts as no evidence either way.",
+        "nextQuestion": ""
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1897,
+      "outputTokens": 5267
+    },
+    "seconds": 33.9,
+    "at": "2026-12-17T02:39:11.151Z",
+    "sentFindings": 9
+  }
+}
