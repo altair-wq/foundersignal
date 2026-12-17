@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { FindingSchema, HypothesisSchema, InterviewSchema } from "@/lib/types";
-import { getClassificationProvider, missingPairs } from "@/lib/ai/classify";
+import { DISCOUNT_REASON, getClassificationProvider, missingPairs } from "@/lib/ai/classify";
 import { verifyQuoteInInterview } from "@/lib/verifier";
 
 export const dynamic = "force-dynamic";
@@ -45,13 +45,18 @@ export async function POST(req: Request) {
     (f) => f.interviewId === interview.id && verifyQuoteInInterview(interview, f.quote, f.turnIndex).status === "VERIFIED",
   );
   const skipped = findings.filter((f) => !verified.includes(f)).map((f) => f.id);
-  if (verified.length === 0) {
-    return NextResponse.json({ interviewId: interview.id, labels: [], skippedUnverified: skipped, missing: [] });
+  // Discount findings are NOT_RELEVANT by rule and never sent to the model.
+  const discountLabels = verified
+    .filter((f) => f.type === "discount")
+    .flatMap((f) => hypotheses.map((h) => ({ findingId: f.id, hypothesisId: h.id, relation: "NOT_RELEVANT" as const, reasoning: DISCOUNT_REASON, nextQuestion: "", origin: "rule" as const })));
+  const toClassify = verified.filter((f) => f.type !== "discount");
+  if (toClassify.length === 0) {
+    return NextResponse.json({ interviewId: interview.id, labels: discountLabels, skippedUnverified: skipped, missing: [] });
   }
   const input = {
     interviewId: interview.id,
     hypotheses: hypotheses.map((h) => ({ id: h.id, statement: h.statement })),
-    findings: verified.map((f) => ({ id: f.id, type: f.type, claim: f.claim, quote: f.quote })),
+    findings: toClassify.map((f) => ({ id: f.id, type: f.type, claim: f.claim, quote: f.quote })),
   };
   try {
     const result = await provider.classify(input);
@@ -59,7 +64,7 @@ export async function POST(req: Request) {
       interviewId: interview.id,
       provider: provider.name,
       model: provider.model,
-      labels: result.labels.map((l) => ({ ...l, origin: "ai" as const })),
+      labels: [...result.labels.map((l) => ({ ...l, origin: "ai" as const })), ...discountLabels],
       skippedUnverified: skipped,
       missing: missingPairs(input, result),
     });

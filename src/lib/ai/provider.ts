@@ -61,6 +61,12 @@ Rules:
 - "quote" must be an EXACT, verbatim, contiguous copy of text from a single participant turn. Do not paraphrase, do not fix grammar, do not change numbers or negations, do not merge sentences from different places.
 - "turnIndex" is the turn number of the turn the quote comes from (the number after "Turn").
 - "claim" is a one-sentence interpretation in your own words.
+- One statement is one finding. Quote the whole sentence (or the clause that carries the claim) once; do not split one statement into two findings, and do not report the same fact twice from different sentences of the same turn.
+- Type boundaries, with examples from an unrelated domain (a café owner talking about suppliers):
+  problem = the difficulty itself, stated as an ongoing condition or the participant's own judgment ("Deliveries are late every week", "Ordering is what eats my mornings").
+  past_behavior = one specific episode that happened, usually with a time or a count ("Last Tuesday the milk arrived at noon and we had no lattes until then"). A described episode is past_behavior even if it illustrates a problem.
+  workaround = what they do now to cope, a habit, tool or rule ("I keep two extra crates in the back", "I text the driver at 6 am").
+  discount = compliments, hypotheticals and future intentions, including hypothetical refusals ("That would be amazing", "I'd never pay for that").
 - Prefer specific past behaviour and current workarounds over opinions. Report at most 12 findings.
 - Return JSON only, matching the schema.`;
 

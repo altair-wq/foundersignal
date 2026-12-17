@@ -65,7 +65,7 @@ Labeling guideline:
 - CONTRADICTS: ${LABELING_GUIDELINE.CONTRADICTS}
 - NOT_RELEVANT: ${LABELING_GUIDELINE.NOT_RELEVANT}
 
-Judge each hypothesis AS STATED, including words like "mainly" and conditions like "who pay upfront". Findings of type "discount" are NOT_RELEVANT to every hypothesis. Do not infer facts the quote does not contain. "reasoning" is one sentence that cites only the finding. "nextQuestion" is one concrete, non-leading question about past behaviour the founder could ask in the NEXT interview to sharpen this evidence ("Walk me through the last time..."), never "would you use..."; leave it empty for NOT_RELEVANT.
+Judge each hypothesis AS STATED, including words like "mainly" and conditions like "who pay upfront". Findings of type "discount" never reach you; they are NOT_RELEVANT by rule. A hypothesis about a behaviour (paying for something, switching, adopting) is supported or contradicted only by evidence about that behaviour; evidence about how big or small a problem is does not, by itself, bear on whether someone would pay to have it solved. Do not infer facts the quote does not contain. "reasoning" is one sentence that cites only the finding. "nextQuestion" is one concrete, non-leading question about past behaviour the founder could ask in the NEXT interview to sharpen this evidence ("Walk me through the last time..."), never "would you use..."; leave it empty for NOT_RELEVANT.
 Return a label for every finding id listed, for every hypothesis id listed. Return JSON only, matching the schema.`;
 
 class AnthropicClassifier implements ClassificationProvider {
@@ -102,6 +102,13 @@ class AnthropicClassifier implements ClassificationProvider {
     return { interviewId: input.interviewId, labels };
   }
 }
+
+/**
+ * The Mom Test rule, enforced in code rather than asked of the model: discount findings
+ * (compliments, hypotheticals) are NOT_RELEVANT to every hypothesis and are never sent to
+ * the classifier. Run 1 showed the model treating hypothetical enthusiasm as evidence.
+ */
+export const DISCOUNT_REASON = "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.";
 
 /** Pairs the provider did not label, so callers can show them as unclassified rather than guess. */
 export function missingPairs(input: ClassifyInput, response: ClassificationResponse): { findingId: string; hypothesisId: string }[] {

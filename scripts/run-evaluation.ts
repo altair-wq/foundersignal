@@ -25,7 +25,7 @@ import {
   type ExtractionOutput,
 } from "@/lib/eval/score";
 import { getProvider } from "@/lib/ai/provider";
-import { getClassificationProvider } from "@/lib/ai/classify";
+import { DISCOUNT_REASON, getClassificationProvider } from "@/lib/ai/classify";
 import { verifyQuoteInInterview } from "@/lib/verifier";
 
 function loadEnvFiles() {
@@ -127,9 +127,15 @@ async function main() {
           console.log(`${id}: reusing saved classification`);
           continue;
         }
-        const verifiedIdx = verifications.map((v, i) => (v.status === "VERIFIED" ? i : -1)).filter((i) => i >= 0);
+        const verifiedAll = verifications.map((v, i) => (v.status === "VERIFIED" ? i : -1)).filter((i) => i >= 0);
+        // Discount findings are NOT_RELEVANT by rule and never sent to the model (as in the app).
+        const discountIdx = verifiedAll.filter((i) => ext.findings[i].type === "discount");
+        const discountLabels = discountIdx.flatMap((i) =>
+          hypotheses.map((h) => ({ findingIndex: i, hypothesisId: h.id, relation: "NOT_RELEVANT" as const, reasoning: DISCOUNT_REASON, nextQuestion: "" })),
+        );
+        const verifiedIdx = verifiedAll.filter((i) => ext.findings[i].type !== "discount");
         if (verifiedIdx.length === 0) {
-          classification.set(id, { interviewId: id, labels: [] });
+          classification.set(id, { interviewId: id, labels: discountLabels });
           continue;
         }
         const idOf = (i: number) => ext.findings[i].id ?? `${id}-m${i}`;
@@ -146,7 +152,8 @@ async function main() {
           interviewId: id,
           labels: res.labels
             .filter((l) => indexOf.has(l.findingId))
-            .map((l) => ({ findingIndex: indexOf.get(l.findingId)!, hypothesisId: l.hypothesisId, relation: l.relation, reasoning: l.reasoning, nextQuestion: l.nextQuestion })),
+            .map((l) => ({ findingIndex: indexOf.get(l.findingId)!, hypothesisId: l.hypothesisId, relation: l.relation, reasoning: l.reasoning, nextQuestion: l.nextQuestion }))
+            .concat(discountLabels),
         };
         writeJson(clsFile, { output: cls, meta: { provider: classifier.name, model: classifier.model, usage: classifier.lastUsage ?? null, seconds, at: new Date().toISOString(), sentFindings: verifiedIdx.length } });
         logUsage({ task: "classify", interviewId: id, provider: classifier.name, model: classifier.model, ...(classifier.lastUsage ?? {}), seconds });
