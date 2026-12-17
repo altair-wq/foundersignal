@@ -12,7 +12,7 @@ import { useAiStatus } from "@/store/use-ai-status";
 
 const STEPS = [
   { href: "/interviews", icon: FileText, title: "1. Interview repository", text: "Load or import a transcript. It is split into numbered speaker turns with exact character offsets." },
-  { href: "/evidence", icon: Waypoints, title: "2. Evidence board", text: "Findings are proposed (here: hand-annotated), then every quotation is checked against the transcript by deterministic code." },
+  { href: "/evidence", icon: Waypoints, title: "2. Evidence board", text: "Findings are proposed (here: prepared in advance with an AI model and reviewed), then every quotation is checked against the transcript by deterministic code." },
   { href: "/hypotheses", icon: Target, title: "3. Hypothesis tracker", text: "State an assumption. See what supports it, what contradicts it, what is irrelevant, and what to ask next." },
   { href: "/evaluation", icon: FlaskConical, title: "4. Evaluation", text: "What has actually been tested, with live verifier output and the pre-stated targets that have not been measured." },
 ];
@@ -43,7 +43,7 @@ export function Overview() {
       <div className="space-y-6">
         <Callout tone={ai.configured ? "success" : "info"} title={ai.configured ? "AI extraction configured" : "Prepared demo mode"}>
           {ai.loading ? "Checking configuration…" : ai.message}{" "}
-          {!ai.configured && !ai.loading ? "The sample findings were annotated by hand; the verifier, source navigation and hypothesis rule are real and run in the browser." : null}
+          {!ai.configured && !ai.loading ? "The sample findings were prepared in advance with an AI model and reviewed; the verifier, source navigation and hypothesis rule are real and run in the browser." : null}
         </Callout>
 
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

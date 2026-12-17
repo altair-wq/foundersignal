@@ -68,14 +68,14 @@ export function EvidenceBoard() {
         <EmptyState
           icon={<Inbox className="h-8 w-8" />}
           title="No evidence yet"
-          description="Load the sample interview to see seven hand-annotated findings pass through the verifier."
+          description="Load the sample interview to see seven prepared reference findings pass through the verifier."
           action={<LoadSampleButton />}
         />
       ) : (
         <div className="space-y-6">
           {!ai.configured ? (
             <Callout tone="info" title="Prepared demo mode">
-              {ai.message} Findings labelled “Reference annotation” were written by hand; nothing on this board was produced by a language model.
+              {ai.message} Findings labelled “Reference annotation” were prepared outside this app with an AI model and reviewed by the author; no model ran inside the app to produce them.
             </Callout>
           ) : null}
 

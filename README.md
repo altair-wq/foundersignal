@@ -5,7 +5,7 @@ CP191 Capstone Seminar, Minerva University · Fall 2026 Nano Capstone · Altair 
 
 FounderSignal turns customer-interview transcripts into **source-linked evidence organised around explicit business assumptions**. The AI proposes findings, deterministic code verifies that every displayed quotation really appears in the transcript, and the founder reads the evidence for and against each hypothesis and makes the call.
 
-> This is a single-user research prototype built for a Nano Capstone demonstration. The demo uses one **fictional** interview with **hand-prepared annotations**; the evaluation pipeline uses eight fictional interviews with audited reference labels. It does not validate startup ideas and does not replace the founder's judgment. See [Current limitations](#current-limitations).
+> This is a single-user research prototype built for a Nano Capstone demonstration. The demo uses one **fictional** interview with **prepared annotations (drafted with an AI model, reviewed by the author)**; the evaluation pipeline uses eight fictional interviews with audited reference labels. It does not validate startup ideas and does not replace the founder's judgment. See [Current limitations](#current-limitations).
 
 ---
 
@@ -82,12 +82,12 @@ Outputs per run: `results/eval/<tag>/extraction/*.json` (raw model output + toke
 
 With no API key configured the sidebar shows **Prepared demo mode** and the app states:
 
-> Demonstration uses manually annotated sample findings. Source verification runs locally.
+> Demonstration uses prepared sample findings (AI-drafted, author-reviewed). Source verification runs locally.
 
 Concretely:
 
 - The sample interview (`public/samples/interview-001-football.txt`) is fictional and was written by the author.
-- The seven findings F1–F7 and their hypothesis relationships come from `src/data/reference-annotations.json`, a hand-prepared reference annotation file. Cards are labelled **Reference annotation**.
+- The seven findings F1–F7 and their hypothesis relationships come from `src/data/reference-annotations.json`, a prepared reference annotation file (AI-drafted outside the app, reviewed by the author). Cards are labelled **Reference annotation**.
 - Every one of those findings is passed through the real verifier at load time; the statuses you see are computed, not stored.
 - The interpretation and the suggested next question for the sample hypothesis are labelled **Prepared**.
 - No "analysing…" animation is shown anywhere, because no analysis is happening.

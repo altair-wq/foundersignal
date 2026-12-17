@@ -181,7 +181,7 @@ export function EvaluationView() {
           </div>
         </Panel>
 
-        <Panel title="Reference annotations through the verifier" description="The seven hand-annotated findings for the sample interview. Expected: all verified (F5–F7 via apostrophe normalisation).">
+        <Panel title="Reference annotations through the verifier" description="The seven prepared reference findings for the sample interview. Expected: all verified (F5–F7 via apostrophe normalisation).">
           <ul className="grid gap-2 sm:grid-cols-2">
             {refs.map(({ f, r }) => (
               <li key={f.id} className="flex items-start justify-between gap-3 rounded-lg border border-line px-3 py-2 text-sm">

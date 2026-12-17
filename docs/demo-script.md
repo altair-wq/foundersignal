@@ -22,7 +22,7 @@ Checklist: sidebar shows **Prepared demo mode**; Overview shows `Interviews 0` (
 
 **Say:** "FounderSignal helps a founder turn customer-interview transcripts into evidence they can check, organised around the assumptions they are actually testing. Three rules: the AI proposes findings, deterministic code verifies every quotation against the transcript, and the founder interprets. It does not validate ideas. Today it runs in prepared demo mode: the findings were annotated by hand, and the verification you will see is real code running in the browser."
 
-Point at the blue "Prepared demo mode" callout and the sentence *Demonstration uses manually annotated sample findings. Source verification runs locally.*
+Point at the blue "Prepared demo mode" callout and the sentence *Demonstration uses prepared sample findings (AI-drafted, author-reviewed). Source verification runs locally.*
 
 ## STEP 2 — Load Sample Interview
 

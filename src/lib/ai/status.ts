@@ -8,4 +8,4 @@ export interface AiStatus {
 }
 
 export const PREPARED_DEMO_MESSAGE =
-  "Demonstration uses manually annotated sample findings. Source verification runs locally.";
+  "Demonstration uses prepared sample findings (AI-drafted, author-reviewed). Source verification runs locally.";

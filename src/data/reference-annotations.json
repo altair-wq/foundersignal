@@ -1,5 +1,5 @@
 {
-  "$comment": "Reference annotations for the fictional sample interview int-001. Prepared by hand (Altair Adilkhan) from the proposal's worked example and re-indexed to the final transcript's 1-based speaker turns. These are reference labels for evaluation, not infallible ground truth. Quotes are typed with straight apostrophes; the transcript uses curly ones, so F5-F7 are expected to verify via normalization.",
+  "$comment": "Reference annotations for the fictional sample interview int-001. Drafted with an AI model outside the app and reviewed by Altair Adilkhan, from the proposal's worked example and re-indexed to the final transcript's 1-based speaker turns. These are reference labels for evaluation, not infallible ground truth. Quotes are typed with straight apostrophes; the transcript uses curly ones, so F5-F7 are expected to verify via normalization.",
   "interviewId": "int-001",
   "hypothesis": {
     "id": "H1",
