@@ -1,0 +1,73 @@
+{
+  "output": {
+    "interviewId": "INT-01",
+    "findings": [
+      {
+        "id": "F1",
+        "type": "past_behavior",
+        "claim": "Two Fridays ago the participant spent about two hours searching for a pitch across several websites and messaging a pitch manager, despite eight people confirming on Monday.",
+        "quote": "We spent ages trying to find a pitch for Friday, like two hours across three websites and a bunch of WhatsApp messages to a guy who manages the one near campus.",
+        "turnIndex": 2
+      },
+      {
+        "id": "F2",
+        "type": "past_behavior",
+        "claim": "Because the only available slot was late, two players dropped out and the game was played six a side on a seven a side pitch.",
+        "quote": "Then two people dropped out because it was too late, so we played six a side on a seven a side pitch.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F3",
+        "type": "problem",
+        "claim": "Last-minute player dropouts are the main thing that ruins games, more so than the booking hassle.",
+        "quote": "The booking is annoying but the dropping out is what actually kills games.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F4",
+        "type": "past_behavior",
+        "claim": "Last month a pitch was booked but only four people showed up, so the game was cancelled.",
+        "quote": "Last month we had a pitch booked and only four people showed up, so we cancelled.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F5",
+        "type": "problem",
+        "claim": "The participant usually fronts the payment and then has to chase others to be reimbursed.",
+        "quote": "One person pays and then chases everyone. I'm usually that person.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F6",
+        "type": "past_behavior",
+        "claim": "Two players from a September game have still not repaid the participant.",
+        "quote": "I still haven't been paid back by two people from the game in September.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F7",
+        "type": "workaround",
+        "claim": "The participant coordinates using a WhatsApp group, a shared Google Sheet for attendance, and bookmarked pitch websites, which only partly works.",
+        "quote": "WhatsApp group, a shared Google Sheet one guy set up for who's in, and I bookmark the pitch websites. It works, sort of.",
+        "turnIndex": 12
+      },
+      {
+        "id": "F8",
+        "type": "discount",
+        "claim": "Generic hypothetical enthusiasm with no concrete commitment; this is weak evidence.",
+        "quote": "Yeah, probably, that sounds great. I'd definitely use something like that.",
+        "turnIndex": 10
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1276,
+      "outputTokens": 797
+    },
+    "seconds": 6.8,
+    "at": "2026-12-17T02:23:28.342Z"
+  }
+}

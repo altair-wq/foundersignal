@@ -1,0 +1,87 @@
+{
+  "output": {
+    "interviewId": "INT-04",
+    "findings": [
+      {
+        "id": "F1",
+        "type": "problem",
+        "claim": "The group struggles to find an affordable, decent pitch that is also convenient to reach.",
+        "quote": "The only decent seven a side pitch we can afford is in Devoto, which is an hour for half of us.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F2",
+        "type": "problem",
+        "claim": "Nearby pitches require booking far ahead and still cancel on the group, making reliability poor.",
+        "quote": "The closer ones you have to book two weeks ahead and they still cancel on you.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F3",
+        "type": "past_behavior",
+        "claim": "In August a pitch gave away the group's slot to a birthday party with only a day's notice.",
+        "quote": "In August they gave our slot to a kids' birthday party and told us the day before.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F4",
+        "type": "workaround",
+        "claim": "When pitches fell through, the group played in a park using jumpers as goalposts, though the surface was unsafe for some.",
+        "quote": "We played in the park with jumpers for posts.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F5",
+        "type": "past_behavior",
+        "claim": "An injury on the park's gravel has made some players unwilling to use that workaround again.",
+        "quote": "two of the guys won't do that again because somebody rolled an ankle on the gravel.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F6",
+        "type": "workaround",
+        "claim": "The participant pays for the pitch upfront and then collects each person's share by chasing them for repayment.",
+        "quote": "I pay it, then everyone sends me their share.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F7",
+        "type": "problem",
+        "claim": "Chasing payments from the same late payers is a repeated, disliked burden for the organiser.",
+        "quote": "it's always the same two who forget, and I end up sending the screenshot of the bank transfer three times.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F8",
+        "type": "problem",
+        "claim": "The participant dislikes having become the de facto group administrator and finance person.",
+        "quote": "I've basically become the group's accountant, which I hate.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F9",
+        "type": "past_behavior",
+        "claim": "The participant tried delegating booking, but nobody took it on and one attempt resulted in a wrong pitch size being booked.",
+        "quote": "The one time someone else booked, he booked a five a side pitch for twelve people.",
+        "turnIndex": 10
+      },
+      {
+        "id": "F10",
+        "type": "discount",
+        "claim": "A noncommittal, hypothetical response showing no real commitment or interest in a solution (weak evidence).",
+        "quote": "Maybe, I don't know, it depends what it does.",
+        "turnIndex": 12
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1255,
+      "outputTokens": 882
+    },
+    "seconds": 6.8,
+    "at": "2026-12-17T02:33:15.392Z"
+  }
+}

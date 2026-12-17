@@ -1,0 +1,73 @@
+{
+  "output": {
+    "interviewId": "INT-02",
+    "findings": [
+      {
+        "id": "F1",
+        "type": "problem",
+        "claim": "Pitches near campus are fully booked by Wednesday, so the organiser sometimes has to use a distant venue that takes 40 minutes by bus.",
+        "quote": "The pitches near campus are fully booked by Wednesday, every single week, so if I haven't got a slot by Monday night we end up at the place by the highway, which is forty minutes on the bus.",
+        "turnIndex": 2
+      },
+      {
+        "id": "F2",
+        "type": "past_behavior",
+        "claim": "Three weeks ago, late dropouts and a no-show left only seven players after the organiser had already paid for the pitch.",
+        "quote": "Thursday morning three people bailed in the chat, one just didn't show, so we had seven and I had already paid for the pitch.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F3",
+        "type": "problem",
+        "claim": "The organiser has to chase some players for payment for a week, and one still owes money from October.",
+        "quote": "There's always two or three I have to chase for a week, and honestly one guy from October still owes me.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F4",
+        "type": "past_behavior",
+        "claim": "The organiser pays the full pitch fee upfront because the complex requires it, then collects transfers from players afterwards.",
+        "quote": "I pay the full amount upfront because the complex wants it before the game, then I send everyone the transfer details.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F5",
+        "type": "past_behavior",
+        "claim": "The organiser tried requiring prepayment from players but abandoned it after two weeks because nobody complied.",
+        "quote": "I tried making people put money in first. Nobody did it, so I dropped it after two weeks.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F6",
+        "type": "workaround",
+        "claim": "To cope with no-shows, the organiser overbooks by asking for twelve players while expecting about nine.",
+        "quote": "Now I just overbook, I ask for twelve knowing nine will come.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F7",
+        "type": "workaround",
+        "claim": "The organiser manages RSVPs with a WhatsApp group and pinned poll, and tracks debts in a phone note.",
+        "quote": "A WhatsApp group with a pinned poll, and I keep a note on my phone of who owes what.",
+        "turnIndex": 12
+      },
+      {
+        "id": "F8",
+        "type": "discount",
+        "claim": "Generic enthusiasm and speculation about others' interest; weak evidence with no commitment.",
+        "quote": "Honestly this is a cool idea, I think a lot of people would want something like that.",
+        "turnIndex": 10
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1341,
+      "outputTokens": 845
+    },
+    "seconds": 5.4,
+    "at": "2026-12-17T02:32:23.700Z"
+  }
+}

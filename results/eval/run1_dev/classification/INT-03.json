@@ -1,0 +1,242 @@
+{
+  "output": {
+    "interviewId": "INT-03",
+    "labels": [
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H1",
+        "relation": "CONTRADICTS",
+        "reasoning": "He says booking took five minutes through the club website, so booking the pitch was not hard for him.",
+        "nextQuestion": "Walk me through the last time you tried to book a pitch and it didn't go smoothly."
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about how easy booking was and says nothing about players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding covers booking ease and does not mention paying upfront or chasing teammates for money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding says booking is quick for him but shows nothing about willingness to pay for handling it.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H1",
+        "relation": "CONTRADICTS",
+        "reasoning": "He names finding ten players who can actually play as the main difficulty, not booking the pitch.",
+        "nextQuestion": "Walk me through the last time a game nearly didn't happen; what was the first thing that went wrong?"
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "His main difficulty is finding enough able players to begin with, not players saying yes and then dropping out.",
+        "nextQuestion": "Walk me through the last game where someone who had confirmed didn't show up; what happened?"
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about finding enough players and does not mention money or chasing shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about finding players and does not address paying for booking or payment help.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about recruiting strangers via Instagram and does not concern booking the pitch.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The problem described is a lopsided game from recruiting randoms, not confirmed players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding does not mention paying upfront or collecting money from teammates.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes a recruiting problem and gives no evidence about paying for booking or payment handling.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The workaround is about filling player spots through chats and club staff, not about booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "He messages groups to fill spots but the quote does not say anyone said yes and then dropped out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding concerns filling spots and does not mention paying upfront or chasing money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The workaround is about finding players and shows nothing about paying to offload booking or payment hassle.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Merging groups addresses player numbers, not pitch booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Merging groups to reach numbers does not state that players said yes and dropped out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding says nothing about paying upfront or collecting shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about merging groups and does not address willingness to pay for anything.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about unreliable extra players, not pitch booking.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "He says the extra players he recruits are flaky, which indicates players who agree but fail to follow through, though only for non-core players.",
+        "nextQuestion": "Walk me through the last time an extra player you recruited didn't turn up; what did they say beforehand and what did you do?"
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about flaky extra players and does not mention paying or collecting money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes player reliability and does not indicate willingness to pay.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about the overall time burden of organizing and does not address booking specifically.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about the time burden of organizing and says nothing about dropouts.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding does not mention paying upfront or chasing teammates for money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H4",
+        "relation": "CONTRADICTS",
+        "reasoning": "He says organizing takes ten minutes a week and is not a burden, which undercuts the need to pay to offload the hassle.",
+        "nextQuestion": "Walk me through the last time you spent money or time to make organizing a game easier; what did you do?"
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is generic enthusiasm with no concrete commitment, so it counts as no evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is generic enthusiasm with no concrete commitment, so it counts as no evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is generic enthusiasm with no concrete commitment, so it counts as no evidence.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a hypothetical compliment with no past behavior or payment commitment, so it counts as no evidence.",
+        "nextQuestion": ""
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1842,
+      "outputTokens": 2698
+    },
+    "seconds": 15.6,
+    "at": "2026-12-17T02:33:08.605Z",
+    "sentFindings": 8
+  }
+}

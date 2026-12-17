@@ -7,3 +7,10 @@
 {"ts":"2026-12-17T02:25:23.476Z","tag":"run1_heldout","task":"classify","interviewId":"INT-07","provider":"anthropic","model":"claude-sonnet-5-5","inputTokens":1954,"outputTokens":4589,"seconds":28.7}
 {"ts":"2026-12-17T02:25:30.304Z","tag":"run1_heldout","task":"extract","interviewId":"INT-08","provider":"anthropic","model":"claude-sonnet-5-5","inputTokens":1350,"outputTokens":967,"seconds":6.8}
 {"ts":"2026-12-17T02:25:52.037Z","tag":"run1_heldout","task":"classify","interviewId":"INT-08","provider":"anthropic","model":"claude-sonnet-5-5","inputTokens":2015,"outputTokens":3610,"seconds":21.7}
+{"ts":"2026-12-17T02:32:18.251Z","tag":"run1_dev","task":"classify","interviewId":"INT-01","provider":"anthropic","model":"claude-sonnet-5-5","inputTokens":1873,"outputTokens":4102,"seconds":26.2}
+{"ts":"2026-12-17T02:32:23.704Z","tag":"run1_dev","task":"extract","interviewId":"INT-02","provider":"anthropic","model":"claude-sonnet-5-5","inputTokens":1341,"outputTokens":845,"seconds":5.4}
+{"ts":"2026-12-17T02:32:48.029Z","tag":"run1_dev","task":"classify","interviewId":"INT-02","provider":"anthropic","model":"claude-sonnet-5-5","inputTokens":1921,"outputTokens":3951,"seconds":24.3}
+{"ts":"2026-12-17T02:32:53.002Z","tag":"run1_dev","task":"extract","interviewId":"INT-03","provider":"anthropic","model":"claude-sonnet-5-5","inputTokens":1238,"outputTokens":766,"seconds":5}
+{"ts":"2026-12-17T02:33:08.606Z","tag":"run1_dev","task":"classify","interviewId":"INT-03","provider":"anthropic","model":"claude-sonnet-5-5","inputTokens":1842,"outputTokens":2698,"seconds":15.6}
+{"ts":"2026-12-17T02:33:15.393Z","tag":"run1_dev","task":"extract","interviewId":"INT-04","provider":"anthropic","model":"claude-sonnet-5-5","inputTokens":1255,"outputTokens":882,"seconds":6.8}
+{"ts":"2026-12-17T02:33:43.461Z","tag":"run1_dev","task":"classify","interviewId":"INT-04","provider":"anthropic","model":"claude-sonnet-5-5","inputTokens":1930,"outputTokens":3377,"seconds":28.1}

@@ -1,0 +1,298 @@
+{
+  "output": {
+    "interviewId": "INT-04",
+    "labels": [
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant says the only decent affordable pitch is far away, indicating difficulty securing a suitable pitch.",
+        "nextQuestion": "Walk me through the last time you tried to find and book a pitch for the group, step by step."
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote is about pitch affordability and distance, not players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote is about pitch location and cost, not chasing teammates for payment.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote describes a pitch availability problem and does not show willingness to pay for anyone to handle booking or payments.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Needing to book two weeks ahead and still being cancelled on shows booking pitches is hard.",
+        "nextQuestion": "Tell me about the last time a pitch cancelled on you: what happened and what did you do next?"
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote concerns pitch cancellations, not players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote concerns booking lead time and cancellations, not collecting payments.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote describes unreliable pitches, not willingness to pay for handling the hassle.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "A pitch giving the group's slot to a birthday party with a day's notice is a concrete booking failure.",
+        "nextQuestion": "Walk me through what you did after you were told the day before that your slot was gone."
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "This game fell through because the pitch gave away the slot, not because players dropped out.",
+        "nextQuestion": "Walk me through the last game that fell through: what was the cause and who was involved?"
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The slot being given away says nothing about chasing teammates for money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The event shows a booking failure but not any willingness to pay for a solution.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Playing in a park with jumpers as posts is a workaround presupposing that pitches could not be secured.",
+        "nextQuestion": "Walk me through the last time you ended up playing somewhere other than a booked pitch."
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The park workaround is about lacking a pitch, not players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The park workaround has no bearing on payment chasing.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The workaround shows no willingness to pay for booking or payment handling.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Players refusing the park fallback after an ankle injury leaves the group with fewer options when pitches fall through.",
+        "nextQuestion": "Walk me through what the group did the last time the park was ruled out and no pitch was available."
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Two players refusing a specific unsafe venue is not the same as saying yes and then dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The injury concerns the park surface, not payments.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The injury says nothing about paying for booking or payment handling.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Paying upfront and collecting shares is about payment, not difficulty booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote is about payment collection, not players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant pays for the pitch first and then relies on everyone sending their share afterwards, matching the hypothesis.",
+        "nextQuestion": "Walk me through the last time you paid for a pitch and how long it took to get everyone's share back."
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote describes the payment workaround but not any willingness to pay for it to be handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Chasing late payers is unrelated to the difficulty of booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Forgetting to pay is not players saying yes and then dropping out of games.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant repeatedly has to chase the same two people and resend the transfer screenshot three times.",
+        "nextQuestion": "Walk me through the last time you had to chase those two for their share, including how many messages it took."
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote shows a payment annoyance but not any willingness to pay to have it handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Disliking the accountant role is not about pitch booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Being the group accountant does not bear on players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "Describing himself as the group's accountant, which he hates, reflects the burden of fronting and recovering money.",
+        "nextQuestion": "Walk me through everything you did last month as the group's accountant, from paying to getting reimbursed."
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Disliking the admin role shows a pain but not any willingness to pay or past spending to avoid it.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Booking went wrong when delegated, with a five a side pitch booked for twelve people, showing booking is error-prone and burdensome.",
+        "nextQuestion": "Walk me through what happened after the wrong pitch size was booked and how you fixed it."
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The wrong pitch size booking is unrelated to players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The booking mistake does not concern collecting payments.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The delegation attempt shows a booking burden but no willingness to pay for someone to handle it.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A noncommittal discount response is not evidence either way.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A noncommittal discount response is not evidence either way.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A noncommittal discount response is not evidence either way.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A hypothetical, noncommittal answer is a discount and not evidence of willingness to pay.",
+        "nextQuestion": ""
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1930,
+      "outputTokens": 3377
+    },
+    "seconds": 28.1,
+    "at": "2026-12-17T02:33:43.456Z",
+    "sentFindings": 10
+  }
+}
