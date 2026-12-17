@@ -1,0 +1,298 @@
+{
+  "output": {
+    "interviewId": "INT-08",
+    "labels": [
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes players dropping out on game morning and says nothing about how hard it is to book pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Twelve yeses on Tuesday shrinking to seven on Saturday morning is a direct example of players confirming and then dropping out.",
+        "nextQuestion": "Walk me through the last game where people dropped out: when did you find out, and what did you do next?"
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about attendance dropouts, not about chasing teammates for payment shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes dropouts and does not address willingness to pay for booking or payment handling.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Three Saturdays of uneven teams were caused by no-shows, not by difficulty booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Playing three Saturdays in a row with uneven teams shows repeated games being undermined by players not showing up.",
+        "nextQuestion": "Tell me about the last Saturday you played with uneven teams: how many had confirmed and how many turned up?"
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Uneven teams from no-shows say nothing about chasing payments after paying upfront.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding does not bear on whether the organiser would pay to offload booking or payment work.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Being demoralized by recurring no-shows does not concern pitch booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "The organiser is considering quitting because of the recurring no-shows, showing dropouts are the problem that threatens the games.",
+        "nextQuestion": "Walk me through the last time you almost cancelled the whole series: what happened that week?"
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The demoralization is tied to no-shows, not to chasing payments.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Feeling demoralized about quitting does not show willingness to pay for booking or payment handling.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H1",
+        "relation": "CONTRADICTS",
+        "reasoning": "The organiser says booking is easy, done in five minutes via a friend's dad who runs a club, so booking is not their struggle.",
+        "nextQuestion": "Tell me about the last time you had to book a pitch without that contact: what did you do?"
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about easy booking and does not bear on player dropouts.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Ease of booking through a personal contact says nothing about chasing payments afterwards.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H4",
+        "relation": "CONTRADICTS",
+        "reasoning": "Booking takes five minutes via a personal contact, so there is no booking hassle this organiser would pay to have handled.",
+        "nextQuestion": "Walk me through the last time you spent money or time to make organizing a game easier: what was it and why?"
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A late-cancellation payment rule concerns dropouts, not booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "The organiser tried a rule that late cancellers still pay, which presupposes players cancelling late, and it failed because nobody paid.",
+        "nextQuestion": "Tell me about the last time you enforced the cancellation rule: what did you say and how did the player respond?"
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "Nobody paying under the late-cancellation rule shows the organiser failing to collect money owed from teammates.",
+        "nextQuestion": "Walk me through the last time someone owed you money for a game: how did you ask and what happened?"
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The failed rule does not show whether the organiser would pay for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A backup list for game-morning dropouts does not concern pitch booking.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Keeping four or five backup players to ping on Saturday morning is a workaround that presupposes confirmed players dropping out.",
+        "nextQuestion": "Walk me through the last Saturday you pinged your backup list: who did you contact and how many actually came?"
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The backup list addresses attendance, not collecting payment shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A free backup list does not show willingness to pay for booking or payment handling.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Chasing money from players is about payment collection, not pitch booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding concerns collecting money, not players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The organiser says they front the cost and then chase three people for a week every single time, exactly the predicted behavior.",
+        "nextQuestion": "Walk me through the last time you chased someone for their share: what did you send, when, and how long until they paid?"
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The chasing headache is described but no willingness to pay for a solution is stated.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "An unpaid debt from two games ago has no bearing on booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "An outstanding debt does not concern players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "One player still owing money from two games ago is a concrete instance of an organiser left chasing a share.",
+        "nextQuestion": "Tell me about the last time you brought up that debt with him: what did you say and what was his response?"
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The unpaid debt does not show willingness to pay for anything.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Switching to Sundays addressed hangover dropouts, not booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Trying Sundays to reduce hangovers is a workaround that presupposes players dropping out after saying yes.",
+        "nextQuestion": "Walk me through the last Sunday game: how many confirmed, how many showed up, and what reasons did the others give?"
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Moving the game day does not concern collecting payment shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Changing the day is a free tweak and does not show willingness to pay.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Wanting people to show up does not bear on how hard pitches are to book.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant says what they really want is for people to just show up, pointing to attendance as the core issue.",
+        "nextQuestion": "Tell me about the last game that fell through: what exactly went wrong and how did it end?"
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The statement is about attendance, not chasing payments.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H4",
+        "relation": "CONTRADICTS",
+        "reasoning": "The participant says the real need is attendance, which 'you can't buy', indicating they would not pay for a booking and payment service.",
+        "nextQuestion": "Tell me about a time you paid for something, an app, a service or a favour, to make a game run smoothly: what was it and what did it cost?"
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 2015,
+      "outputTokens": 3610
+    },
+    "seconds": 21.7,
+    "at": "2026-12-17T02:25:52.036Z",
+    "sentFindings": 10
+  }
+}

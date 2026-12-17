@@ -1,0 +1,214 @@
+{
+  "output": {
+    "interviewId": "INT-05",
+    "labels": [
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote describes the workload of booking, collecting and chasing, not any difficulty securing a pitch.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote is about one person carrying all organizing work, not about players saying yes and dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant says they booked, collected money and chased people for two years, which indirectly points to chasing teammates for their share.",
+        "nextQuestion": "Walk me through the last time you paid for a pitch before your teammates had paid you: how much did you cover and how did you get it back?"
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote shows burnout from the work but says nothing about paying anyone to take it over.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The game dying for three months is tied to the participant stopping, not to trouble booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "The game died because the organizer stopped, not because players said yes and then dropped out.",
+        "nextQuestion": "Walk me through the last time a game was cancelled: what was the first thing that went wrong?"
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The game collapsing after the participant stopped says nothing about paying upfront or chasing shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The collapse of the game does not show whether anyone paid to have logistics handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Paying an organizer a monthly fee to handle the pitch does not show that booking was hard.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The monthly fee for an organizer does not bear on players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Paying a flat monthly fee to an organizer says nothing about organizers fronting pitch costs and chasing shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H4",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant and another player pay 4,000 pesos each per month for an organizer to handle the pitch, referee and everything else.",
+        "nextQuestion": "Walk me through how you decided to join the Thursday league and what you compared the 4,000 pesos monthly fee against."
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A prepayment rule addresses collecting money, not booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The Wednesday payment rule is about collecting shares and does not describe players saying yes and dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "Requiring payment by Wednesday as a rule presupposes that chasing teammates for their share after the fact was a problem.",
+        "nextQuestion": "Walk me through the last time someone missed your Wednesday payment deadline: what did you do and did they play?"
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The participant solved payment collection with their own rule, which does not indicate willingness to pay for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Losing 15,000 pesos to unpaid promises has nothing to do with booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The loss came from people not repaying money, not from players dropping out of games.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant was out 15,000 pesos from people who swore they'd pay back, and one still owes money, which is a concrete case of covering costs and not being repaid.",
+        "nextQuestion": "Walk me through the last time you covered a pitch fee for others: who owed what, and how did you try to get it back?"
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The lost money shows a cost of the problem but not any willingness to pay for a solution.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote attributes dropouts to payment and says nothing about booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant confirms dropouts happened as a core issue, though they attribute them to payment rather than commitment.",
+        "nextQuestion": "Walk me through the last player who said yes and then dropped out: what did they say or do before they dropped?"
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote links unpaid money to dropouts but does not say the organizer paid upfront or chased shares afterwards.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote diagnoses the cause of dropouts and does not touch on paying for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount: enthusiasm about the Thursday league is not evidence either way.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount: enthusiasm about the Thursday league is not evidence either way.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount: enthusiasm about the Thursday league is not evidence either way.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "This is a discount: enthusiasm about the Thursday league is not evidence either way.",
+        "nextQuestion": ""
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1739,
+      "outputTokens": 4665
+    },
+    "seconds": 31.7,
+    "at": "2026-12-17T02:24:18.084Z",
+    "sentFindings": 7
+  }
+}

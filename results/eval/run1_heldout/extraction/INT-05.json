@@ -1,0 +1,66 @@
+{
+  "output": {
+    "interviewId": "INT-05",
+    "findings": [
+      {
+        "id": "F1",
+        "type": "problem",
+        "claim": "The participant burned out from solely handling booking, payment collection and chasing people, because no one else would organize.",
+        "quote": "For two years I was the one who booked, collected money, and chased people, and nobody else would do any of it.",
+        "turnIndex": 2
+      },
+      {
+        "id": "F2",
+        "type": "past_behavior",
+        "claim": "When the participant stopped organizing, the game collapsed for three months.",
+        "quote": "When I stopped, the game just died for three months.",
+        "turnIndex": 2
+      },
+      {
+        "id": "F3",
+        "type": "past_behavior",
+        "claim": "The participant and another player moved to a Thursday league and pay an organizer a monthly fee to handle logistics.",
+        "quote": "We pay the organizer 4,000 pesos each per month and he handles the pitch, the referee, everything.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F4",
+        "type": "workaround",
+        "claim": "The participant instituted a prepayment rule via Mercado Pago by Wednesday, which eliminated the need to chase payments.",
+        "quote": "you send me your share on Mercado Pago by Wednesday or you don't play.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F5",
+        "type": "past_behavior",
+        "claim": "The participant lost 15,000 pesos at one point from people who promised to pay back, and one person still owes money.",
+        "quote": "I was out 15,000 pesos at one point from people who swore they'd pay me back.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F6",
+        "type": "problem",
+        "claim": "The participant sees unpaid money as the core cause of dropouts rather than lack of commitment.",
+        "quote": "The dropouts were a payment problem, not a commitment problem.",
+        "turnIndex": 10
+      },
+      {
+        "id": "F7",
+        "type": "discount",
+        "claim": "The participant's statement that the Thursday league was their best decision is enthusiasm about the alternative, a weak signal about any new product.",
+        "quote": "Best decision I made all year.",
+        "turnIndex": 4
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1241,
+      "outputTokens": 649
+    },
+    "seconds": 4.9,
+    "at": "2026-12-17T02:23:46.385Z"
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "output": {
+    "interviewId": "INT-07",
+    "labels": [
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The thumbs-up quote is about unreliable commitments, not about difficulty booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Saying that thumbs-up reactions \"mean nothing\" shows that players say yes without a real commitment to show up.",
+        "nextQuestion": "Walk me through the last Sunday poll: how many people said yes, and how many actually turned up?"
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote concerns attendance commitment and says nothing about paying or chasing money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote says nothing about paying anyone to handle booking or payments.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Slots being gone within two minutes of release shows that booking municipal pitches is hard.",
+        "nextQuestion": "Walk me through the last time you tried to book a slot at release time: what happened minute by minute?"
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Slots vanishing quickly is about pitch availability, not about players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote is about slot availability and not about collecting money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote describes a booking problem but shows no willingness to pay to solve it.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Getting a slot only twice in four weeks is concrete past behaviour showing that booking is hard.",
+        "nextQuestion": "Walk me through the two weeks last month when you didn't get a slot: what did you try and what did the group do instead?"
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "Missing a slot in two of four weeks points to pitch availability, not player dropout, as the reason games fail for this organiser.",
+        "nextQuestion": "Think of the last game that didn't happen: what was the first thing that went wrong?"
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote is about securing slots and not about payment.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote shows no willingness to pay for anything.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Falling back to a private complex at double the price presupposes that municipal pitches are hard to get.",
+        "nextQuestion": "Walk me through the last time you booked the Núñez complex: how did you decide, and what did the group say?"
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The fallback to a pricier complex is about pitch cost and availability, not player dropout.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "People complain about the price but the quote does not describe chasing anyone for their share.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Paying double at a private complex is paying for a pitch, not for having booking or payment handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "The game was cancelled two weeks ago because no pitch was secured, which shows booking difficulty with a real consequence.",
+        "nextQuestion": "Walk me through the day you realised you had no pitch two weeks ago: what did you try before cancelling?"
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "The most recent cancellation was caused by having no pitch, not by players dropping out.",
+        "nextQuestion": "Tell me about the last time a game fell through because of players: what happened and when did you find out?"
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The cancellation has nothing to do with payment or chasing teammates.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The cancellation shows no willingness to pay for help.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Same-night reimbursement says nothing about how hard pitches are to book.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Same-night reimbursement does not bear on players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H3",
+        "relation": "CONTRADICTS",
+        "reasoning": "This organiser pays upfront yet says people pay them back the same night, so they do not end up chasing teammates.",
+        "nextQuestion": "Walk me through the last time you paid for a pitch: how and when did each person pay you back?"
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote shows payment is not painful for this organiser but says nothing about willingness to pay for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Money collection history does not bear on booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Money collection history does not bear on players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H3",
+        "relation": "CONTRADICTS",
+        "reasoning": "Saying they have never really been owed money, beyond one day's delay, contradicts the claim that upfront payers end up chasing teammates.",
+        "nextQuestion": "Tell me about the one time someone forgot to pay: what did you do and how did it get resolved?"
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote shows no payment pain but says nothing about willingness to pay for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Counting an unreliable regular as half a player is about attendance, not pitch booking.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Counting a regular as \"half a person\" is a workaround that presupposes players who commit and then do not show up.",
+        "nextQuestion": "Walk me through the last time the \"fifty-fifty\" player didn't show: how did that change the game that day?"
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The workaround concerns attendance, not money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The workaround shows no willingness to pay.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Generic enthusiasm about a hypothetical is a discount and is not evidence either way.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Generic enthusiasm about a hypothetical is a discount and is not evidence either way.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Generic enthusiasm about a hypothetical is a discount and is not evidence either way.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Hypothetical enthusiasm with no commitment is a discount and not evidence of willingness to pay.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Setting a Monday 8:58 alarm to beat the slot release is a workaround that presupposes booking is hard.",
+        "nextQuestion": "Walk me through last Monday morning: what did you do from the alarm until you knew whether you had a slot?"
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The alarm workaround is about booking, not player dropout.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The current tools described are not about payment or chasing money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The workaround is a DIY effort but shows no willingness to pay for it to be handled.",
+        "nextQuestion": ""
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1954,
+      "outputTokens": 4589
+    },
+    "seconds": 28.7,
+    "at": "2026-12-17T02:25:23.470Z",
+    "sentFindings": 10
+  }
+}

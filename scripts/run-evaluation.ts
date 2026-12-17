@@ -106,6 +106,7 @@ async function main() {
         writeJson(extFile, { output: ext, meta: { provider: extractor.name, model: extractor.model, usage: extractor.lastUsage ?? null, seconds, at: new Date().toISOString() } });
         logUsage({ task: "extract", interviewId: id, provider: extractor.name, model: extractor.model, ...(extractor.lastUsage ?? {}), seconds });
       }
+      extraction.set(id, ext);
       // Verify every finding; only VERIFIED ones go to the classifier (as in the app).
       const verifications = ext.findings.map((f) => verifyQuoteInInterview(interview, f.quote, f.turnIndex));
       const tally = { VERIFIED: 0, REVIEW: 0, UNVERIFIED: 0 };
@@ -164,7 +165,42 @@ async function main() {
   console.log("\n" + "=".repeat(78) + "\n" + report);
   writeJson(path.join(outDir, "scores.json"), { config: { provider: providerName, model: process.env.FOUNDERSIGNAL_MODEL ?? null, split, tag, classify, at: new Date().toISOString() }, scores });
   fs.writeFileSync(path.join(outDir, "report.md"), `# Evaluation run ${tag}\n\nprovider: ${providerName} · split: ${split} · at: ${new Date().toISOString()}\n\n\`\`\`\n${report}\n\`\`\`\n`);
-  console.log(`\nwrote ${path.relative(process.cwd(), outDir)}/scores.json and report.md`);
+
+  // Hand-audit sheet: one row per displayed model finding, with the gold finding it matched (if any),
+  // so the interpretation audit and the adjudication of "extra" findings are systematic.
+  const csvEscape = (v: unknown) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const auditRows: string[] = [
+    ["interviewId", "modelIndex", "status", "matchedGold", "matchRelation", "type", "quote", "claim", "valid_finding (y/n)", "claim_misreads_quote (y/n)", "note"].map(csvEscape).join(","),
+  ];
+  for (const [iid, ext] of extraction) {
+    const per = scores.perInterview[iid];
+    const gold = ds.gold.get(iid)!;
+    ext.findings.forEach((f, i) => {
+      const v = per.verifications[i];
+      let matched = "-";
+      let relation = "";
+      for (const g of gold.findings) {
+        const gv = verifyQuoteInInterview(ds.interviews.get(iid)!, g.quote, g.turnIndex);
+        if (v.status !== "VERIFIED" || v.matchedTurn !== g.turnIndex || !gv.sourceSpan) continue;
+        const mv = verifyQuoteInInterview(ds.interviews.get(iid)!, f.quote, f.turnIndex);
+        if (!mv.sourceSpan) continue;
+        const inter = Math.max(0, Math.min(mv.sourceSpan.absoluteEnd, gv.sourceSpan.absoluteEnd) - Math.max(mv.sourceSpan.absoluteStart, gv.sourceSpan.absoluteStart));
+        const cov = inter / Math.max(1, gv.sourceSpan.absoluteEnd - gv.sourceSpan.absoluteStart);
+        if (cov >= 0.5) {
+          matched = g.id;
+          relation = f.type === g.type ? "same type" : `type differs (gold ${g.type})`;
+          break;
+        }
+        if (inter > 0) {
+          matched = `${g.id} (partial ${Math.round(cov * 100)}%)`;
+          relation = "sub-span or split";
+        }
+      }
+      auditRows.push([iid, i, v.status, matched, relation, f.type, f.quote, f.claim, "", "", ""].map(csvEscape).join(","));
+    });
+  }
+  fs.writeFileSync(path.join(outDir, "audit.csv"), auditRows.join("\n") + "\n");
+  console.log(`\nwrote ${path.relative(process.cwd(), outDir)}/scores.json, report.md and audit.csv (hand-audit sheet)`);
 }
 
 main().catch((e) => {

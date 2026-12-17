@@ -1,0 +1,87 @@
+{
+  "output": {
+    "interviewId": "INT-08",
+    "findings": [
+      {
+        "id": "F1",
+        "type": "problem",
+        "claim": "Players confirm early in the week but frequently drop out on the morning of the game, leaving too few players.",
+        "quote": "I'll have twelve yeses on Tuesday and on Saturday morning it's like, sorry bro, hungover, sorry, my girlfriend, whatever, and we're at seven.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F2",
+        "type": "past_behavior",
+        "claim": "For three consecutive Saturdays the games have gone ahead with uneven teams due to no-shows.",
+        "quote": "Three Saturdays in a row now we've played with uneven teams.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F3",
+        "type": "problem",
+        "claim": "The recurring no-shows are demotivating enough that the organiser is considering quitting.",
+        "quote": "It's, honestly, it's demoralizing, I'm about to stop.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F4",
+        "type": "problem",
+        "claim": "Booking the pitch is not a pain point because of a personal connection to a club owner.",
+        "quote": "So the booking part is easy for us because my friend's dad runs a club in Saavedra, so I text him and we have a pitch, done, five minutes.",
+        "turnIndex": 2
+      },
+      {
+        "id": "F5",
+        "type": "past_behavior",
+        "claim": "The organiser tried a late-cancellation payment rule, but nobody paid, so it was ineffective.",
+        "quote": "I tried a rule, like, if you cancel after Friday you still pay. Nobody paid.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F6",
+        "type": "workaround",
+        "claim": "The organiser keeps a backup list of four or five players who can be pinged on the morning of the game, which partially helps.",
+        "quote": "I tried a backup list, that works a bit, I have four or five guys who come if I ping them Saturday morning.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F7",
+        "type": "problem",
+        "claim": "Collecting money from players is a recurring headache: the organiser fronts the cost and then spends a week chasing several people.",
+        "quote": "I front it and then I'm chasing three people for a week every single time.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F8",
+        "type": "past_behavior",
+        "claim": "At least one player has an unpaid debt going back two games.",
+        "quote": "One guy owes me from two games ago.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F9",
+        "type": "workaround",
+        "claim": "Moving games from Saturday to Sunday reduced hangover-related dropouts somewhat.",
+        "quote": "we tried playing Sundays instead of Saturdays, fewer hangovers, that actually helped a bit.",
+        "turnIndex": 12
+      },
+      {
+        "id": "F10",
+        "type": "problem",
+        "claim": "The participant says the real need is reliable attendance, which they see as not purchasable, indicating low willingness to pay for a tool.",
+        "quote": "What I'd want is, like, people to just show up. You can't buy that.",
+        "turnIndex": 10
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1350,
+      "outputTokens": 967
+    },
+    "seconds": 6.8,
+    "at": "2026-12-17T02:25:30.303Z"
+  }
+}
