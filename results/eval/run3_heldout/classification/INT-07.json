@@ -1,0 +1,326 @@
+{
+  "output": {
+    "interviewId": "INT-07",
+    "labels": [
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding concerns unreliable thumbs-up reactions, not difficulty booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant says thumbs-up replies 'mean nothing', which indirectly shows that players saying yes does not mean they will show up.",
+        "nextQuestion": "Walk me through the last Sunday availability post: how many people said yes and how many actually turned up?"
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about attendance signals, not about paying upfront or chasing money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding says nothing about paying for help with booking or payments.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Slots selling out within two minutes of release shows that booking municipal pitches is hard.",
+        "nextQuestion": "Walk me through the last time you tried to book a municipal pitch, from opening the page to getting or missing a slot."
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about slot scarcity and does not say players dropped out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about slots selling out, not about paying or collecting shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes a booking difficulty but not any willingness to pay for it to be handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Getting a slot in only two of four weeks last month is concrete evidence that booking is hard.",
+        "nextQuestion": "Walk me through the last week you didn't get a municipal slot and what you did next."
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about slot success rate and does not mention players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding does not concern paying upfront or collecting shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding shows booking success rates, not any payment behaviour.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Falling back on a private complex at double the price is a workaround that presupposes municipal pitches are hard to get.",
+        "nextQuestion": "Walk me through the last time you booked the Núñez complex instead of a municipal pitch and how you decided."
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about a pitch fallback, not about players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding mentions price but not paying upfront or chasing teammates for money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Paying more for a private complex is not evidence of paying someone to handle booking and payment hassle.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding concerns complaints about price and blame on the organiser, not difficulty booking.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about price complaints, not about players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The complaints are about price and blame, with no mention of chasing teammates for their share.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes social friction over price, not willingness to pay for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "The game was cancelled two weeks ago because no suitable pitch was available, so pitch availability stopped the game.",
+        "nextQuestion": "Walk me through the last game that didn't happen and when you realised there was no pitch."
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "The game fell through because no pitch was available, not because players dropped out.",
+        "nextQuestion": "Walk me through the last time a game was cancelled: at what point and why did it fall through?"
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about a cancelled game, not about paying upfront or collecting shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes a cancellation and shows nothing about willingness to pay.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about repayment and does not bear on booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about players repaying, not about games falling through.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H3",
+        "relation": "CONTRADICTS",
+        "reasoning": "Players paying the organiser back the same night contradicts the claim that organisers end up chasing teammates for their share.",
+        "nextQuestion": "Walk me through the last time you paid for the pitch and how you got each person's share back."
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Prompt repayment shows the size of a problem, not whether the participant would pay to have it handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Counting an unreliable player as half is about attendance, not booking.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Counting a 'fifty-fifty' player as half a person is a workaround for players who say yes and then do not reliably attend.",
+        "nextQuestion": "Walk me through the last game where he was counted as half: did he show up and how did you adjust numbers?"
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about attendance planning, not about money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding does not bear on paying for booking or payment handling.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The refereeing anecdote is unrelated to pitch booking.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The refereeing anecdote is unrelated to players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The refereeing anecdote is unrelated to paying or collecting money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The refereeing anecdote is unrelated to paying for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 10,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Setting a Monday 8:58 alarm to grab slots is a workaround that presupposes booking is hard.",
+        "nextQuestion": "Walk me through last Monday morning from the 8:58 alarm until you got or missed a slot."
+      },
+      {
+        "findingIndex": 10,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The alarm workaround concerns grabbing slots, not players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 10,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The alarm workaround is not about paying or collecting shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 10,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A self-run alarm routine shows effort spent but not willingness to pay for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 9,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1983,
+      "outputTokens": 5063
+    },
+    "seconds": 28.8,
+    "at": "2026-12-17T02:51:35.697Z",
+    "sentFindings": 10
+  }
+}

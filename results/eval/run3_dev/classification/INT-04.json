@@ -1,0 +1,270 @@
+{
+  "output": {
+    "interviewId": "INT-04",
+    "labels": [
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant states \"The problem is the pitch,\" naming pitch availability as the group's main difficulty.",
+        "nextQuestion": "Walk me through the last time you tried to get a game organized and where it first got stuck."
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "The participant names the pitch rather than players dropping out as the main problem.",
+        "nextQuestion": "Walk me through the last game that didn't happen and what exactly caused it."
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about the pitch as a problem and says nothing about paying upfront or chasing teammates.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes a problem and shows no behaviour about paying for someone to handle it.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "The only affordable decent pitch is an hour away for half the group, which shows how hard it is to get a workable pitch.",
+        "nextQuestion": "Walk me through how you found the pitch you use now and which others you looked at."
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about pitch distance and does not mention players saying yes and then dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about pitch location and not about paying upfront or collecting shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about pitch distance and shows no behaviour about paying to have hassle handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "Closer pitches need booking two weeks ahead and still cancel on the group, which shows booking is difficult.",
+        "nextQuestion": "Walk me through the last time a pitch you had booked cancelled on you and what you did next."
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "Games falling through because venues cancel on the group points to a cause other than players dropping out.",
+        "nextQuestion": "Think of the last few games that fell through; what happened in each case?"
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about booking lead time and cancellations, not paying upfront or chasing shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes a booking problem and shows no behaviour about paying for it to be handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "A venue gave the group's slot to a birthday party with a day's notice, showing booked pitches are unreliable.",
+        "nextQuestion": "Walk me through what you did after the venue took your slot in August."
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "The August game was lost because the venue gave the slot away, not because players dropped out.",
+        "nextQuestion": "Walk me through the last game that fell through and who or what caused it."
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about a venue reallocating a slot and does not involve paying upfront or chasing shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding shows no behaviour about paying to have booking or payment handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about an injury on gravel in a park and does not state anything about difficulty booking a pitch.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Two players refusing to repeat the park game after an injury is not a case of saying yes and then dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about an injury at a park game and not about payments.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about an injury and shows no behaviour about paying to have hassle handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about collecting payment shares, not about difficulty booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about paying and collecting shares and not about players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant pays for the pitch first and then relies on each person sending their share, matching the upfront-payer pattern.",
+        "nextQuestion": "Walk me through the last time you paid for a pitch and how you got everyone's share back."
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes a manual payment workaround and shows no spending on a service to handle it.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Being the group's accountant is about payments, not difficulty booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding concerns payment chasing and not players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant says they have become the group's accountant, which they hate, showing the burden of chasing shares.",
+        "nextQuestion": "Walk me through the last time someone was late sending their share and what you did."
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding shows the size of a burden but no behaviour about paying to have it handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Someone booking a five-a-side pitch for twelve people is a booking mistake and does not show pitches are hard to book.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about a wrong pitch size and not about players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about a pitch size mistake and not about paying upfront or chasing shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding shows no behaviour about paying someone to handle booking or payment.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1814,
+      "outputTokens": 3665
+    },
+    "seconds": 24.1,
+    "at": "2026-12-17T02:49:38.747Z",
+    "sentFindings": 8
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "output": {
+    "interviewId": "INT-02",
+    "labels": [
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H1",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant says pitches near campus are fully booked by Wednesday every week, which shows booking is hard.",
+        "nextQuestion": "Walk me through the last time you tried to book a pitch and what you did when your first choice was taken."
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Pitch availability by Wednesday says nothing about players saying yes and then dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about pitch availability, not about paying upfront or chasing teammates for money.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes a booking problem but no behaviour showing willingness to pay for help.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H1",
+        "relation": "CONTRADICTS",
+        "reasoning": "The most recent failed game was hurt by three bailing and one no-show after the pitch was already booked and paid, not by difficulty booking.",
+        "nextQuestion": "Walk me through the last time a game was cancelled or went badly and what caused it."
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "Three people bailed in the chat and one didn't show, leaving only seven players for the game.",
+        "nextQuestion": "Walk me through what happened between players saying yes and the game day the last time people dropped out."
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding shows dropouts after payment but does not mention chasing teammates for their share.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding describes dropouts and says nothing about paying for a service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Posting a Sunday call for names is about collecting players, not about difficulty booking a pitch.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Asking who's in on Sunday does not by itself show players dropping out after saying yes.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The Sunday group-chat post is about collecting names, not about money or chasing for payment.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A free group-chat post shows no payment behaviour toward any service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Chasing two or three people for payment every week does not bear on how hard pitches are to book.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about unpaid shares, not about players dropping out of games.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The organiser has to chase two or three people each week for money and one has owed since October.",
+        "nextQuestion": "Walk me through the last time you chased someone for their share, from the first message to when they paid."
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding shows a payment-collection problem but no behaviour about paying for someone to handle it.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Overbooking players to offset no-shows does not bear on how hard pitches are to book.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H2",
+        "relation": "SUPPORTS",
+        "reasoning": "The organiser asks for twelve players knowing only nine will come, a workaround that presupposes frequent dropouts.",
+        "nextQuestion": "Walk me through the last game where you overbooked and how many of the people who said yes actually showed up."
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Overbooking for no-shows says nothing about paying upfront or chasing shares.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The overbooking workaround involves no payment for any service.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Dropping a prepayment requirement for players does not bear on booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The failed prepayment attempt concerns players not paying, not players dropping out after saying yes.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The organiser tried to make people pay first, which failed after two weeks, leaving them to cover the cost and collect afterwards.",
+        "nextQuestion": "Walk me through what you did when you asked people to pay first and what happened when they didn't."
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The finding is about players not prepaying the organiser, not about paying for a service to handle the hassle.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A WhatsApp poll and a phone note do not bear on difficulty booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The pinned poll tracks responses but the quote does not show players dropping out after saying yes.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "Keeping a phone note of who owes what is a workaround that presupposes having to collect money from teammates.",
+        "nextQuestion": "Show me how you used that note the last time someone hadn't paid, and what you did next."
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Using free tools shows a current workaround but no spending or paying behaviour.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The complex requiring payment before the game says nothing about how hard it is to get a slot.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Paying the pitch fee upfront and collecting transfers is not about players dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The organiser pays the full fee upfront and then sends everyone transfer details to recover their shares afterwards.",
+        "nextQuestion": "Walk me through the last time you paid the pitch fee and how long it took to get everyone's share back."
+      },
+      {
+        "findingIndex": 8,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Paying the pitch fee themselves is not evidence of paying someone to handle booking and payment.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 7,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1935,
+      "outputTokens": 4495
+    },
+    "seconds": 30.1,
+    "at": "2026-12-17T02:48:43.227Z",
+    "sentFindings": 8
+  }
+}

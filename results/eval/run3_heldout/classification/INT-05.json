@@ -1,0 +1,214 @@
+{
+  "output": {
+    "interviewId": "INT-05",
+    "labels": [
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote says nobody wants to organize, which says nothing about how hard pitches are to book.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "The participant states \"Our problem isn't flakes, it's that nobody wants to organize,\" directly rejecting player dropout as the main cause.",
+        "nextQuestion": "Walk me through the last game that fell through: what happened in the days before it and who pulled out?"
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The quote is about nobody wanting to organize, not about chasing teammates for money after paying for the pitch.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 0,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Burnout from organizing alone does not by itself show any payment behaviour to have the hassle handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The game dying for three months after the participant stopped does not mention pitch booking difficulty.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "The game died because the participant stopped organizing, not because players said yes and dropped out.",
+        "nextQuestion": "Walk me through what happened during those three months when you stopped: did anyone try to restart the game?"
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The game dying for three months says nothing about chasing teammates for their share.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 1,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The collapse of the game after the participant stopped is not evidence about paying for hassle to be handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Paying an organizer who handles the pitch does not show that booking pitches was hard.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Joining a paid league says nothing about players saying yes and then dropping out.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Paying an organizer a monthly fee does not describe the participant paying for a pitch upfront and chasing teammates.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 2,
+        "hypothesisId": "H4",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant pays 4,000 pesos per month to an organizer who \"handles the pitch, the referee, everything,\" which is actual paid behaviour for logistics being handled.",
+        "nextQuestion": "Walk me through how you decided to join that Thursday league and what you compared it against."
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The prepayment rule concerns collecting money, not difficulty booking pitches.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The prepayment rule does not state whether players saying yes then dropping out was the main reason games fell through.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant created a rule of paying by Wednesday \"or you don't play\" to avoid chasing people for their share, a workaround that presupposes the chasing problem.",
+        "nextQuestion": "Walk me through the last time you had to chase someone for their share before you made the Wednesday rule."
+      },
+      {
+        "findingIndex": 3,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "A self-imposed prepayment rule shows the participant solving the problem themselves, not paying anyone to handle it.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Being out 15,000 pesos is about unpaid repayments, not pitch booking.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The unpaid 15,000 pesos concerns repayment, not players dropping out after saying yes.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "The participant was out 15,000 pesos from people who \"swore they'd pay me back\" and one still owes money, showing the participant fronted costs and had trouble recovering shares.",
+        "nextQuestion": "Walk me through the last time you fronted the money for a pitch and how you got your share back from each person."
+      },
+      {
+        "findingIndex": 4,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Losing money from unpaid repayments does not show willingness to pay for someone to handle it.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The belief that dropouts were a payment problem does not address pitch booking.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H2",
+        "relation": "CONTRADICTS",
+        "reasoning": "The participant says \"The dropouts were a payment problem, not a commitment problem,\" which undercuts the idea that players simply say yes and then drop out.",
+        "nextQuestion": "Walk me through the last time someone dropped out: what did they say and what had happened with their payment?"
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H3",
+        "relation": "SUPPORTS",
+        "reasoning": "Attributing dropouts to a payment problem is consistent with payment collection causing friction for the organizer.",
+        "nextQuestion": "Walk me through the last time a payment issue led someone to drop out and what you did about it."
+      },
+      {
+        "findingIndex": 5,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "The belief about the cause of dropouts is an opinion on the problem, not evidence of paying to have it handled.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H1",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H2",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H3",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      },
+      {
+        "findingIndex": 6,
+        "hypothesisId": "H4",
+        "relation": "NOT_RELEVANT",
+        "reasoning": "Discounted finding (compliment, hypothetical or future intention): not evidence by rule.",
+        "nextQuestion": ""
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1740,
+      "outputTokens": 2282
+    },
+    "seconds": 13.7,
+    "at": "2026-12-17T02:50:33.306Z",
+    "sentFindings": 6
+  }
+}

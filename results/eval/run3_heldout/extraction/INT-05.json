@@ -1,0 +1,66 @@
+{
+  "output": {
+    "interviewId": "INT-05",
+    "findings": [
+      {
+        "id": "f1",
+        "type": "problem",
+        "claim": "The participant burned out because organizing fell entirely on them, with no one else willing to share the work.",
+        "quote": "Our problem isn't flakes, it's that nobody wants to organize.",
+        "turnIndex": 2
+      },
+      {
+        "id": "f2",
+        "type": "past_behavior",
+        "claim": "When the participant stopped organizing, the game collapsed for about three months.",
+        "quote": "When I stopped, the game just died for three months.",
+        "turnIndex": 2
+      },
+      {
+        "id": "f3",
+        "type": "past_behavior",
+        "claim": "The participant and another person moved to a paid Thursday league where an organizer handles logistics for a monthly fee.",
+        "quote": "We pay the organizer 4,000 pesos each per month and he handles the pitch, the referee, everything.",
+        "turnIndex": 4
+      },
+      {
+        "id": "f4",
+        "type": "workaround",
+        "claim": "The participant instituted a rule requiring prepayment via Mercado Pago by Wednesday, which eliminated the need to chase people.",
+        "quote": "you send me your share on Mercado Pago by Wednesday or you don't play.",
+        "turnIndex": 6
+      },
+      {
+        "id": "f5",
+        "type": "past_behavior",
+        "claim": "The participant was once out 15,000 pesos from people who promised to repay, and one person still owes money.",
+        "quote": "I was out 15,000 pesos at one point from people who swore they'd pay me back.",
+        "turnIndex": 8
+      },
+      {
+        "id": "f6",
+        "type": "problem",
+        "claim": "The participant believes dropouts stemmed from payment issues rather than lack of commitment.",
+        "quote": "The dropouts were a payment problem, not a commitment problem.",
+        "turnIndex": 10
+      },
+      {
+        "id": "f7",
+        "type": "discount",
+        "claim": "A hypothetical refusal to organize again and a stated preference to pay someone; this is a future intention, weak evidence.",
+        "quote": "I'd rather pay someone.",
+        "turnIndex": 12
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1570,
+      "outputTokens": 634
+    },
+    "seconds": 4.3,
+    "at": "2026-12-17T02:50:19.622Z"
+  }
+}

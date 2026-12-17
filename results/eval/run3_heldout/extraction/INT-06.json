@@ -1,0 +1,73 @@
+{
+  "output": {
+    "interviewId": "INT-06",
+    "findings": [
+      {
+        "id": "f1",
+        "type": "past_behavior",
+        "claim": "The participant polled a group chat on Friday, got fourteen yes votes, and booked a late Sunday slot.",
+        "quote": "I put a poll in the chat on Friday, fourteen people voted yes, and I booked for Sunday at ten at night because that's when it's cheap and free.",
+        "turnIndex": 2
+      },
+      {
+        "id": "f2",
+        "type": "problem",
+        "claim": "Getting players to confirm attendance is the hardest part of organising, even with repeated reminders.",
+        "quote": "The hardest part is getting people to actually confirm, I send three reminders and people still say maybe an hour before.",
+        "turnIndex": 6
+      },
+      {
+        "id": "f3",
+        "type": "past_behavior",
+        "claim": "Only nine of the fourteen who voted yes actually showed up to the most recent game.",
+        "quote": "Nine. Which is normal.",
+        "turnIndex": 6
+      },
+      {
+        "id": "f4",
+        "type": "workaround",
+        "claim": "The participant sends multiple manual reminders to try to secure confirmations.",
+        "quote": "I send three reminders",
+        "turnIndex": 6
+      },
+      {
+        "id": "f5",
+        "type": "workaround",
+        "claim": "To fill gaps, the participant pings a second chat of nearby players at the last minute, usually getting one or two extra.",
+        "quote": "I have a second chat of people who live close to the pitch, I ping them at the last minute.",
+        "turnIndex": 8
+      },
+      {
+        "id": "f6",
+        "type": "workaround",
+        "claim": "Costs are split among whoever turns up, paid in cash or by transfer on the night.",
+        "quote": "Whoever shows up splits it, cash or transfer on the night.",
+        "turnIndex": 10
+      },
+      {
+        "id": "f7",
+        "type": "problem",
+        "claim": "When fewer players show up, each person's share rises and people complain.",
+        "quote": "If we're nine instead of fourteen it's more expensive each, which people complain about",
+        "turnIndex": 10
+      },
+      {
+        "id": "f8",
+        "type": "discount",
+        "claim": "Generic hypothetical enthusiasm about telling others is weak evidence of demand.",
+        "quote": "Honestly if it existed I'd tell everyone I know.",
+        "turnIndex": 12
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1565,
+      "outputTokens": 705
+    },
+    "seconds": 4.3,
+    "at": "2026-12-17T02:50:37.619Z"
+  }
+}

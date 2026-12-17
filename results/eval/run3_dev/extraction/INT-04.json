@@ -1,0 +1,80 @@
+{
+  "output": {
+    "interviewId": "INT-04",
+    "findings": [
+      {
+        "id": "F1",
+        "type": "problem",
+        "claim": "Finding an affordable, reliable pitch is the group's main difficulty.",
+        "quote": "The problem is the pitch.",
+        "turnIndex": 2
+      },
+      {
+        "id": "F2",
+        "type": "problem",
+        "claim": "The only affordable decent pitch is far away for half the group.",
+        "quote": "The only decent seven a side pitch we can afford is in Devoto, which is an hour for half of us.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F3",
+        "type": "problem",
+        "claim": "Closer pitches need booking far in advance and still cancel on the group.",
+        "quote": "The closer ones you have to book two weeks ahead and they still cancel on you.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F4",
+        "type": "past_behavior",
+        "claim": "In August a venue gave the group's slot to a birthday party with only a day's notice.",
+        "quote": "In August they gave our slot to a kids' birthday party and told us the day before.",
+        "turnIndex": 4
+      },
+      {
+        "id": "F5",
+        "type": "past_behavior",
+        "claim": "The group played in a park with improvised goalposts, and an injury on gravel put some players off doing it again.",
+        "quote": "two of the guys won't do that again because somebody rolled an ankle on the gravel.",
+        "turnIndex": 6
+      },
+      {
+        "id": "F6",
+        "type": "workaround",
+        "claim": "The participant pays for the pitch upfront and then collects each person's share by transfer.",
+        "quote": "I pay it, then everyone sends me their share.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F7",
+        "type": "problem",
+        "claim": "Chasing payments and acting as group treasurer is a burden for the participant.",
+        "quote": "I've basically become the group's accountant, which I hate.",
+        "turnIndex": 8
+      },
+      {
+        "id": "F8",
+        "type": "past_behavior",
+        "claim": "When someone else booked a pitch, they chose one that was too small for the group.",
+        "quote": "The one time someone else booked, he booked a five a side pitch for twelve people.",
+        "turnIndex": 10
+      },
+      {
+        "id": "F9",
+        "type": "discount",
+        "claim": "Noncommittal, hypothetical interest with no real commitment; weak evidence.",
+        "quote": "Maybe, I don't know, it depends what it does.",
+        "turnIndex": 12
+      }
+    ]
+  },
+  "meta": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "inputTokens": 1584,
+      "outputTokens": 732
+    },
+    "seconds": 5.3,
+    "at": "2026-12-17T02:49:14.620Z"
+  }
+}
