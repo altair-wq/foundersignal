@@ -98,7 +98,7 @@ The e2e suite drives the exact demo sequence: load sample → transcript with 32
 
 ### 4.5 Constructed verifier benchmark, before and after (16 December 2026)
 
-`data/evaluation/verifier-benchmark.json` holds 29 candidate quotations in 12 categories against three short transcripts (one in Spanish with accented speaker labels), each with an expected outcome written **before** either implementation was run on it. It is implementation-neutral and was also run against an independent Python verifier. `src/lib/__tests__/verifier-benchmark.test.ts` asserts it; the Evaluation page runs it live.
+`data/evaluation/verifier-benchmark.json` holds 29 candidate quotations in 12 categories against three short transcripts (one in Spanish with accented speaker labels), each with an expected outcome written before the TypeScript verifier was run on it. On 16 December the expectations for three wrong-turn cases and two ambiguous-source cases were loosened so that either implementation's designed behaviour passes (see `docs/progress.md` 9.4); the false-acceptance counts below do not depend on that change. The benchmark was also run against an independent Python verifier. `src/lib/__tests__/verifier-benchmark.test.ts` asserts it; the Evaluation page runs it live.
 
 | | Verifier as presented on 1 Dec | Verifier after 16 Dec fixes |
 |---|---|---|

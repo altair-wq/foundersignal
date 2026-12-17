@@ -70,7 +70,7 @@ export function EvaluationView() {
 
       <div className="space-y-6">
         <Callout tone="warning" title="What this page measures">
-          Everything here checks the <strong>verifier</strong> on hand-written candidate quotations; nothing on this page measures a language
+          Everything here checks the <strong>verifier</strong> on constructed candidate quotations; nothing on this page measures a language
           model. The proposal (October 2026) reported a nine-case Python experiment (3 verified, 4 review, 2 unverified, meaning-changing edits
           scoring 0.93–0.99 on similarity); the first panel holds 17 cases constructed for this implementation on the sample interview, and the
           second a 29-case benchmark written on 16 December 2026 that was also run against an independent Python verifier. Model numbers come from{" "}

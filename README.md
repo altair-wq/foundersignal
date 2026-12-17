@@ -5,7 +5,7 @@ CP191 Capstone Seminar, Minerva University · Fall 2026 Nano Capstone · Altair 
 
 FounderSignal turns customer-interview transcripts into **source-linked evidence organised around explicit business assumptions**. The AI proposes findings, deterministic code verifies that every displayed quotation really appears in the transcript, and the founder reads the evidence for and against each hypothesis and makes the call.
 
-> This is a single-user research prototype built for a Nano Capstone demonstration. The demo uses one **fictional** interview with **prepared annotations (drafted with an AI model, reviewed by the author)**; the evaluation pipeline uses eight fictional interviews with audited reference labels. It does not validate startup ideas and does not replace the founder's judgment. See [Current limitations](#current-limitations).
+> This is a single-user research prototype built for a Nano Capstone demonstration. The demo uses one **fictional** interview with **annotations prepared in advance with an AI model**; the evaluation pipeline uses eight fictional interviews with AI-drafted reference labels that have not been independently audited. It does not validate startup ideas and does not replace the founder's judgment. See [Current limitations](#current-limitations).
 
 ---
 
@@ -78,16 +78,24 @@ npm run eval -- --split all --tag run1 --resume          # reuse saved extractio
 
 Outputs per run: `results/eval/<tag>/extraction/*.json` (raw model output + token usage), `classification/*.json`, `scores.json`, `report.md`. Every model call is appended to `results/eval/usage_log.jsonl`. Metrics are defined in `docs/evaluation.md`; the scorer's own self-test (`eval-score.test.ts`) reads 1.0 on gold and drops on a deliberately damaged copy. Labels in `data/evaluation/gold/` were AI-drafted and are gold only after the author's audit (`audit` block in each file).
 
+### Checking the saved results without a model
+
+```bash
+npm run rescore -- --runs run3_dev,run3_heldout --tag run3_pooled   # re-score saved outputs
+python3 scripts/independent_quote_check.py                         # 216 quotations: exact substring of the cited participant turn?
+python3 scripts/recall_posterior.py                                # interval estimates for precision, recall, labels, pairs
+```
+
 ## Demo mode explanation
 
 With no API key configured the sidebar shows **Prepared demo mode** and the app states:
 
-> Demonstration uses prepared sample findings (AI-drafted, author-reviewed). Source verification runs locally.
+> Demonstration uses sample findings prepared in advance with an AI model. Source verification runs locally.
 
 Concretely:
 
 - The sample interview (`public/samples/interview-001-football.txt`) is fictional and was written by the author.
-- The seven findings F1–F7 and their hypothesis relationships come from `src/data/reference-annotations.json`, a prepared reference annotation file (AI-drafted outside the app, reviewed by the author). Cards are labelled **Reference annotation**.
+- The seven findings F1–F7 and their hypothesis relationships come from `src/data/reference-annotations.json`, a reference annotation file prepared in advance with an AI model, outside the app. Cards are labelled **Reference annotation**.
 - Every one of those findings is passed through the real verifier at load time; the statuses you see are computed, not stored.
 - The interpretation and the suggested next question for the sample hypothesis are labelled **Prepared**.
 - No "analysing…" animation is shown anywhere, because no analysis is happening.
@@ -106,6 +114,9 @@ src/lib/eval/               Dataset loader, benchmark runner, scorer (precision/
 src/data/                   Sample transcript, reference annotations, verifier presets, evaluation cases
 data/evaluation/            8 fictional transcripts, gold labels, hypotheses + planted pairs, verifier benchmark, annotation guidelines
 scripts/run-evaluation.ts   npm run eval: the reproducible evaluation pipeline
+scripts/score-saved.ts      npm run rescore: re-score saved outputs without calling a model
+scripts/independent_quote_check.py   plain-Python substring check of every model quotation (no shared code with the verifier)
+scripts/recall_posterior.py          Beta-Binomial intervals for the reported rates (numpy + scipy.stats)
 results/eval/               Evaluation runs (raw outputs, scores, reports, token usage)
 src/store/                  localStorage-backed workspace store + hooks
 src/components/             UI (layout, interviews, evidence, hypotheses, evaluation)

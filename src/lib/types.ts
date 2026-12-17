@@ -53,7 +53,7 @@ export type FindingType = z.infer<typeof FindingTypeSchema>;
 
 /** Where a finding came from. Displayed honestly in the UI. */
 export const FindingOriginSchema = z.enum([
-  "reference_annotation", // prepared in advance (AI-drafted, author-reviewed) for the sample interview
+  "reference_annotation", // prepared in advance with an AI model for the sample interview
   "manual", // entered by the user in the verification panel
   "ai", // produced by the optional LLM pipeline
 ]);

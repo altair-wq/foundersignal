@@ -22,7 +22,7 @@ Checklist: sidebar shows **Prepared demo mode**; Overview shows `Interviews 0` (
 
 **Say:** "FounderSignal helps a founder turn customer-interview transcripts into evidence they can check, organised around the assumptions they are actually testing. Three rules: the AI proposes findings, deterministic code verifies every quotation against the transcript, and the founder interprets. It does not validate ideas. Today it runs in prepared demo mode: the findings were annotated by hand, and the verification you will see is real code running in the browser."
 
-Point at the blue "Prepared demo mode" callout and the sentence *Demonstration uses prepared sample findings (AI-drafted, author-reviewed). Source verification runs locally.*
+Point at the blue "Prepared demo mode" callout and the sentence *Demonstration uses sample findings prepared in advance with an AI model. Source verification runs locally.*
 
 ## STEP 2 — Load Sample Interview
 
@@ -116,7 +116,7 @@ Optional (shows the review queue working): click **Add** → "Added as M1" → s
 
 **Show:** the historical-result callout, the 17-case table (all computed live), the targets table with "Not measured", and the limitations card.
 
-**Say:** "What is tested: the verifier, on hand-written candidates, 17 of 17 cases. What is not: any language model. The proposal's targets for extraction precision, recall, contradiction detection and classification accuracy have not been measured, and one synthetic interview cannot measure them. That is the work of the full capstone evaluation."
+**Say:** "What is tested: the verifier, on constructed candidates, 17 of 17 cases. What is not: any language model. The proposal's targets for extraction precision, recall, contradiction detection and classification accuracy have not been measured, and one synthetic interview cannot measure them. That is the work of the full capstone evaluation."
 
 ---
 

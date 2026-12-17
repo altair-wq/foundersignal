@@ -52,7 +52,7 @@ export const ORIGIN_LABEL: Record<FindingOrigin, string> = {
 };
 
 export const ORIGIN_DESCRIPTION: Record<FindingOrigin, string> = {
-  reference_annotation: "Prepared in advance for the sample interview with an AI model, outside this app, and reviewed by the author.",
+  reference_annotation: "Prepared in advance for the sample interview with an AI model, outside this app. Not produced live.",
   manual: "Entered by the user in the verification panel.",
   ai: "Proposed by the language model pipeline, then verified locally.",
 };

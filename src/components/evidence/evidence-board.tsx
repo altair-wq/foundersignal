@@ -75,7 +75,7 @@ export function EvidenceBoard() {
         <div className="space-y-6">
           {!ai.configured ? (
             <Callout tone="info" title="Prepared demo mode">
-              {ai.message} Findings labelled “Reference annotation” were prepared outside this app with an AI model and reviewed by the author; no model ran inside the app to produce them.
+              {ai.message} Findings labelled “Reference annotation” were generated with an AI model while the app was being built and are loaded from a data file; no model runs inside the app to produce them.
             </Callout>
           ) : null}
 

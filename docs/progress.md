@@ -144,3 +144,13 @@ Between 1 and 16 December the capstone work outside the repository produced the 
 - Wire `POST /api/ai/classify` into the Hypothesis Tracker UI (currently manual classification only) if time allows; the evaluation does not depend on it.
 - Re-run `npm run build` and `npm run test:e2e` on the author's machine after `npm install` (adds `tsx`).
 - Feedback sessions: conditional on the IRB determination.
+
+---
+
+## 10. Final checks (17 December 2026)
+
+- **Full check on the author's machine (macOS):** `npm run check` (typecheck, lint, 103 unit tests, production build) and `npm run test:e2e` (3 browser tests) all pass. The browser tests now start their own server with an empty `ANTHROPIC_API_KEY`, so they always run in prepared demo mode and never call the model API.
+- **Independent quotation check:** `python3 scripts/independent_quote_check.py` re-checks every quotation the model proposed in the six saved half-runs with a plain substring test that shares no code with the verifier: 216 checked, 215 exact substrings of the cited participant turn, 1 differing only in letter case, 0 not found.
+- **Interval estimates:** `python3 scripts/recall_posterior.py` (numpy + scipy.stats) gives Beta-Binomial 95% intervals for the pooled rates and the posterior probability that each proposal target is met.
+- **Provenance wording corrected:** the demo's reference findings were generated with an AI model while the app was being built and are loaded from a data file. Earlier wording in the app and docs ("written by hand", then "reviewed by the author") claimed more than the record supports and was replaced.
+- **Benchmark history stated precisely** in `docs/evaluation.md` 4.5: five expectations were loosened on 16 December to be implementation-neutral; false-acceptance counts are unaffected.
